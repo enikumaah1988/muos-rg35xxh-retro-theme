@@ -1,41 +1,70 @@
-"""RETROのテーマツリーをZIP形式のmuxthmに梱包する。"""
+"""RETROの検証用パッケージを組み立てる。"""
+import argparse
+import hashlib
 from pathlib import Path
-from zipfile import ZIP_DEFLATED, ZipFile
+import struct
+from tempfile import TemporaryDirectory
+from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 
-def main() -> None:
-    root = Path(__file__).resolve().parents[1]
-    theme = root / "theme" / "RETRO"
-    output = root / "dist" / "RETRO.muxthm"
-    files = sorted(path for path in theme.rglob("*") if path.is_file())
-    if not (theme / "version.txt").is_file():
-        raise SystemExit("テーマのバージョン定義が見つかりません")
-    required = (
-        "640x480/scheme/muxlaunch.ini", "640x480/scheme/muxapp.ini",
-        "640x480/scheme/muxplore.ini", "640x480/scheme/muxcollect.ini",
-        "640x480/scheme/muxhistory.ini", "scheme/global.ini",
-        "image/wall/muxlaunch.png", "image/screensaver.mp4",
-    )
-    for relative in required:
+BOOT_SHA256 = "6a5d1f20097c9ca248272152fec0d589d45ce251091a23aed7986ff279e0d22d"
+REQUIRED = (
+    "name.txt", "version.txt", "scheme/global.ini",
+    "640x480/scheme/muxlaunch.ini", "640x480/scheme/muxapp.ini",
+    "640x480/scheme/muxplore.ini", "640x480/scheme/muxcollect.ini",
+    "640x480/scheme/muxhistory.ini", "image/wall/muxlaunch.png",
+    "image/reboot.png", "image/shutdown.png", "image/screensaver.mp4",
+)
+
+
+def build(theme, bootlogo, output):
+    for relative in REQUIRED:
         if not (theme / relative).is_file():
-            raise SystemExit(f"必須ファイルが見つかりません: {relative}")
-    for path in files:
+            raise ValueError(f"必須ファイルが見つかりません {relative}")
+    if (theme / "version.txt").read_text(encoding="utf-8").strip() != "2606.0":
+        raise ValueError("Andromeda 2606.0用のテーマが必要です")
+    files = {}
+    for path in sorted(theme.rglob("*")):
+        if path.is_symlink():
+            raise ValueError(f"シンボリックリンクは収録できません {path.relative_to(theme)}")
+        if not path.is_file():
+            continue
         relative = path.relative_to(theme)
-        if (
-            path.is_symlink()
-            or not path.resolve().is_relative_to(theme.resolve())
-            or (
-                relative.parts[0] not in {"version.txt", "name.txt", "credits.txt", "glyph", "image", "scheme"}
-                and relative.parts[:2] != ("640x480", "scheme")
-            )
-            or path.name.lower() in {"bootlogo.bmp", "bootlogo.png"}
-        ):
-            raise SystemExit(f"試作に含められないファイルです: {relative}")
-    output.parent.mkdir(exist_ok=True)
-    with ZipFile(output, "w", compression=ZIP_DEFLATED) as archive:
-        for path in files:
-            archive.write(path, path.relative_to(theme).as_posix())
-    print(output)
+        allowed = (
+            relative.as_posix() in {"version.txt", "name.txt", "credits.txt"}
+            or (len(relative.parts) > 1 and relative.parts[0] in {"glyph", "image", "scheme"})
+            or relative.parts[:2] == ("640x480", "scheme")
+        )
+        if not allowed or path.stem.lower() in {"bootlogo", "battery_charge", "charge"}:
+            raise ValueError(f"試作に含められないファイルです {relative}")
+        files[relative.as_posix()] = path.read_bytes()
+    if bootlogo:
+        data = bootlogo.read_bytes()
+        if hashlib.sha256(data).hexdigest() != BOOT_SHA256:
+            raise ValueError("RETRO v0.3原本の起動BMPとハッシュが一致しません")
+        if data[:2] != b"BM" or struct.unpack_from("<ii", data, 18) != (640, 480):
+            raise ValueError("起動BMPの寸法が640×480ではありません")
+        files["640x480/image/bootlogo.bmp"] = data
+    output.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=output.parent) as temp:
+        package = Path(temp) / output.name
+        with ZipFile(package, "w") as archive:
+            for name, data in sorted(files.items()):
+                archive.writestr(ZipInfo(name), data, compress_type=ZIP_DEFLATED)
+        with ZipFile(package) as archive:
+            if archive.testzip() is not None:
+                raise ValueError("パッケージの整合性検証に失敗しました")
+        package.replace(output)
+
+
+def main():
+    root = Path(__file__).resolve().parents[1]
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--bootlogo", type=Path, help="照合済みのv0.3起動BMP")
+    parser.add_argument("--output", type=Path, help="検証パッケージの出力先")
+    args = parser.parse_args()
+    default = "RETRO-with-boot.muxthm" if args.bootlogo else "RETRO.muxthm"
+    build(root / "theme" / "RETRO", args.bootlogo, args.output or root / "dist" / default)
 
 
 if __name__ == "__main__":
