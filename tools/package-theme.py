@@ -10,12 +10,24 @@ def main() -> None:
     files = sorted(path for path in theme.rglob("*") if path.is_file())
     if not (theme / "version.txt").is_file():
         raise SystemExit("テーマのバージョン定義が見つかりません")
+    required = (
+        "640x480/scheme/muxlaunch.ini", "640x480/scheme/muxapp.ini",
+        "640x480/scheme/muxplore.ini", "640x480/scheme/muxcollect.ini",
+        "640x480/scheme/muxhistory.ini", "scheme/global.ini",
+        "image/wall/muxlaunch.png", "image/screensaver.mp4",
+    )
+    for relative in required:
+        if not (theme / relative).is_file():
+            raise SystemExit(f"必須ファイルが見つかりません: {relative}")
     for path in files:
         relative = path.relative_to(theme)
         if (
             path.is_symlink()
             or not path.resolve().is_relative_to(theme.resolve())
-            or relative.parts[0] not in {"version.txt", "name.txt", "credits.txt", "glyph", "image", "scheme"}
+            or (
+                relative.parts[0] not in {"version.txt", "name.txt", "credits.txt", "glyph", "image", "scheme"}
+                and relative.parts[:2] != ("640x480", "scheme")
+            )
             or path.name.lower() in {"bootlogo.bmp", "bootlogo.png"}
         ):
             raise SystemExit(f"試作に含められないファイルです: {relative}")
