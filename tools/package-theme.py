@@ -65,6 +65,7 @@ def build(theme, bootlogo, output):
             relative.as_posix() in {"version.txt", "name.txt", "credits.txt"}
             or (len(relative.parts) > 1 and relative.parts[0] in {"glyph", "image", "scheme"})
             or relative.parts[:2] == ("640x480", "scheme")
+            or relative.as_posix() == "640x480/image/none_box.png"
         )
         if not allowed or path.stem.lower() in {"bootlogo", "battery_charge", "charge"}:
             raise ValueError(f"試作に含められないファイルです {relative}")
