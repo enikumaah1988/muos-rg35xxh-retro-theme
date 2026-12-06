@@ -1,0 +1,39 @@
+# RETROの全画面レビュー
+
+対象はRG35XX H / Andromeda 2606.0 / 640×480です。以下はパッケージの設定を使ったPC上の静的プレビューです。実機画面の取得と同一視せず、ドラフトPRの最新HEADをレビューしてください。
+
+![全画面一覧](retro-contact-sheet.png)
+
+[選択状態の比較](R02-selection-states.png) · [ヘッダー状態の比較](R02-header-states.png) · [スクリーンセーバーGIF](R12-screensaver.gif) · [設定・素材参照](render-references.json) · [レビュー台帳](review-log.md)
+
+| ID | 画面 |
+| --- | --- |
+| R01 | [起動画面](R01-boot.png) |
+| R02 | [メインメニュー](R02-main-menu.png) |
+| R03 | [ゲーム機種選択](R03-system-selection.png) |
+| R04 | [ゲーム一覧](R04-game-list.png) |
+| R05 | [コレクション](R05-collection.png) |
+| R06 | [履歴](R06-history.png) |
+| R07 | [アプリ](R07-applications.png) |
+| R08 | [設定](R08-settings.png) |
+| R09 | [情報](R09-information.png) |
+| R10 | [ゲーム詳細情報](R10-game-details.png) |
+| R11 | [ダイアログ](R11-dialogue.png) |
+| R12 | [スクリーンセーバー](R12-screensaver.png) |
+| R13 | [再起動](R13-reboot.png) |
+| R14 | [終了](R14-shutdown.png) |
+| R15 | [充電](R15-charge.png) |
+
+## 素材と実装との差
+
+パッケージ内の画像・グリフ・動画のうち、制作済みv0.3原本とSHA-256が一致するものを使用しました。出所が確定していない標準フォールバックは記号グリフに置換しています。R01とR15は専用充電素材がない場合の流用経路として同じv0.3起動BMPを表示します。R12のGIFは元の3.2秒MP4を12fpsで確認用に変換したものです。
+
+両テーマのゲーム名・アートは共通のダミーデータです。公式Noto Sans JPは文字描画だけに使いました。TTFは同梱していません。LVGLとの差、メニュー情報・文字の省略、フッター操作、動作・起動・動画の実機検証状況は[共通のプレビュー手順](https://github.com/enikumaah1988/muos-rg35xxh-personal-config/tree/implementation-preparation/docs/preview-guide.md)を参照してください。
+
+## 再生成
+
+[公開プレビューの生成手順](https://github.com/enikumaah1988/muos-rg35xxh-personal-config/tree/implementation-preparation/docs/github-review-workflow.md)の公開入力を使用します。画像と動画の差し替えはレビュー入力だけに適用し、実装済みパッケージの構成やデザインは変更していません。
+
+## ライセンス確認
+
+MustardOSはGPLv3を掲示し、公式資料は画像フォールバックを説明しています。実機収録の各画像・改変素材まで個別に適用できる根拠は揃っていません。Font SoftwareのOFL条件と、そのフォントで描画したPNGの条件を区別しています。[MustardOS利用条件](https://muos.dev/docs/tou) · [公式テーマリポジトリ](https://github.com/MustardOS/theme) · [OFL FAQ](https://openfontlicense.org/ofl-faq/)
