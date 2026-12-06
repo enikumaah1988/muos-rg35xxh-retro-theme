@@ -1,0 +1,21 @@
+[
+  {
+    "package": "RETRO.muxthm",
+    "entries": 164,
+    "added": [
+      "640x480/image/none_box.png"
+    ],
+    "unchanged": 163,
+    "sha256": "ac138a9d659c20f5767f42f621d278a02366f732c6ad2bdf07536b0f53373acc"
+  },
+  {
+    "package": "RETRO-with-boot.muxthm",
+    "entries": 165,
+    "added": [
+      "640x480/image/none_box.png"
+    ],
+    "unchanged": 164,
+    "sha256": "63ed5c7921a4e114321f2b13f3b56a5885498d56064e3c949ba8434a936f0805"
+  }
+]
+

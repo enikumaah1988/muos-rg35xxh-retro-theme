@@ -1,0 +1,104 @@
+{
+  "settings": {
+    "boxart": 0,
+    "boxartalign": 8,
+    "boxartscale": 35,
+    "boxartpadding": 0,
+    "boxartplaceholder": 1,
+    "gridmodecontent": 0
+  },
+  "source_svg_sha256": "ca5da972d2176bab966cd16b2ee0e9a1b2a3ab96ced4edbffcaa6038b92bcd67",
+  "asset": "640x480/image/none_box.png",
+  "png_sha256": "d7db6d93f3a183b99cae2f38b9229b3b23a354840c3a2732b0744f367c3e5dc6",
+  "frames": {
+    "R04": {
+      "fixture": "portrait",
+      "source_dimensions": [
+        135,
+        300
+      ],
+      "raster_xywh": [
+        466,
+        46,
+        174,
+        388
+      ],
+      "center": [
+        553.0,
+        240.0
+      ],
+      "fallback_xywh": [
+        384,
+        176,
+        256,
+        128
+      ],
+      "left_and_chrome_unchanged": true
+    },
+    "transition": {
+      "same_raster_on_return": true,
+      "initial_hypothesis": [
+        384,
+        46,
+        256,
+        128
+      ],
+      "inherit_right_mid_hypothesis": [
+        384,
+        176,
+        256,
+        128
+      ],
+      "device_verified": false
+    },
+    "R05": {
+      "fixture": "square",
+      "source_dimensions": [
+        240,
+        240
+      ],
+      "raster_xywh": [
+        416,
+        128,
+        224,
+        224
+      ],
+      "center": [
+        528.0,
+        240.0
+      ],
+      "fallback_xywh": [
+        384,
+        176,
+        256,
+        128
+      ],
+      "left_and_chrome_unchanged": true
+    },
+    "R06": {
+      "fixture": "landscape",
+      "source_dimensions": [
+        320,
+        160
+      ],
+      "raster_xywh": [
+        416,
+        184,
+        224,
+        112
+      ],
+      "center": [
+        528.0,
+        240.0
+      ],
+      "fallback_xywh": [
+        384,
+        176,
+        256,
+        128
+      ],
+      "left_and_chrome_unchanged": true
+    }
+  }
+}
+

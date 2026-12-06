@@ -1,0 +1,462 @@
+{
+  "packages": [
+    {
+      "file": "RETRO.muxthm",
+      "entries": 164,
+      "changed": [
+        "640x480/scheme/muxlaunch.ini"
+      ],
+      "before": "26c5fb7422e6fbd6616bdf45162411f7f320bfd22c4efb4dfeafbf499d96f67b",
+      "after": "4c28084eee7dec959b8f04b01a48597cf1777961dd46a9ea995054e554c14ec4"
+    },
+    {
+      "file": "RETRO-with-boot.muxthm",
+      "entries": 165,
+      "changed": [
+        "640x480/scheme/muxlaunch.ini"
+      ],
+      "before": "b587051988103a45d0a9a74bc73aca03b1a4b870e3db5619a99c3efb7b2b04b5",
+      "after": "1910ae226a633bb31e8c16dd8c8e5a5c2247c9fa4d0e386f492ea5e49215052a"
+    }
+  ],
+  "scope": {
+    "resolution": [
+      640,
+      480
+    ],
+    "glyph_setting": 88,
+    "runtime_theme_value": -2,
+    "layers": [
+      "package:scheme/global.ini",
+      "package:640x480/scheme/muxlaunch.ini"
+    ]
+  },
+  "grid_xywh": [
+    16,
+    66,
+    608,
+    348
+  ],
+  "cell_chrome_gap_px": [
+    29,
+    29
+  ],
+  "selection_states": [
+    {
+      "selection": "explore",
+      "changed_bounds": [
+        26,
+        73,
+        158,
+        233
+      ],
+      "cells": [
+        {
+          "id": "explore",
+          "cell": [
+            26,
+            73,
+            158,
+            233
+          ],
+          "svg_canvas": [
+            48,
+            77,
+            136,
+            165
+          ],
+          "svg_visible": [
+            49,
+            78,
+            135,
+            164
+          ],
+          "label_box": [
+            31,
+            200,
+            153,
+            227
+          ],
+          "label_visible": [
+            66,
+            200,
+            118,
+            218
+          ],
+          "lines": [
+            "ゲーム"
+          ],
+          "canvas_label_gap": 35
+        },
+        {
+          "id": "collection",
+          "cell": [
+            178,
+            73,
+            310,
+            233
+          ],
+          "svg_canvas": [
+            200,
+            77,
+            288,
+            165
+          ],
+          "svg_visible": [
+            201,
+            78,
+            287,
+            164
+          ],
+          "label_box": [
+            183,
+            200,
+            305,
+            227
+          ],
+          "label_visible": [
+            192,
+            200,
+            297,
+            216
+          ],
+          "lines": [
+            "コレクション"
+          ],
+          "canvas_label_gap": 35
+        },
+        {
+          "id": "history",
+          "cell": [
+            330,
+            73,
+            462,
+            233
+          ],
+          "svg_canvas": [
+            352,
+            77,
+            440,
+            165
+          ],
+          "svg_visible": [
+            353,
+            78,
+            439,
+            164
+          ],
+          "label_box": [
+            335,
+            200,
+            457,
+            227
+          ],
+          "label_visible": [
+            353,
+            200,
+            441,
+            218
+          ],
+          "lines": [
+            "プレイ履歴"
+          ],
+          "canvas_label_gap": 35
+        },
+        {
+          "id": "apps",
+          "cell": [
+            482,
+            73,
+            614,
+            233
+          ],
+          "svg_canvas": [
+            504,
+            77,
+            592,
+            165
+          ],
+          "svg_visible": [
+            505,
+            78,
+            591,
+            164
+          ],
+          "label_box": [
+            487,
+            200,
+            609,
+            227
+          ],
+          "label_visible": [
+            523,
+            200,
+            572,
+            216
+          ],
+          "lines": [
+            "アプリ"
+          ],
+          "canvas_label_gap": 35
+        },
+        {
+          "id": "info",
+          "cell": [
+            26,
+            247,
+            158,
+            407
+          ],
+          "svg_canvas": [
+            48,
+            251,
+            136,
+            339
+          ],
+          "svg_visible": [
+            49,
+            252,
+            135,
+            338
+          ],
+          "label_box": [
+            31,
+            374,
+            153,
+            401
+          ],
+          "label_visible": [
+            56,
+            374,
+            128,
+            392
+          ],
+          "lines": [
+            "端末情報"
+          ],
+          "canvas_label_gap": 35
+        },
+        {
+          "id": "config",
+          "cell": [
+            178,
+            247,
+            310,
+            407
+          ],
+          "svg_canvas": [
+            200,
+            251,
+            288,
+            339
+          ],
+          "svg_visible": [
+            201,
+            252,
+            287,
+            338
+          ],
+          "label_box": [
+            183,
+            374,
+            305,
+            401
+          ],
+          "label_visible": [
+            227,
+            374,
+            262,
+            391
+          ],
+          "lines": [
+            "設定"
+          ],
+          "canvas_label_gap": 35
+        },
+        {
+          "id": "reboot",
+          "cell": [
+            330,
+            247,
+            462,
+            407
+          ],
+          "svg_canvas": [
+            352,
+            251,
+            440,
+            339
+          ],
+          "svg_visible": [
+            353,
+            252,
+            439,
+            338
+          ],
+          "label_box": [
+            335,
+            374,
+            457,
+            401
+          ],
+          "label_visible": [
+            369,
+            374,
+            422,
+            392
+          ],
+          "lines": [
+            "再起動"
+          ],
+          "canvas_label_gap": 35
+        },
+        {
+          "id": "shutdown",
+          "cell": [
+            482,
+            247,
+            614,
+            407
+          ],
+          "svg_canvas": [
+            504,
+            251,
+            592,
+            339
+          ],
+          "svg_visible": [
+            505,
+            252,
+            591,
+            338
+          ],
+          "label_box": [
+            487,
+            374,
+            609,
+            401
+          ],
+          "label_visible": [
+            513,
+            374,
+            582,
+            392
+          ],
+          "lines": [
+            "電源オフ"
+          ],
+          "canvas_label_gap": 35
+        }
+      ]
+    },
+    {
+      "selection": "collection",
+      "changed_bounds": [
+        178,
+        73,
+        310,
+        233
+      ],
+      "cells": null
+    },
+    {
+      "selection": "history",
+      "changed_bounds": [
+        330,
+        73,
+        462,
+        233
+      ],
+      "cells": null
+    },
+    {
+      "selection": "apps",
+      "changed_bounds": [
+        482,
+        73,
+        614,
+        233
+      ],
+      "cells": null
+    },
+    {
+      "selection": "info",
+      "changed_bounds": [
+        26,
+        247,
+        158,
+        407
+      ],
+      "cells": null
+    },
+    {
+      "selection": "config",
+      "changed_bounds": [
+        178,
+        247,
+        310,
+        407
+      ],
+      "cells": null
+    },
+    {
+      "selection": "reboot",
+      "changed_bounds": [
+        330,
+        247,
+        462,
+        407
+      ],
+      "cells": null
+    },
+    {
+      "selection": "shutdown",
+      "changed_bounds": [
+        482,
+        247,
+        614,
+        407
+      ],
+      "cells": null
+    }
+  ],
+  "long_label_20px": {
+    "id": "collection",
+    "cell": [
+      178,
+      73,
+      310,
+      233
+    ],
+    "svg_canvas": [
+      200,
+      77,
+      288,
+      165
+    ],
+    "svg_visible": [
+      201,
+      78,
+      287,
+      164
+    ],
+    "label_box": [
+      183,
+      167,
+      305,
+      227
+    ],
+    "label_visible": [
+      184,
+      167,
+      304,
+      217
+    ],
+    "lines": [
+      "最近遊んだゲ",
+      "ームの記録"
+    ],
+    "canvas_label_gap": 2
+  }
+}
+

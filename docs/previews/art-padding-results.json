@@ -1,0 +1,189 @@
+{
+  "settings": {
+    "boxart": 0,
+    "boxartalign": 8,
+    "boxartscale": 35,
+    "boxartpadding": 17,
+    "boxartpaddiv": 3,
+    "boxartplaceholder": 1
+  },
+  "frames": {
+    "R04": {
+      "original_size": [
+        135,
+        300
+      ],
+      "old": {
+        "object_xywh": [
+          466,
+          46,
+          174,
+          388
+        ],
+        "image_xywh": [
+          466,
+          46,
+          174,
+          388
+        ]
+      },
+      "new": {
+        "object_xywh": [
+          434,
+          30,
+          206,
+          420
+        ],
+        "image_xywh": [
+          450,
+          46,
+          174,
+          388
+        ]
+      }
+    },
+    "transition": {
+      "inherit_padding": {
+        "object_xywh": [
+          352,
+          160,
+          288,
+          160
+        ],
+        "image_xywh": [
+          368,
+          176,
+          256,
+          128
+        ]
+      },
+      "initial_top_right": {
+        "object_xywh": [
+          384,
+          46,
+          256,
+          128
+        ],
+        "image_xywh": [
+          384,
+          46,
+          256,
+          128
+        ]
+      },
+      "same_raster_on_return": true,
+      "device_verified": false
+    },
+    "極端に縦長": {
+      "object_xywh": [
+        584,
+        30,
+        56,
+        420
+      ],
+      "image_xywh": [
+        600,
+        46,
+        24,
+        388
+      ]
+    },
+    "極端に横長": {
+      "object_xywh": [
+        384,
+        219,
+        256,
+        42
+      ],
+      "image_xywh": [
+        400,
+        235,
+        224,
+        10
+      ]
+    },
+    "縦長（上下に余白が残る例）": {
+      "object_xywh": [
+        384,
+        56,
+        256,
+        368
+      ],
+      "image_xywh": [
+        400,
+        72,
+        224,
+        336
+      ]
+    },
+    "R05": {
+      "original_size": [
+        240,
+        240
+      ],
+      "old": {
+        "object_xywh": [
+          416,
+          128,
+          224,
+          224
+        ],
+        "image_xywh": [
+          416,
+          128,
+          224,
+          224
+        ]
+      },
+      "new": {
+        "object_xywh": [
+          384,
+          112,
+          256,
+          256
+        ],
+        "image_xywh": [
+          400,
+          128,
+          224,
+          224
+        ]
+      }
+    },
+    "R06": {
+      "original_size": [
+        320,
+        160
+      ],
+      "old": {
+        "object_xywh": [
+          416,
+          184,
+          224,
+          112
+        ],
+        "image_xywh": [
+          416,
+          184,
+          224,
+          112
+        ]
+      },
+      "new": {
+        "object_xywh": [
+          384,
+          168,
+          256,
+          144
+        ],
+        "image_xywh": [
+          400,
+          184,
+          224,
+          112
+        ]
+      }
+    }
+  }
+}
+
