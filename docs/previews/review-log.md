@@ -9,7 +9,10 @@
 | R-REVIEW-001 | R02〜R11 | 代替アイコンを使用する箇所はレイアウトを確認し、元素材の形状は実機または許可済み資料で確認する | 未確認 |
 | R-REVIEW-002 | R01 / R12〜R15 | 起動・電源表示、動画ループと復帰、共有ブート領域の挙動を予備SDで確認する | 実機待ち |
 | R-REVIEW-003 | R02 | B案を [`9983fe2db516`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/9983fe2db5168a2b5e414b2144baf1df746aca72) で実装。[静的検証](R-REVIEW-003.md)で時刻5形式・状態4種を確認 | 独立静的PASS・実機待ち |
-| R-REVIEW-004 | R03 | 機種アイコンを [`e2d7d72e6a22`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/e2d7d72e6a2267e8f797f0acb3feb46abd7db74a) で実装。[静的検証と残課題](R-REVIEW-004-005.md) | 静的PASS・再レビュー待ち・実機未検証 |
-| R-REVIEW-005 | R07 | アプリアイコンを [`e2d7d72e6a22`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/e2d7d72e6a2267e8f797f0acb3feb46abd7db74a) で実装。[静的検証と残課題](R-REVIEW-004-005.md) | 静的PASS・再レビュー待ち・実機未検証 |
+| R-REVIEW-004 | R03 | 機種アイコンを [`e2d7d72e6a22`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/e2d7d72e6a2267e8f797f0acb3feb46abd7db74a) で実装。[静的検証と残課題](R-REVIEW-004-005.md) | 独立静的PASS・実機待ち |
+| R-REVIEW-005 | R07 | アプリアイコンを [`e2d7d72e6a22`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/e2d7d72e6a2267e8f797f0acb3feb46abd7db74a) で実装。[静的検証と残課題](R-REVIEW-004-005.md) | 独立静的PASS・実機待ち |
+| R-REVIEW-006 | R02・R03・R07 | 3pxの緑枠と薄い選択背景。[対応 `8ff3abcc5ee4`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/8ff3abcc5ee449ff675b82b38ace66c49ee28528) · [比較と検証](R-REVIEW-006-013-014.md) | 静的PASS・再レビュー待ち・実機未検証 |
+| R-REVIEW-013 | R03 | 選択中の長い名称を下段表示。略称はテーマ単体で指定不可。[対応 `8ff3abcc5ee4`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/8ff3abcc5ee449ff675b82b38ace66c49ee28528) · [比較と検証](R-REVIEW-006-013-014.md) | 静的PASS・再レビュー待ち・実機未検証 |
+| R-REVIEW-014 | R03・R07 | 現行と13案の図柄比較。[対応 `8ff3abcc5ee4`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/8ff3abcc5ee449ff675b82b38ace66c49ee28528) · [比較と検証](R-REVIEW-006-013-014.md) | 図柄レビュー待ち・実装素材未変更 |
 
 レビュー時にPRの最新HEADを記録し、前回のレビュー済みSHAとの差分を比較します。新規指摘は未使用の R-REVIEW-番号 を付けます。指摘ID、結果、対応コミット、再レビュー結果をPRコメント・Issue・この台帳のいずれかに残し、相互リンクします。
