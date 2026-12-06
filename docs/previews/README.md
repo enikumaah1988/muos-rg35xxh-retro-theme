@@ -53,3 +53,5 @@ MustardOSはGPLv3を掲示し、公式資料は画像フォールバックを説
 [R-REVIEW-006 リストC案の5画面比較](R-REVIEW-006-list-C.md)
 
 [R-REVIEW-008・009 アート配置と代替画像B案](R-REVIEW-008-009.md)
+
+[R-REVIEW-008 余白B案・新旧比較と推奨設定](R-REVIEW-008-padding-B.md)
