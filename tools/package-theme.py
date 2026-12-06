@@ -9,8 +9,9 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 
 BOOT_SHA256 = "6a5d1f20097c9ca248272152fec0d589d45ce251091a23aed7986ff279e0d22d"
+DISTRIBUTION_NOTICES = ("LICENSE", "LICENSE-ASSETS", "NOTICE.md")
 REQUIRED = (
-    "name.txt", "version.txt", "scheme/global.ini",
+    "name.txt", "version.txt", "credits.txt", "scheme/global.ini",
     "640x480/scheme/muxlaunch.ini", "640x480/scheme/muxapp.ini",
     "640x480/scheme/muxplore.ini", "640x480/scheme/muxcollect.ini",
     "640x480/scheme/muxhistory.ini", "image/wall/muxlaunch.png",
@@ -70,7 +71,13 @@ def build(theme, bootlogo, output):
         if not allowed or path.stem.lower() in {"bootlogo", "battery_charge", "charge"}:
             raise ValueError(f"試作に含められないファイルです {relative}")
         files[relative.as_posix()] = path.read_bytes()
-    files.update(catalogue_grid(theme.parents[1]))
+    root = theme.parents[1]
+    for name in DISTRIBUTION_NOTICES:
+        notice = root / name
+        if notice.is_symlink() or not notice.is_file():
+            raise ValueError(f"必須の配布通知が見つかりません {name}")
+        files[name] = notice.read_bytes()
+    files.update(catalogue_grid(root))
     if bootlogo:
         data = bootlogo.read_bytes()
         if hashlib.sha256(data).hexdigest() != BOOT_SHA256:

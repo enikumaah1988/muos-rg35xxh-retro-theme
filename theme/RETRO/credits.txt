@@ -1,1 +1,6 @@
 RETRO / RG35XX H
+作者 enikumaah
+Copyright (c) 2026 enikumaah
+制作支援 ChatGPT / OpenAI Codex
+独自コード・設定 MIT / 独自素材・文書 CC BY 4.0
+適用範囲と第三者の条件は NOTICE.md を参照

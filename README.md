@@ -7,8 +7,12 @@ MustardOS 2606.0 Andromeda、RG35XX H本体の640×480専用テーマです。�
 - [素材・コードの出所とライセンス台帳](docs/provenance-and-licenses.md) · [変更履歴](CHANGELOG.md)
 - [予備SDの実機検証項目](docs/device-validation.md) · [リリース準備の対応結果](docs/release-readiness.md)
 
-通常版は164件、起動画面付き版は165件です。両版にRETRO専用のCatalogue画像52パスがあり、起動画面付き版だけに照合済みv0.3の起動BMPを収録します。通常版の適用でも、Andromedaは既定の起動BMPを共有ブート領域へ書き込み、充電BMPへ流用する場合があります。予備SDでのMONO復元確認と適用承認を先に行います。
+通常版は167件、起動画面付き版は168件です。両版にRETRO専用のCatalogue画像52パスがあり、起動画面付き版だけに照合済みv0.3の起動BMPを収録します。通常版の適用でも、Andromedaは既定の起動BMPを共有ブート領域へ書き込み、充電BMPへ流用する場合があります。予備SDでのMONO復元確認と適用承認を先に行います。
 
-現時点の候補ビルドはローカルでの検証用です。正式配布の判断には実機検証と素材・コードの配布条件の確定が必要です。認証情報、端末固有の機密設定、個人情報、ROM、BIOS、セーブデータ、実機ログ・バックアップはローカルで管理します。
+現時点の候補ビルドはローカルでの検証用です。正式配布には実機検証と第三者権利の未確認事項の解消が必要です。認証情報、端末固有の機密設定、個人情報、ROM、BIOS、セーブデータ、実機ログ・バックアップはローカルで管理します。
+
+## ライセンスとクレジット
+
+作者は **enikumaah**、制作支援は **ChatGPT / OpenAI Codex** です。作者が権利を有する独自コード・設定は [MIT](LICENSE)、独自画像・動画・文書は [CC BY 4.0](LICENSE-ASSETS) です。第三者素材と上流由来コードには元の条件が優先されます。両パッケージに原文・[通知](NOTICE.md)・クレジットを同梱します。
 
 `theme/RETRO/` が実装、`materials/source/` と `materials/working/` が受領時のv0.3の記録です。現在の素材対応は `materials/catalogue-grid.json` に記載しています。[作業ドラフトPR #1](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1)

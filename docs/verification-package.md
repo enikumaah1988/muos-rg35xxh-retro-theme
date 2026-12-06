@@ -23,11 +23,11 @@ python tools/package-theme.py --bootlogo materials/working/bootlogo.bmp --output
 
 | 候補 | 件数 | SHA-256 |
 | --- | ---: | --- |
-| `RETRO.muxthm` | 164 | `d01c28af11213d0d9627576c07195ffb988418a9a139422f38217f1cddf15bd6` |
-| `RETRO-with-boot.muxthm` | 165 | `5c25563c32d59437343f1e2f53b2b2822df3428781ae160ed24680c75180f622` |
+| `RETRO.muxthm` | 167 | `94f2887b8791d6ef45d7b6a55a733805abe9423ab32805e82978b28b1ed526ef` |
+| `RETRO-with-boot.muxthm` | 168 | `96dc75faa374ecef938964fba4710588efa3aea2c0dc88be5552fa5dd1a46d3d` |
 
-両版にテーマ入力112件とRETRO専用Catalogue画像52件を収録します。起動画面付き版のみ `640x480/image/bootlogo.bmp` を追加します。BMPは640×480、24bit、非圧縮BI_RGB、画素オフセット54。動画はH.264、yuv420p、640×480、30fps、96フレーム、3.2秒、無音です。全パス・バイト数・SHA-256・出所・有効設定は[固定台帳](release-package-manifest.json)を参照してください。
+両版にテーマ入力112件（作者表記を含む `credits.txt` を含む）、RETRO専用Catalogue画像52件、原文2件と通知1件（`LICENSE`、`LICENSE-ASSETS`、`NOTICE.md`）を収録します。起動画面付き版のみ `640x480/image/bootlogo.bmp` を追加します。BMPは640×480、24bit、非圧縮BI_RGB、画素オフセット54。動画はH.264、yuv420p、640×480、30fps、96フレーム、3.2秒、無音です。全パス・バイト数・SHA-256・出所・有効設定は[固定台帳](release-package-manifest.json)を参照してください。
 
-クリーンなレビュー基準HEAD `686adc5ae38336909735db657ff4daa8e818ec6d` から再構築しました。直前の手元の試作に対して5つのINIと3つの識別テキストの改行・末尾空行が違い、設定値と表示内容は同じです。各レビュー文書にある当時の試作ハッシュは履歴です。現行候補の検証にはこの台帳のハッシュを使用します。
+RC-03承認後の候補は、直前の監査済み候補に対して英語原文2件・通知1件を追加し、既存の `credits.txt` を更新しました。画像・動画・スキーム・Catalogueは前候補とバイト一致です。各レビュー文書にある当時の試作ハッシュは履歴です。現行候補の検証にはこの台帳のハッシュを使用します。
 
 通常版の適用でもAndromedaの標準処理が既定の起動BMPを共有領域へコピーする場合があります。専用充電画像がない場合は起動BMPを充電BMPへコピーします。両版で適用前・直後・再起動後のハッシュを採り、MONOへ切り戻せることを予備SDで確認します。[実機検証項目](device-validation.md)

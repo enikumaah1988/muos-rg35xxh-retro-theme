@@ -16,6 +16,7 @@ from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 VARIANTS = ("RETRO.muxthm", "RETRO-with-boot.muxthm")
+DISTRIBUTION_NOTICES = ("LICENSE", "LICENSE-ASSETS", "NOTICE.md")
 BOOT = "640x480/image/bootlogo.bmp"
 SOURCE_ARCHIVE = "materials/source/RETRO_materials_v0.3.zip"
 MANIFEST = ROOT / "docs/release-package-manifest.json"
@@ -108,7 +109,7 @@ def read_packages(output, expected):
     normal, with_boot = package_data
     require(set(with_boot) - set(normal) == {BOOT} and all(with_boot[k] == v for k, v in normal.items()),
             "両パッケージの差分が起動BMPだけではありません")
-    require((len(normal), len(with_boot)) == (164, 165), "収録件数が基準と異なります")
+    require((len(normal), len(with_boot)) == (167, 168), "収録件数が基準と異なります")
     return normal, with_boot[BOOT], reports
 
 
@@ -212,6 +213,11 @@ def main():
         require(absolute.is_file() and not absolute.is_symlink(), f"収録入力の種別が異なります {name}")
         inventory[rel] = (name, absolute.read_bytes())
     require(len(inventory)==112, "テーマ収録入力が112件ではありません")
+    for name in DISTRIBUTION_NOTICES:
+        notice = ROOT / name
+        require(notice.is_file() and not notice.is_symlink(), f"配布通知が見つかりません {name}")
+        require(name not in inventory, f"配布通知の収録先が重複しています {name}")
+        inventory[name] = (name, notice.read_bytes())
     for row in catalogue:
         require(digest((ROOT/row["source"]).read_bytes())==row["sha256"], "Catalogue原本ハッシュが不一致です")
         selected = row.get("revision",row)
@@ -231,6 +237,13 @@ def main():
         run(sys.executable,tool,*params,"--output",str(output/name))
         run(sys.executable,str(ROOT/"tools/check-catalogue-grid.py"),str(output/name))
     normal, boot, variants=read_packages(output,expected)
+    copyright_notice = b"Copyright (c) 2026 enikumaah"
+    for name in ("LICENSE", "NOTICE.md", "credits.txt"):
+        require(copyright_notice in normal[name], f"作者表示が一致しません {name}")
+    for name in ("NOTICE.md", "credits.txt"):
+        require(b"ChatGPT / OpenAI Codex" in normal[name], f"制作支援の表示が見つかりません {name}")
+    require(normal["LICENSE"].startswith(b"MIT License") and
+            normal["LICENSE-ASSETS"].startswith(b"Attribution 4.0 International"), "ライセンス原文を確認できません")
     with TemporaryDirectory(dir=output) as second:
         for name in VARIANTS:
             params=("--bootlogo",str(ROOT/boot_src)) if name==VARIANTS[1] else ()
@@ -244,7 +257,7 @@ def main():
         kind=PurePosixPath(key).suffix.lower()
         byte_hash=digest(blob)
         roots=origin_by_hash.get(byte_hash,[])
-        require(kind in {".ini",".txt",".svg",".png",".bmp",".mp4"} and
+        require((key in DISTRIBUTION_NOTICES or kind in {".ini",".txt",".svg",".png",".bmp",".mp4"}) and
                 not blob.startswith((b"MZ",b"\x7fELF",b"#!")) and not SECRET_SIGNATURE.search(blob),
                 f"収録対象外の形式または秘密情報の疑いがあります {key}")
         info={"path":key,"bytes":len(blob),"sha256":byte_hash,"source":source,
@@ -261,6 +274,8 @@ def main():
             info["origin"]="r-review-014"
         elif key=="640x480/image/none_box.png":
             info["origin"]="r-review-009"
+        elif key in DISTRIBUTION_NOTICES or key=="credits.txt":
+            info["origin"]="rc-03-license-and-attribution"
         elif kind in {".ini",".txt"}:
             require("\x00" not in blob.decode("utf8"),f"テキスト形式が不正です {key}")
             info["origin"]="retro-integration"
@@ -273,7 +288,14 @@ def main():
 
     result={"packages":variants,"build_input_archive":{"path":SOURCE_ARCHIVE,"sha256":expected_sha,"entries":149,"working_differences":working_differences},
             "boot_bmp":inspect_bmp(boot),"screensaver_mp4":ffprobe_video(theme_root/"image/screensaver.mp4"),
-            "origin_counts":dict(totals),"effective_settings":effective_settings(normal),"files":files}
+            "origin_counts":dict(totals),"effective_settings":effective_settings(normal),
+            "distribution_notices":{
+                "author":"enikumaah","copyright":"Copyright (c) 2026 enikumaah",
+                "production_assistance":"ChatGPT / OpenAI Codex",
+                "original_code_and_configuration":"MIT",
+                "original_images_video_and_documentation":"CC-BY-4.0",
+                "bundled_paths":[*DISTRIBUTION_NOTICES,"credits.txt"]
+            },"files":files}
     if args.record:
         args.record.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
     else:

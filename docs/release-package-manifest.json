@@ -1,14 +1,14 @@
 {
   "packages": {
     "RETRO.muxthm": {
-      "sha256": "d01c28af11213d0d9627576c07195ffb988418a9a139422f38217f1cddf15bd6",
-      "bytes": 220291,
-      "entries": 164
+      "sha256": "94f2887b8791d6ef45d7b6a55a733805abe9423ab32805e82978b28b1ed526ef",
+      "bytes": 228266,
+      "entries": 167
     },
     "RETRO-with-boot.muxthm": {
-      "sha256": "5c25563c32d59437343f1e2f53b2b2822df3428781ae160ed24680c75180f622",
-      "bytes": 223293,
-      "entries": 165
+      "sha256": "96dc75faa374ecef938964fba4710588efa3aea2c0dc88be5552fa5dd1a46d3d",
+      "bytes": 231268,
+      "entries": 168
     }
   },
   "build_input_archive": {
@@ -39,7 +39,8 @@
   "origin_counts": {
     "v0.3": 142,
     "r-review-009": 1,
-    "retro-integration": 11,
+    "retro-integration": 10,
+    "rc-03-license-and-attribution": 4,
     "r-review-014": 10,
     "r-review-003-v0.3-derivative": 1
   },
@@ -229,6 +230,19 @@
     },
     "muxlaunch_date_padding_left": 112
   },
+  "distribution_notices": {
+    "author": "enikumaah",
+    "copyright": "Copyright (c) 2026 enikumaah",
+    "production_assistance": "ChatGPT / OpenAI Codex",
+    "original_code_and_configuration": "MIT",
+    "original_images_video_and_documentation": "CC-BY-4.0",
+    "bundled_paths": [
+      "LICENSE",
+      "LICENSE-ASSETS",
+      "NOTICE.md",
+      "credits.txt"
+    ]
+  },
   "files": [
     {
       "path": "640x480/image/bootlogo.bmp",
@@ -290,6 +304,30 @@
       "source": "theme/RETRO/640x480/scheme/muxplore.ini",
       "variants": "both",
       "origin": "retro-integration"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1066,
+      "sha256": "3993795c150b08ce6f338f553b7552acdc48b66b0c5ec9ec6a1899765a35c092",
+      "source": "LICENSE",
+      "variants": "both",
+      "origin": "rc-03-license-and-attribution"
+    },
+    {
+      "path": "LICENSE-ASSETS",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "source": "LICENSE-ASSETS",
+      "variants": "both",
+      "origin": "rc-03-license-and-attribution"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 1439,
+      "sha256": "966d450b096f7a5fef3cb050ecffbc65a6eef52ffcc5d2b841b6c30d9e3faa80",
+      "source": "NOTICE.md",
+      "variants": "both",
+      "origin": "rc-03-license-and-attribution"
     },
     {
       "path": "catalogue/Application/grid/640x480/app.png",
@@ -959,11 +997,11 @@
     },
     {
       "path": "credits.txt",
-      "bytes": 17,
-      "sha256": "ff9b024e5f7fb70551b01cba8c4f7cc2ef8dd442c7c40bc53e048742495eb9b7",
+      "bytes": 219,
+      "sha256": "d47204176d595be73a7b88def3ca05d5fb9209ba6ef9acf9036d4ffed3697ab5",
       "source": "theme/RETRO/credits.txt",
       "variants": "both",
-      "origin": "retro-integration"
+      "origin": "rc-03-license-and-attribution"
     },
     {
       "path": "glyph/footer/a.svg",

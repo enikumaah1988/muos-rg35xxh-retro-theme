@@ -3,7 +3,8 @@
 | 回 | 比較元HEAD | 変更 | 状態 |
 | --- | --- | --- | --- |
 | 1 | `b8ade4b51091b2bcd34da795f381bff855154d77` | GitHubから全15画面と参照情報を閲覧できるようにした | 初回の公開用静的検証 |
-| 2 | `686adc5ae38336909735db657ff4daa8e818ec6d` | [v1.0候補の独立総合レビュー](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7458925626) · [RC-01〜05対応](../release-readiness.md) | 条件付き静的PASS・実機と配布条件待ち |
+| 2 | `686adc5ae38336909735db657ff4daa8e818ec6d` | [v1.0候補の独立総合レビュー](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7458925626) · [RC-01〜05対応](../release-readiness.md) | 条件付き静的PASS・実機と第三者権利の確認待ち |
+| 3 | `d7cedbbe973a547805ce650c78980aaff521d971` | [RC-03の作者・ライセンス承認](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7459211110) · [原文・通知と候補再構築](../verification-package.md) | 静的PASS・正式配布保留 |
 
 | 指摘ID | 対象 | 確認事項 | 状態 |
 | --- | --- | --- | --- |
