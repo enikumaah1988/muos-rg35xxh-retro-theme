@@ -59,3 +59,5 @@ MustardOSはGPLv3を掲示し、公式資料は画像フォールバックを説
 [R-REVIEW-007 フッター配色B案・比較と静的検証](R-REVIEW-007-footer-B.md)
 
 [R-REVIEW-010 ダイアログB案・選択状態比較と静的検証](R-REVIEW-010-dialogue-B.md)
+
+[R-REVIEW-011 メインメニュー中央配置・88px・全8選択状態](R-REVIEW-011-main-menu.md)

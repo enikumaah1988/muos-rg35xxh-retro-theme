@@ -17,6 +17,7 @@
 | R-REVIEW-007 | R02〜R09・ヘルプ等 | [フッター配色B案の設定・比較・パッケージ差分](R-REVIEW-007-footer-B.md) | [独立静的PASS](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7458137569)・実機待ち |
 | R-REVIEW-008 | R04・R05・R06 | [余白B案の比較・推奨設定・静的検証](R-REVIEW-008-padding-B.md)で右16pxと最大幅224pxを確認。高さ上限に達する画像は上下余白0px | [独立静的PASS](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7457918743)・実機待ち |
 | R-REVIEW-009 | R04・R05・R06 | 透過ゲームパッドと切替時の位置継承を検証。[対応 `f31efc176e6a`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/f31efc176e6a3d1a7ebcfb27109b855749a5bd31) · [比較・静的検証](R-REVIEW-008-009.md) | [独立静的PASS](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7457744151)・実機待ち |
-| R-REVIEW-010 | R11・標準ダイアログ | [ダイアログB案の選択状態・設定・パッケージ差分](R-REVIEW-010-dialogue-B.md) | 独立静的再レビュー待ち・実機未検証 |
+| R-REVIEW-010 | R11・標準ダイアログ | [ダイアログB案の選択状態・設定・パッケージ差分](R-REVIEW-010-dialogue-B.md) | [独立静的PASS](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7458501905)・実機待ち |
+| R-REVIEW-011 | R02 | [メインメニュー中央配置・88pxの設定・全8選択状態・パッケージ差分](R-REVIEW-011-main-menu.md) | 独立静的再レビュー待ち・実機未検証 |
 
 レビュー時にPRの最新HEADを記録し、前回のレビュー済みSHAとの差分を比較します。新規指摘は未使用の R-REVIEW-番号 を付けます。指摘ID、結果、対応コミット、再レビュー結果をPRコメント・Issue・この台帳のいずれかに残し、相互リンクします。
