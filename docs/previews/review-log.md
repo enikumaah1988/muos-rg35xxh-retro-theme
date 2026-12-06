@@ -7,7 +7,7 @@
 | 3 | `d7cedbbe973a547805ce650c78980aaff521d971` | [RC-03の作者・ライセンス承認](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7459211110) · [原文・通知と候補再構築](../verification-package.md) | [独立静的PASS](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7459400322)・正式配布保留 |
 | 4 | `5d35da28a1b82c8ced66029e968789f3fe2babc8` | [第三者権利のファイル別棚卸し](../third-party-rights.md) · 候補・公開ZIP・画像を照合 | Bluetooth・機種外観等の追加確認、予備SDの実機検証待ち |
 | 5 | `68e3b4dcf613efd2492290ae948e440280197c9d` | [現行素材の維持方針](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7459595194) · [NOTICE同梱版の監査](../verification-package.md) · [予備SDの開始条件](../device-validation.md) | 全素材維持・権利の追加確認と実機検証待ち |
-| 6 | `c98ee814541ab816ef1628d747ab560ec2a7cff2` | [現行SD1・SD2を使用する検証手順](../device-validation.md)を追加。既存ローカルバックアップと基準パッケージの静的整合を確認 | ADB未検出・現行との照合、保全と復元確認、実機検証待ち |
+| 6 | `c98ee814541ab816ef1628d747ab560ec2a7cff2` | [現行SD1・SD2を使用する検証手順](../device-validation.md)を追加。既存ローカルバックアップと基準パッケージの静的整合を確認 | 現行との読み取り照合・対象の保全を進行。復元可能性の未確認範囲があり実機適用は保留 |
 
 | 指摘ID | 対象 | 確認事項 | 状態 |
 | --- | --- | --- | --- |
