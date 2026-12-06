@@ -30,6 +30,14 @@ def catalogue_grid(root):
         data = source.read_bytes()
         if hashlib.sha256(data).hexdigest() != entry["sha256"]:
             raise ValueError(f"Catalogue素材の照合に失敗しました {source.name}")
+        if revision := entry.get("revision"):
+            override = root / revision["source"]
+            approved_dir = root / "materials" / "revisions" / "r-review-014"
+            if override.parent != approved_dir or override.suffix != ".png" or override.is_symlink():
+                raise ValueError("Catalogue改訂のパスが不正です")
+            data = override.read_bytes()
+            if hashlib.sha256(data).hexdigest() != revision["sha256"]:
+                raise ValueError(f"Catalogue改訂素材の照合に失敗しました {override.name}")
         for key in entry["keys"]:
             if not key or any(c in key for c in "/\\:") or key in {".", ".."}:
                 raise ValueError(f"Catalogueのキーが不正です {key}")
@@ -93,3 +101,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

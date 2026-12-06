@@ -136,7 +136,11 @@
       "Nintendo N64",
       "Nintendo 64"
     ],
-    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/n64.png",
+      "sha256": "1c3fc90cddb0a1eb038121f1bc52148d8936b4ee51938139acb08157143d44b4"
+    }
   },
   {
     "kind": "Folder",
@@ -173,7 +177,11 @@
     "keys": [
       "Nintendo Game Boy Color"
     ],
-    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/gbc.png",
+      "sha256": "b7324fcdabf64c2bc025a4853fb2e01553b694b22e43b171f66843b7ce406777"
+    }
   },
   {
     "kind": "Folder",
@@ -192,7 +200,11 @@
       "Nintendo NES - Famicom",
       "Nintendo NES-Famicom"
     ],
-    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/fc.png",
+      "sha256": "a662ef99e54b2b81e876638c8880898f80891c431ab876c68f819d0c21178aea"
+    }
   },
   {
     "kind": "Folder",
@@ -275,7 +287,11 @@
     "keys": [
       "Sega Mega Drive - Genesis"
     ],
-    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/md.png",
+      "sha256": "1960fc910a612d3278dbf7e8c6538e1f8098144deaa6fcd07d8ed2638fbc7e92"
+    }
   },
   {
     "kind": "Folder",
@@ -365,7 +381,11 @@
     "keys": [
       "portmaster"
     ],
-    "evidence": "PortMaster"
+    "evidence": "PortMaster",
+    "revision": {
+      "source": "materials/revisions/r-review-014/portmaster.png",
+      "sha256": "999f595c95af800d510a0747f8cfe0b947d04b0e339a387ebd525d73812b90f8"
+    }
   },
   {
     "kind": "Application",
@@ -404,3 +424,4 @@
     "evidence": "Mustard Terminal"
   }
 ]
+

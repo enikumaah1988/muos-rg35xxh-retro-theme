@@ -1,0 +1,31 @@
+[
+  {
+    "package": "RETRO.muxthm",
+    "sha256": "bd6f2948364b93803867fb3dfc9461b243ac45810df77de1e07824552193b304",
+    "entries": 163,
+    "changed": [
+      "catalogue/Application/grid/640x480/portmaster.png",
+      "catalogue/Folder/grid/640x480/Nintendo 64.png",
+      "catalogue/Folder/grid/640x480/Nintendo Game Boy Color.png",
+      "catalogue/Folder/grid/640x480/Nintendo N64.png",
+      "catalogue/Folder/grid/640x480/Nintendo NES - Famicom.png",
+      "catalogue/Folder/grid/640x480/Nintendo NES-Famicom.png",
+      "catalogue/Folder/grid/640x480/Sega Mega Drive - Genesis.png"
+    ]
+  },
+  {
+    "package": "RETRO-with-boot.muxthm",
+    "sha256": "1a9fd6233d2d9ed267d120b619ba7160641adde1e86fa61b73d27ca326e6e617",
+    "entries": 164,
+    "changed": [
+      "catalogue/Application/grid/640x480/portmaster.png",
+      "catalogue/Folder/grid/640x480/Nintendo 64.png",
+      "catalogue/Folder/grid/640x480/Nintendo Game Boy Color.png",
+      "catalogue/Folder/grid/640x480/Nintendo N64.png",
+      "catalogue/Folder/grid/640x480/Nintendo NES - Famicom.png",
+      "catalogue/Folder/grid/640x480/Nintendo NES-Famicom.png",
+      "catalogue/Folder/grid/640x480/Sega Mega Drive - Genesis.png"
+    ]
+  }
+]
+
