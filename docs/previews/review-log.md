@@ -13,6 +13,6 @@
 | R-REVIEW-005 | R07 | アプリアイコンを [`e2d7d72e6a22`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/e2d7d72e6a2267e8f797f0acb3feb46abd7db74a) で実装。[静的検証と残課題](R-REVIEW-004-005.md) | 独立静的PASS・実機待ち |
 | R-REVIEW-006 | R02・R03・R07 | 3pxの緑枠と薄い選択背景。[対応 `8ff3abcc5ee4`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/8ff3abcc5ee449ff675b82b38ace66c49ee28528) · [比較と検証](R-REVIEW-006-013-014.md) | グリッド独立静的PASS・実機待ち |
 | R-REVIEW-013 | R03 | 選択中の長い名称を下段表示。略称はテーマ単体で指定不可。[対応 `8ff3abcc5ee4`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/8ff3abcc5ee449ff675b82b38ace66c49ee28528) · [比較と検証](R-REVIEW-006-013-014.md) · [任意略称はPersonal Config #1](https://github.com/enikumaah1988/muos-rg35xxh-personal-config/blob/implementation-preparation/docs/friendly-folder-abbreviations.md) | 条件付き独立静的PASS・実機待ち |
-| R-REVIEW-014 | R03・R07 | 承認済み5点を採用、現行6点を維持。SFC・PCEは候補のみ。[対応 `b1cc8afad1ef`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/b1cc8afad1ef0a95b5fc5c069b577c9f1b6622f6) · [比較と静的検証](R-REVIEW-014-adoption.md) | 静的PASS・SFC/PCE再レビュー待ち・実機未検証 |
+| R-REVIEW-014 | R03・R07 | SFC・PCEを加え承認済み7点を採用。両パッケージの差分はSFCの2キーとPCEの計3パス。[対応 `b4a1cdbf6f12`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/b4a1cdbf6f1287094f1069f0588771731140ac46) · [プレビューと静的検証](R-REVIEW-014-final.md) | 最終実装の静的再レビュー待ち・実機未検証 |
 
 レビュー時にPRの最新HEADを記録し、前回のレビュー済みSHAとの差分を比較します。新規指摘は未使用の R-REVIEW-番号 を付けます。指摘ID、結果、対応コミット、再レビュー結果をPRコメント・Issue・この台帳のいずれかに残し、相互リンクします。
