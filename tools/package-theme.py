@@ -1,6 +1,7 @@
 """RETROの検証用パッケージを組み立てる。"""
 import argparse
 import hashlib
+import json
 from pathlib import Path
 import struct
 from tempfile import TemporaryDirectory
@@ -15,6 +16,28 @@ REQUIRED = (
     "640x480/scheme/muxhistory.ini", "image/wall/muxlaunch.png",
     "image/reboot.png", "image/shutdown.png", "image/screensaver.mp4",
 )
+
+
+def catalogue_grid(root):
+    manifest = root / "materials" / "catalogue-grid.json"
+    entries = json.loads(manifest.read_text(encoding="utf-8"))
+    files = {}
+    for entry in entries:
+        kind = entry["kind"]
+        source = root / entry["source"]
+        if kind not in {"Folder", "Application"} or source.parent != root / "materials" / "working" / "catalogue_candidates" / kind / "grid":
+            raise ValueError("Catalogue素材のパスが不正です")
+        data = source.read_bytes()
+        if hashlib.sha256(data).hexdigest() != entry["sha256"]:
+            raise ValueError(f"Catalogue素材の照合に失敗しました {source.name}")
+        for key in entry["keys"]:
+            if not key or any(c in key for c in "/\\:") or key in {".", ".."}:
+                raise ValueError(f"Catalogueのキーが不正です {key}")
+            target = f"catalogue/{kind}/grid/640x480/{key}.png"
+            if target.casefold() in {name.casefold() for name in files}:
+                raise ValueError(f"Catalogueのキーが重複しています {target}")
+            files[target] = data
+    return files
 
 
 def build(theme, bootlogo, output):
@@ -38,6 +61,7 @@ def build(theme, bootlogo, output):
         if not allowed or path.stem.lower() in {"bootlogo", "battery_charge", "charge"}:
             raise ValueError(f"試作に含められないファイルです {relative}")
         files[relative.as_posix()] = path.read_bytes()
+    files.update(catalogue_grid(theme.parents[1]))
     if bootlogo:
         data = bootlogo.read_bytes()
         if hashlib.sha256(data).hexdigest() != BOOT_SHA256:

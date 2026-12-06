@@ -364,12 +364,14 @@
         "firmware-override:muxplore.ini"
       ],
       "assets": [
-        "package:glyph/default/folder.png",
-        "package:glyph/footer/a.svg",
-        "package:glyph/footer/b.svg",
-        "package:glyph/header/bluetooth_active.svg",
-        "package:glyph/header/capacity_70.svg",
-        "package:glyph/header/network_active.svg"
+        "catalogue/Folder/grid/640x480/Nintendo Game Boy.png",
+        "catalogue/Folder/grid/640x480/Nintendo Game Boy Advance.png",
+        "catalogue/Folder/grid/640x480/Nintendo SNES - SFC.png",
+        "catalogue/Folder/grid/640x480/Sony PlayStation.png",
+        "catalogue/Folder/grid/640x480/Sega Mega Drive - Genesis.png",
+        "catalogue/Folder/grid/640x480/NEC PC Engine.png",
+        "catalogue/Folder/grid/640x480/Arcade.png",
+        "catalogue/Folder/grid/640x480/default.png"
       ],
       "settings": {
         "background.BACKGROUND": "151515",
@@ -1221,18 +1223,14 @@
         "firmware-override:muxapp.ini"
       ],
       "assets": [
-        "package:glyph/default/app.png",
-        "package:glyph/default/archive.png",
-        "package:glyph/default/image.png",
-        "package:glyph/default/manual.png",
-        "package:glyph/default/music.png",
-        "package:glyph/default/task.png",
-        "package:glyph/default/video.png",
-        "package:glyph/footer/a.svg",
-        "package:glyph/footer/b.svg",
-        "package:glyph/header/bluetooth_active.svg",
-        "package:glyph/header/capacity_70.svg",
-        "package:glyph/header/network_active.svg"
+        "catalogue/Application/grid/640x480/archive.png",
+        "catalogue/Application/grid/640x480/task.png",
+        "catalogue/Application/grid/640x480/terminal.png",
+        "catalogue/Application/grid/640x480/portmaster.png",
+        "catalogue/Application/grid/640x480/retroarch.png",
+        "catalogue/Application/grid/640x480/ppsspp.png",
+        "catalogue/Application/grid/640x480/default.png",
+        "catalogue/Application/grid/640x480/default.png"
       ],
       "settings": {
         "background.BACKGROUND": "151515",
@@ -2321,6 +2319,6 @@
       "assets": "640x480/image/bootlogo.bmp",
       "settings": {}
     }
-  }
+  },
+  "catalogue_resolution": "catalogue-resolution-results.json"
 }
-
