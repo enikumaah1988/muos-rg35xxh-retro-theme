@@ -43,3 +43,5 @@ MustardOSはGPLv3を掲示し、公式資料は画像フォールバックを説
 [R-REVIEW-004・005 素材対応・静的検証](R-REVIEW-004-005.md)
 
 [R-REVIEW-006・013・014 選択表示・長い機種名・図柄案](R-REVIEW-006-013-014.md)
+
+[R-REVIEW-014 第2図柄案と実寸比較](R-REVIEW-014-redesign.md)
