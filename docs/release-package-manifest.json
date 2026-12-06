@@ -1,13 +1,13 @@
 {
   "packages": {
     "RETRO.muxthm": {
-      "sha256": "94f2887b8791d6ef45d7b6a55a733805abe9423ab32805e82978b28b1ed526ef",
-      "bytes": 228266,
+      "sha256": "207581c0e4569ac09e53773624b1a5008f91a56f4ce92695b93e365e4f26ce93",
+      "bytes": 228527,
       "entries": 167
     },
     "RETRO-with-boot.muxthm": {
-      "sha256": "96dc75faa374ecef938964fba4710588efa3aea2c0dc88be5552fa5dd1a46d3d",
-      "bytes": 231268,
+      "sha256": "b1573ee0e427565ab73071a9752f2725cfa583aa2289d5df4717c4f0c7521f43",
+      "bytes": 231529,
       "entries": 168
     }
   },
@@ -323,8 +323,8 @@
     },
     {
       "path": "NOTICE.md",
-      "bytes": 1439,
-      "sha256": "966d450b096f7a5fef3cb050ecffbc65a6eef52ffcc5d2b841b6c30d9e3faa80",
+      "bytes": 1926,
+      "sha256": "1ba3cf02412cc36131d7ce2eb394e1449dc0cc07de21103d7ecb6a4361d7423c",
       "source": "NOTICE.md",
       "variants": "both",
       "origin": "rc-03-license-and-attribution"

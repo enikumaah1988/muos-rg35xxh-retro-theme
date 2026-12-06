@@ -1,6 +1,6 @@
 # RETRO v1.0 第三者権利のファイル別棚卸し
 
-監査対象はドラフトPR #1の `5d35da28a1b82c8ced66029e968789f3fe2babc8` です。RC-03の作者・ライセンス反映は独立静的PASSです。以下は正式配布前に残る権利事項の棚卸しです。[独立再レビュー](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7459400322)
+監査対象はドラフトPR #1の `5d35da28a1b82c8ced66029e968789f3fe2babc8` です。RC-03の作者・ライセンス反映は独立静的PASSです。以下は正式配布前に残る権利事項の棚卸しです。後続の承認により、Bluetooth状態SVGを含む全素材を現在の実機検証候補に維持します。3つのTSVは棚卸し時点の判定と利用根拠の記録であり、差し替え候補の分類は今回の変更指示を意味しません。[現行素材の維持方針](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7459595194)[独立再レビュー](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7459400322)
 
 [公開ファイル](third-party-rights-public.tsv)・[原本ZIP内](third-party-rights-source-zip.tsv)・[候補パッケージ内](third-party-rights-package.tsv)のTSVに、対象範囲、パス、SHA-256、出所、適用ライセンス、懸念、判定、対応、確認根拠、関連ソースを記録しました。同一ファイルでも、GitHubで公開されるパス、ZIP内のパス、候補パッケージ内のパスを別行にしています。
 
@@ -21,7 +21,7 @@
 - **GitHub公開**の `theme/RETRO/glyph/header/bluetooth_active.svg`、`theme/RETRO/glyph/header/bluetooth_normal.svg` と、`materials/working/glyph/header/` の同名2点。原本ZIPにも2点あり、`generate_header.py` の `bt` 定義が元の輪郭です。
 - タイル合成の `docs/previews/retro-contact-sheet.png` や、`R02-header-normal.png`、`R02-header-offline.png`、`R03-system-selection.png`、`R07-applications.png` など、状態記号が表示される公開レビュー画像に影響します。TSVは過去の比較画像を含め、ヘッダーを継承する確認対象も個別に記録しています。
 
-Bluetooth SIGのガイドは、電子表示でRunic Bを単独使用する場合について、ライセンシーが機能の有効化を示す用途を条件に挙げています。RETROの接続／未接続表示、配布用SVG、公開レビュー画像が許諾範囲に入る根拠は確認できませんでした。**2点を差し替え候補**とし、先に利用根拠を確認します。許諾を確認できなければ、標準の素材探索へのフォールバックも含め、非商標の表示案を別工程で検討します。代替後は元の生成コード、公開ZIPと派生画像の扱いも見直す必要があります。[Bluetooth SIGの商標案内](https://www.bluetooth.com/develop-with-bluetooth/marketing-branding/) · [Runic Bの電子表示条件](https://www.bluetooth.com/wp-content/uploads/2023/08/BTLA_w_Brand_Guide.pdf#page=26)
+Bluetooth SIGのガイドは、電子表示でRunic Bを単独使用する場合について、ライセンシーが機能の有効化を示す用途を条件に挙げています。RETROの接続／未接続表示、配布用SVG、公開レビュー画像が許諾範囲に入る根拠は確認できませんでした。棚卸し時の分類は**差し替え候補**です。承認により `bluetooth_active.svg` と `bluetooth_normal.svg` を現行候補に維持し、電子表示・SVG再配布・公開原本ZIP・レビュー画像の利用根拠を正式配布前の確認事項として残します。根拠を確認できない場合は、対象パスと派生画像を基に公開範囲の見直しを提案します。[Bluetooth SIGの商標案内](https://www.bluetooth.com/develop-with-bluetooth/marketing-branding/) · [Runic Bの電子表示条件](https://www.bluetooth.com/wp-content/uploads/2023/08/BTLA_w_Brand_Guide.pdf#page=26)
 
 ### 優先度2　機種を想起させる輪郭
 
