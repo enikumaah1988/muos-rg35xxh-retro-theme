@@ -1,5 +1,7 @@
 # R-REVIEW-014 承認済みの採用とSFC・PCEの再レビュー
 
+このページは5点採用時点の記録です。[SFC・PCE最終採用と検証](R-REVIEW-014-final.md)を参照してください。
+
 [承認済み方針](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7456830602)
 
 | 状態 | 対象 |

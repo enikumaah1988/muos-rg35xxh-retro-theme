@@ -1,6 +1,8 @@
 """Andromeda 2606.0に対応するCatalogueの静的解決テスト。"""
 import argparse
-from pathlib import PurePosixPath
+import hashlib
+import json
+from pathlib import Path, PurePosixPath
 from zipfile import ZipFile
 
 EXTENSIONS = ("svg", "png", "apng", "jpg", "jpeg", "webp", "qoi", "tga", "gif", "bmp", "pcx")
@@ -56,12 +58,30 @@ def verify(names):
     assert all(PurePosixPath(p).parts[:1] != ("shared",) for p in names)
 
 
+def verify_revisions(archive, manifest):
+    entries = json.loads(manifest.read_text(encoding="utf-8"))
+    revisions = [entry for entry in entries if "revision" in entry]
+    assert len(entries) == 44 and len(revisions) == 7
+    names = set(archive.namelist())
+    for entry in revisions:
+        kind = entry["kind"]
+        for key in entry["keys"]:
+            path = resolve(names, kind, key, app=kind == "Application")
+            assert path == f"catalogue/{kind}/grid/640x480/{key}.png", key
+            assert hashlib.sha256(archive.read(path)).hexdigest() == entry["revision"]["sha256"], key
+    for key in ("Nintendo SNES - SFC", "NEC PC Engine"):
+        assert any(key in entry["keys"] for entry in revisions), key
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("package")
-    with ZipFile(parser.parse_args().package) as z:
+    parser.add_argument("--manifest", type=Path,
+                        default=Path(__file__).resolve().parents[1] / "materials/catalogue-grid.json")
+    args = parser.parse_args()
+    with ZipFile(args.package) as z:
         assert z.testzip() is None
         verify(set(z.namelist()))
-    print("PASS: Catalogue lookup")
-
+        verify_revisions(z, args.manifest)
+    print("PASS: Catalogue lookup and approved revisions")
 

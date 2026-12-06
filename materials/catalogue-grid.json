@@ -117,7 +117,11 @@
     "keys": [
       "NEC PC Engine"
     ],
-    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/pce.png",
+      "sha256": "68b53c17ccc7a89cf674061b4c9e02aa23e6b60f3f38af295ce84583f4e00025"
+    }
   },
   {
     "kind": "Folder",
@@ -214,7 +218,11 @@
       "Nintendo SNES - SFC",
       "Nintendo SNES-SFC"
     ],
-    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/sfc.png",
+      "sha256": "d9ff58faeae8bc322826e6e947a79ca46f80158e7c8702036fa9c9fcb98a062a"
+    }
   },
   {
     "kind": "Folder",

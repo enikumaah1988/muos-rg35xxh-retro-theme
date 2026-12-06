@@ -1,31 +1,25 @@
 [
   {
     "package": "RETRO.muxthm",
-    "sha256": "bd6f2948364b93803867fb3dfc9461b243ac45810df77de1e07824552193b304",
+    "sha256": "f607b58daecd6fd8f0b42e8be462cb4553daf50bdd73e5202f254f1144a83d51",
     "entries": 163,
     "changed": [
-      "catalogue/Application/grid/640x480/portmaster.png",
-      "catalogue/Folder/grid/640x480/Nintendo 64.png",
-      "catalogue/Folder/grid/640x480/Nintendo Game Boy Color.png",
-      "catalogue/Folder/grid/640x480/Nintendo N64.png",
-      "catalogue/Folder/grid/640x480/Nintendo NES - Famicom.png",
-      "catalogue/Folder/grid/640x480/Nintendo NES-Famicom.png",
-      "catalogue/Folder/grid/640x480/Sega Mega Drive - Genesis.png"
-    ]
+      "catalogue/Folder/grid/640x480/NEC PC Engine.png",
+      "catalogue/Folder/grid/640x480/Nintendo SNES - SFC.png",
+      "catalogue/Folder/grid/640x480/Nintendo SNES-SFC.png"
+    ],
+    "files_unchanged": 160
   },
   {
     "package": "RETRO-with-boot.muxthm",
-    "sha256": "1a9fd6233d2d9ed267d120b619ba7160641adde1e86fa61b73d27ca326e6e617",
+    "sha256": "b31093d97ae1fb1d719ac3add60a874f837c8fc66613946378d00e5e52688967",
     "entries": 164,
     "changed": [
-      "catalogue/Application/grid/640x480/portmaster.png",
-      "catalogue/Folder/grid/640x480/Nintendo 64.png",
-      "catalogue/Folder/grid/640x480/Nintendo Game Boy Color.png",
-      "catalogue/Folder/grid/640x480/Nintendo N64.png",
-      "catalogue/Folder/grid/640x480/Nintendo NES - Famicom.png",
-      "catalogue/Folder/grid/640x480/Nintendo NES-Famicom.png",
-      "catalogue/Folder/grid/640x480/Sega Mega Drive - Genesis.png"
-    ]
+      "catalogue/Folder/grid/640x480/NEC PC Engine.png",
+      "catalogue/Folder/grid/640x480/Nintendo SNES - SFC.png",
+      "catalogue/Folder/grid/640x480/Nintendo SNES-SFC.png"
+    ],
+    "files_unchanged": 161
   }
 ]
 
