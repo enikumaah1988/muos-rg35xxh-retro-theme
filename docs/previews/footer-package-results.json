@@ -1,0 +1,21 @@
+[
+  {
+    "file": "RETRO.muxthm",
+    "entries": 164,
+    "changed": [
+      "scheme/global.ini"
+    ],
+    "before": "ac138a9d659c20f5767f42f621d278a02366f732c6ad2bdf07536b0f53373acc",
+    "after": "a59c480de56f46c555be517e5590a764772058fc91716a51b7c380af6682b998"
+  },
+  {
+    "file": "RETRO-with-boot.muxthm",
+    "entries": 165,
+    "changed": [
+      "scheme/global.ini"
+    ],
+    "before": "63ed5c7921a4e114321f2b13f3b56a5885498d56064e3c949ba8434a936f0805",
+    "after": "83d698282376b24c85ff4edb49d6735bc8fd64653779dacf0ccca2b8d18b556c"
+  }
+]
+
