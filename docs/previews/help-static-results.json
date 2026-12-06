@@ -1,0 +1,295 @@
+{
+  "settings": {
+    "help_background": "202020",
+    "help_background_alpha": "255",
+    "help_border": "555555",
+    "help_border_alpha": "255",
+    "help_title": "E8E8E8",
+    "help_content": "E8E8E8",
+    "help_radius": "10"
+  },
+  "image_list": {
+    "image_preview_recolour_alpha": "0"
+  },
+  "panel_xywh": [
+    32,
+    24,
+    576,
+    432
+  ],
+  "dim_alpha": 155,
+  "sample_screenshot_rgb_sha256": "a82b4ef8cbe69d0e5eb54af5e7f463d32edcfde1a5ed9be2efa580a355d6bb3e",
+  "packages": [
+    {
+      "file": "RETRO.muxthm",
+      "entries": 164,
+      "changed": [
+        "scheme/global.ini"
+      ],
+      "before": "4c28084eee7dec959b8f04b01a48597cf1777961dd46a9ea995054e554c14ec4",
+      "after": "3c58570736278d5fae7a735a75955c418cef163caaa6c41b676c1fa843b91741"
+    },
+    {
+      "file": "RETRO-with-boot.muxthm",
+      "entries": 165,
+      "changed": [
+        "scheme/global.ini"
+      ],
+      "before": "1910ae226a633bb31e8c16dd8c8e5a5c2247c9fa4d0e386f492ea5e49215052a",
+      "after": "2a6e48c19d548413a9a8f64e4b9960ce015b458d717cb2d38732aa4783748bbc"
+    }
+  ],
+  "frames": {
+    "R10-game-details.png": {
+      "pane": "preview",
+      "toggle": true,
+      "scroll_max": 0,
+      "scroll": 0,
+      "nav": [
+        {
+          "logical_key": "a",
+          "glyph": "a",
+          "label": "紹介文"
+        },
+        {
+          "logical_key": "b",
+          "glyph": "b",
+          "label": "閉じる"
+        }
+      ],
+      "image_xywh": [
+        62,
+        95,
+        516,
+        290
+      ],
+      "body_viewport_xywh": null
+    },
+    "R10-description.png": {
+      "pane": "message",
+      "toggle": true,
+      "scroll_max": 0,
+      "scroll": 0,
+      "nav": [
+        {
+          "logical_key": "a",
+          "glyph": "a",
+          "label": "プレビュー"
+        },
+        {
+          "logical_key": "b",
+          "glyph": "b",
+          "label": "閉じる"
+        }
+      ],
+      "image_xywh": null,
+      "body_viewport_xywh": [
+        50,
+        86,
+        540,
+        310
+      ]
+    },
+    "R10-long-description-top.png": {
+      "pane": "message",
+      "toggle": true,
+      "scroll_max": 490,
+      "scroll": 0,
+      "nav": [
+        {
+          "logical_key": "ud",
+          "glyph": "ud",
+          "label": "スクロール"
+        },
+        {
+          "logical_key": "a",
+          "glyph": "a",
+          "label": "プレビュー"
+        },
+        {
+          "logical_key": "b",
+          "glyph": "b",
+          "label": "閉じる"
+        }
+      ],
+      "image_xywh": null,
+      "body_viewport_xywh": [
+        50,
+        86,
+        540,
+        310
+      ]
+    },
+    "R10-long-description-scrolled.png": {
+      "pane": "message",
+      "toggle": true,
+      "scroll_max": 490,
+      "scroll": 280,
+      "nav": [
+        {
+          "logical_key": "ud",
+          "glyph": "ud",
+          "label": "スクロール"
+        },
+        {
+          "logical_key": "a",
+          "glyph": "a",
+          "label": "プレビュー"
+        },
+        {
+          "logical_key": "b",
+          "glyph": "b",
+          "label": "閉じる"
+        }
+      ],
+      "image_xywh": null,
+      "body_viewport_xywh": [
+        50,
+        86,
+        540,
+        310
+      ]
+    },
+    "R10-missing-image.png": {
+      "pane": "message",
+      "toggle": false,
+      "scroll_max": 0,
+      "scroll": 0,
+      "nav": [
+        {
+          "logical_key": "b",
+          "glyph": "b",
+          "label": "閉じる"
+        }
+      ],
+      "image_xywh": null,
+      "body_viewport_xywh": [
+        50,
+        86,
+        540,
+        310
+      ]
+    },
+    "R10-missing-description.png": {
+      "pane": "message",
+      "toggle": true,
+      "scroll_max": 0,
+      "scroll": 0,
+      "nav": [
+        {
+          "logical_key": "a",
+          "glyph": "a",
+          "label": "プレビュー"
+        },
+        {
+          "logical_key": "b",
+          "glyph": "b",
+          "label": "閉じる"
+        }
+      ],
+      "image_xywh": null,
+      "body_viewport_xywh": [
+        50,
+        86,
+        540,
+        310
+      ]
+    },
+    "R10-missing-both.png": {
+      "pane": "message",
+      "toggle": false,
+      "scroll_max": 0,
+      "scroll": 0,
+      "nav": [
+        {
+          "logical_key": "b",
+          "glyph": "b",
+          "label": "閉じる"
+        }
+      ],
+      "image_xywh": null,
+      "body_viewport_xywh": [
+        50,
+        86,
+        540,
+        310
+      ]
+    },
+    "R10-swapped-buttons.png": {
+      "pane": "message",
+      "toggle": true,
+      "scroll_max": 0,
+      "scroll": 0,
+      "nav": [
+        {
+          "logical_key": "a",
+          "glyph": "b",
+          "label": "プレビュー"
+        },
+        {
+          "logical_key": "b",
+          "glyph": "a",
+          "label": "閉じる"
+        }
+      ],
+      "image_xywh": null,
+      "body_viewport_xywh": [
+        50,
+        86,
+        540,
+        310
+      ]
+    },
+    "R10-standard-help.png": {
+      "pane": "message",
+      "toggle": false,
+      "scroll_max": 0,
+      "scroll": 0,
+      "nav": [
+        {
+          "logical_key": "b",
+          "glyph": "b",
+          "label": "閉じる"
+        }
+      ],
+      "image_xywh": null,
+      "body_viewport_xywh": [
+        50,
+        86,
+        540,
+        310
+      ]
+    },
+    "empty_description": {
+      "file": "R10-game-details.png",
+      "pane": "preview",
+      "toggle": false,
+      "scroll_max": 0,
+      "scroll": 0,
+      "nav": [
+        {
+          "logical_key": "a",
+          "glyph": "a",
+          "label": "紹介文"
+        },
+        {
+          "logical_key": "b",
+          "glyph": "b",
+          "label": "閉じる"
+        }
+      ],
+      "image_xywh": [
+        62,
+        95,
+        516,
+        290
+      ],
+      "body_viewport_xywh": null
+    }
+  },
+  "mp4": {
+    "normal": "preview",
+    "reduce_motion": "message when lookup yields MP4",
+    "playback_tested": false
+  }
+}

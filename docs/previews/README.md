@@ -17,7 +17,7 @@
 | R07 | [アプリ](R07-applications.png) |
 | R08 | [設定](R08-settings.png) |
 | R09 | [情報](R09-information.png) |
-| R10 | [ゲーム詳細情報](R10-game-details.png) |
+| R10 | [ゲーム詳細情報](R10-game-details.png) · [紹介文・欠損・通常ヘルプ](R-REVIEW-012-help.md) |
 | R11 | [ダイアログ](R11-dialogue.png) |
 | R12 | [スクリーンセーバー](R12-screensaver.png) |
 | R13 | [再起動](R13-reboot.png) |
