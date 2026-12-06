@@ -17,3 +17,5 @@
 第三者素材と上流由来コードの元の条件を優先し、権利未確認部分を一律に許諾しません。AIによる制作支援は著作権の成立や第三者権利を保証しません。既存の公式素材や共有Catalogue、フォントの依存と各作品の出所を区別します。[MustardOS利用条件](https://muos.dev/docs/tou) · [Glyph Gallery](https://muos.dev/themes/glyphs) · [OFL FAQ](https://openfontlicense.org/ofl-faq/) · [DejaVuの条件](https://dejavu-fonts.github.io/License.html) · [FFmpegの配布条件](https://www.ffmpeg.org/legal.html)
 
 独自部分の許諾は承認済みです。第三者権利の確認が残る対象は正式配布を保留し、候補パッケージはローカルの検証用として保全します。
+
+[第三者権利のファイル別棚卸し](third-party-rights.md)に、候補パッケージ、公開済み原本ZIPの中身、公開レビュー画像の照合結果を記録しています。Bluetoothの状態SVG2点は差し替え候補、機種の輪郭・互換機種名と関連資料は追加確認です。

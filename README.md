@@ -4,7 +4,7 @@ MustardOS 2606.0 Andromeda、RG35XX H本体の640×480専用テーマです。�
 
 - [現行デザイン仕様](docs/design-and-assets.md) · [全15画面の静的プレビュー](docs/previews/README.md)
 - [再構築手順とパッケージSHA-256](docs/verification-package.md) · [全収録ファイルの台帳](docs/release-package-manifest.json)
-- [素材・コードの出所とライセンス台帳](docs/provenance-and-licenses.md) · [変更履歴](CHANGELOG.md)
+- [素材・コードの出所とライセンス台帳](docs/provenance-and-licenses.md) · [変更履歴](CHANGELOG.md) · [第三者権利のファイル別棚卸し](docs/third-party-rights.md)
 - [予備SDの実機検証項目](docs/device-validation.md) · [リリース準備の対応結果](docs/release-readiness.md)
 
 通常版は167件、起動画面付き版は168件です。両版にRETRO専用のCatalogue画像52パスがあり、起動画面付き版だけに照合済みv0.3の起動BMPを収録します。通常版の適用でも、Andromedaは既定の起動BMPを共有ブート領域へ書き込み、充電BMPへ流用する場合があります。予備SDでのMONO復元確認と適用承認を先に行います。

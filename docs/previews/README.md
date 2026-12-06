@@ -36,7 +36,7 @@
 
 ## ライセンス確認
 
-MustardOSはGPLv3を掲示し、公式資料は画像フォールバックを説明しています。実機収録の各画像・改変素材まで個別に適用できる根拠は揃っていません。Font SoftwareのOFL条件と、そのフォントで描画したPNGの条件を区別しています。[MustardOS利用条件](https://muos.dev/docs/tou) · [公式テーマリポジトリ](https://github.com/MustardOS/theme) · [OFL FAQ](https://openfontlicense.org/ofl-faq/)
+MustardOSはGPLv3を掲示し、公式資料は画像フォールバックを説明しています。実機収録の各画像・改変素材まで個別に適用できる根拠は揃っていません。Font SoftwareのOFL条件と、そのフォントで描画したPNGの条件を区別しています。公開画像87点の判定とBluetooth・機種図柄の確認対象は[第三者権利のファイル別棚卸し](../third-party-rights.md)を参照してください。[MustardOS利用条件](https://muos.dev/docs/tou) · [公式テーマリポジトリ](https://github.com/MustardOS/theme) · [OFL FAQ](https://openfontlicense.org/ofl-faq/)
 
 [R-REVIEW-003 B案の静的検証](R-REVIEW-003.md)
 

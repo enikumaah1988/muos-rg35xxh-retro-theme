@@ -4,7 +4,8 @@
 | --- | --- | --- | --- |
 | 1 | `b8ade4b51091b2bcd34da795f381bff855154d77` | GitHubから全15画面と参照情報を閲覧できるようにした | 初回の公開用静的検証 |
 | 2 | `686adc5ae38336909735db657ff4daa8e818ec6d` | [v1.0候補の独立総合レビュー](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7458925626) · [RC-01〜05対応](../release-readiness.md) | 条件付き静的PASS・実機と第三者権利の確認待ち |
-| 3 | `d7cedbbe973a547805ce650c78980aaff521d971` | [RC-03の作者・ライセンス承認](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7459211110) · [原文・通知と候補再構築](../verification-package.md) | 静的PASS・正式配布保留 |
+| 3 | `d7cedbbe973a547805ce650c78980aaff521d971` | [RC-03の作者・ライセンス承認](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7459211110) · [原文・通知と候補再構築](../verification-package.md) | [独立静的PASS](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7459400322)・正式配布保留 |
+| 4 | `5d35da28a1b82c8ced66029e968789f3fe2babc8` | [第三者権利のファイル別棚卸し](../third-party-rights.md) · 候補・公開ZIP・画像を照合 | Bluetooth・機種外観等の追加確認、予備SDの実機検証待ち |
 
 | 指摘ID | 対象 | 確認事項 | 状態 |
 | --- | --- | --- | --- |
