@@ -47,4 +47,4 @@ Bluetooth SIGのガイドは、電子表示でRunic Bを単独使用する場合
 - **WIFI／FONT-N／FONT-D**。無線状態は円弧と点の自作図柄で、Wi-Fi認証マークや語の焼き込みは見当たりません。Noto Sans JPとDejaVuのフォントファイルは公開ツリー・候補に同梱されず、画像の文字描画に使われています。画面保護MP4は四角形から生成した96フレーム・無音の映像です。[Noto Sans JPのOFL](https://github.com/google/fonts/blob/main/ofl/notosansjp/OFL.txt) · [OFLの描画出力の扱い](https://openfontlicense.org/ofl-faq/) · [DejaVuライセンス](https://dejavu-fonts.github.io/License.html)
 - **LEGAL**。`LICENSE` はMITの原文テンプレートに作者を記入したもの、`LICENSE-ASSETS` はCC BY 4.0の英語原文です。後者は原文末尾にCC0による文面の提供を明記しています。フォント本体、実機や共有Catalogueの原画、依存の実行ファイルは今回の候補に含まれません。[MIT原文](https://spdx.org/licenses/MIT.html) · [CC BY 4.0法的条文](https://creativecommons.org/licenses/by/4.0/legalcode.txt)
 
-公開されているZIP・レビュー画像の現状と候補の収録状態は維持しています。Bluetoothの利用根拠と筐体・名称の未確認事項、予備SDでの実機検証が残るため、正式配布は保留です。
+公開されているZIP・レビュー画像の現状と候補の収録状態は維持しています。Bluetoothの利用根拠と筐体・名称の未確認事項、現行SDでの実機検証が残るため、正式配布は保留です。
