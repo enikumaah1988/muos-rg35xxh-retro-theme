@@ -1,4 +1,10 @@
 {
+  "scope": {
+    "description": "初回プレビューと個別レビュー時点の参照履歴。現行設定・収録ハッシュは固定台帳を使用します。",
+    "current_thumbnails": "README.md",
+    "release_candidate_manifest": "../release-package-manifest.json",
+    "review_history": "review-log.md"
+  },
   "original_package_sha256": "2aca65979d30eb211a02ca3ba7afebbca6683bcf0412fc5f8d526320e07e7c3c",
   "retained_original_art": [
     "640x480/image/bootlogo.bmp",

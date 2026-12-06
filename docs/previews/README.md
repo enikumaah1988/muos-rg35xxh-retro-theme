@@ -1,10 +1,10 @@
 # RETROの全画面レビュー
 
-対象はRG35XX H / Andromeda 2606.0 / 640×480です。以下はパッケージの設定を使ったPC上の静的プレビューです。実機画面の取得と同一視せず、ドラフトPRの最新HEADをレビューしてください。
+対象はRG35XX H / Andromeda 2606.0 / 640×480です。全15画面一覧と下のR01〜R15が現行の静的レビュー入口です。比較資料には各対応時点の画面を残しています。実機の記録は予備SDで別途取得します。
 
 ![全画面一覧](retro-contact-sheet.png)
 
-[選択状態の比較](R02-selection-states.png) · [ヘッダー状態の比較](R02-header-states.png) · [スクリーンセーバーGIF](R12-screensaver.gif) · [設定・素材参照](render-references.json) · [レビュー台帳](review-log.md)
+[選択状態の比較](R02-selection-states.png) · [ヘッダー状態の比較](R02-header-states.png) · [スクリーンセーバーGIF](R12-screensaver.gif) · [設定・素材の参照履歴](render-references.json) · [レビュー台帳](review-log.md)
 
 | ID | 画面 |
 | --- | --- |
@@ -26,7 +26,7 @@
 
 ## 素材と実装との差
 
-パッケージ内の画像・グリフ・動画のうち、制作済みv0.3原本とSHA-256が一致するものを使用しました。出所が確定していない標準フォールバックは記号グリフに置換しています。R01とR15は専用充電素材がない場合の流用経路として同じv0.3起動BMPを表示します。R12のGIFは元の3.2秒MP4を12fpsで確認用に変換したものです。
+制作済みv0.3素材、採用済みの改訂素材、公開用に作成した架空データを使っています。出所が確定していない標準フォールバックは記号グリフに置換しています。R01とR15は専用充電素材がない場合の流用経路として同じv0.3起動BMPを表示します。R12のGIFは元の3.2秒MP4を12fpsで確認用に変換したものです。
 
 両テーマのゲーム名・アートは共通のダミーデータです。公式Noto Sans JPは文字描画だけに使いました。TTFは同梱していません。LVGLとの差、メニュー情報・文字の省略、フッター操作、動作・起動・動画の実機検証状況は[共通のプレビュー手順](https://github.com/enikumaah1988/muos-rg35xxh-personal-config/tree/implementation-preparation/docs/preview-guide.md)を参照してください。
 
@@ -61,3 +61,5 @@ MustardOSはGPLv3を掲示し、公式資料は画像フォールバックを説
 [R-REVIEW-010 ダイアログB案・選択状態比較と静的検証](R-REVIEW-010-dialogue-B.md)
 
 [R-REVIEW-011 メインメニュー中央配置・88px・全8選択状態](R-REVIEW-011-main-menu.md)
+
+[現行設定とパッケージの固定台帳](../release-package-manifest.json) · [リリース準備と実機検証の入口](../release-readiness.md)

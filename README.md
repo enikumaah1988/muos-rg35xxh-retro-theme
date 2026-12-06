@@ -1,20 +1,14 @@
-# RETROテーマ
+# RETRO for RG35XX H
 
-RG35XX HのAndromeda 2606.0向けテーマです。現時点はソース照合と静的検証を行う試作段階です。
+MustardOS 2606.0 Andromeda、RG35XX H本体の640×480専用テーマです。標準テーマ機能を使います。v1.0候補のデザインは凍結し、品質監査と予備SDでの検証を進めています。GitHub上の開発リポジトリはPublicです。
 
-開発対象は RG35XX H、OSの基準は Andromeda 2606.0 です。
+- [現行デザイン仕様](docs/design-and-assets.md) · [全15画面の静的プレビュー](docs/previews/README.md)
+- [再構築手順とパッケージSHA-256](docs/verification-package.md) · [全収録ファイルの台帳](docs/release-package-manifest.json)
+- [素材・コードの出所とライセンス台帳](docs/provenance-and-licenses.md) · [変更履歴](CHANGELOG.md)
+- [予備SDの実機検証項目](docs/device-validation.md) · [リリース準備の対応結果](docs/release-readiness.md)
 
-## 素材と試作
+通常版は164件、起動画面付き版は165件です。両版にRETRO専用のCatalogue画像52パスがあり、起動画面付き版だけに照合済みv0.3の起動BMPを収録します。通常版の適用でも、Andromedaは既定の起動BMPを共有ブート領域へ書き込み、充電BMPへ流用する場合があります。予備SDでのMONO復元確認と適用承認を先に行います。
 
-- `materials/source/` は受領時のZIPとSHA-256記録です。原本ZIPは149ファイルを含みます。
-- `materials/working/` は展開した素材と再生成スクリプトです。READMEの見出しをv0.3に修正しました。
-- `theme/RETRO/` はAndromedaの参照先に合わせた実装用ツリーです。
-- `python3 tools/package-theme.py` で `dist/RETRO.muxthm` が生成されます。
+現時点の候補ビルドはローカルでの検証用です。正式配布の判断には実機検証と素材・コードの配布条件の確定が必要です。認証情報、端末固有の機密設定、個人情報、ROM、BIOS、セーブデータ、実機ログ・バックアップはローカルで管理します。
 
-実機のMONO保全・復元確認が終わるまでインストール・テーマ適用は禁止です。今回のパッケージにはブートロゴと共有Catalogue素材を収録していません。Andromedaはテーマ切替だけでも既定ブートロゴを共有領域へ書く場合があります。
-
-[デザイン・配置・検証項目](docs/design-and-assets.md)
-
-GitHubでは開発資料と確認済みのソースをPublicで管理します。正式リリースは実機検証と品質確認を終えてから行います。認証情報、個人情報、ROM、BIOS、セーブデータ、ログ、実機バックアップ、端末固有の機密設定はローカルで管理します。第三者素材の登録前には、該当する版・素材の出所、再配布条件、クレジットを確認します。
-
-640×480スキームと素材の静的検証は完了しました。実機での表示とスクリーンセーバー動作は未検証です。起動画面は最終仕様に含め、検証待ちの暫定パッケージでは別管理します。
+`theme/RETRO/` が実装、`materials/source/` と `materials/working/` が受領時のv0.3の記録です。現在の素材対応は `materials/catalogue-grid.json` に記載しています。[作業ドラフトPR #1](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1)

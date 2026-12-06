@@ -2,7 +2,8 @@
 
 | 回 | 比較元HEAD | 変更 | 状態 |
 | --- | --- | --- | --- |
-| 1 | `b8ade4b51091b2bcd34da795f381bff855154d77` | GitHubから全15画面と参照情報を閲覧できるようにした | 公開用静的検証済み・独立レビュー待ち |
+| 1 | `b8ade4b51091b2bcd34da795f381bff855154d77` | GitHubから全15画面と参照情報を閲覧できるようにした | 初回の公開用静的検証 |
+| 2 | `686adc5ae38336909735db657ff4daa8e818ec6d` | [v1.0候補の独立総合レビュー](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7458925626) · [RC-01〜05対応](../release-readiness.md) | 条件付き静的PASS・実機と配布条件待ち |
 
 | 指摘ID | 対象 | 確認事項 | 状態 |
 | --- | --- | --- | --- |
@@ -19,6 +20,8 @@
 | R-REVIEW-009 | R04・R05・R06 | 透過ゲームパッドと切替時の位置継承を検証。[対応 `f31efc176e6a`](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/commit/f31efc176e6a3d1a7ebcfb27109b855749a5bd31) · [比較・静的検証](R-REVIEW-008-009.md) | [独立静的PASS](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7457721620)・実機待ち |
 | R-REVIEW-010 | R11・標準ダイアログ | [ダイアログB案の選択状態・設定・パッケージ差分](R-REVIEW-010-dialogue-B.md) | [独立静的PASS](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7458272722)・実機待ち |
 | R-REVIEW-011 | R02 | [メインメニュー中央配置・88pxの設定・全8選択状態・パッケージ差分](R-REVIEW-011-main-menu.md) | [独立静的PASS](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7458639752)・実機待ち |
-| R-REVIEW-012 | R10・通常ヘルプ | [標準情報ポップアップ・全状態・パッケージ差分](R-REVIEW-012-help.md) | 独立静的再レビュー待ち・実機未検証 |
+| R-REVIEW-012 | R10・通常ヘルプ | [標準情報ポップアップ・全状態・パッケージ差分](R-REVIEW-012-help.md) | [独立静的PASS](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7458890052)・実機待ち |
 
 レビュー時にPRの最新HEADを記録し、前回のレビュー済みSHAとの差分を比較します。新規指摘は未使用の R-REVIEW-番号 を付けます。指摘ID、結果、対応コミット、再レビュー結果をPRコメント・Issue・この台帳のいずれかに残し、相互リンクします。
+
+[残る9つの図柄重複グループ](remaining-icon-duplicates.json)は将来候補です。
