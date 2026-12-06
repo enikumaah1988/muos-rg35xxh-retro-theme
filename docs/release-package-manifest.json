@@ -1,0 +1,1924 @@
+{
+  "packages": {
+    "RETRO.muxthm": {
+      "sha256": "d01c28af11213d0d9627576c07195ffb988418a9a139422f38217f1cddf15bd6",
+      "bytes": 220291,
+      "entries": 164
+    },
+    "RETRO-with-boot.muxthm": {
+      "sha256": "5c25563c32d59437343f1e2f53b2b2822df3428781ae160ed24680c75180f622",
+      "bytes": 223293,
+      "entries": 165
+    }
+  },
+  "build_input_archive": {
+    "path": "materials/source/RETRO_materials_v0.3.zip",
+    "sha256": "3ace1ec89430350f5362bfafd848b79ad5db6008dfbde12d63f19a8162c5b803",
+    "entries": 149,
+    "working_differences": {
+      "README.md": "edited-history-readme"
+    }
+  },
+  "boot_bmp": {
+    "width": 640,
+    "height": 480,
+    "bits_per_pixel": 24,
+    "compression": "BI_RGB",
+    "pixel_offset": 54
+  },
+  "screensaver_mp4": {
+    "codec_name": "h264",
+    "width": 640,
+    "height": 480,
+    "pix_fmt": "yuv420p",
+    "r_frame_rate": "30/1",
+    "nb_frames": "96",
+    "duration_seconds": 3.2,
+    "audio_streams": 0
+  },
+  "origin_counts": {
+    "v0.3": 142,
+    "r-review-009": 1,
+    "retro-integration": 11,
+    "r-review-014": 10,
+    "r-review-003-v0.3-derivative": 1
+  },
+  "effective_settings": {
+    "common": {
+      "background": {
+        "background": "151515"
+      },
+      "header": {
+        "header_height": "44"
+      },
+      "footer": {
+        "footer_height": "44"
+      },
+      "battery": {
+        "battery_normal": "729186",
+        "battery_low": "9C6969",
+        "battery_active": "B39B66"
+      },
+      "network": {
+        "network_normal": "666666",
+        "network_active": "76839C"
+      },
+      "bluetooth": {
+        "bluetooth_normal": "666666",
+        "bluetooth_active": "76839C"
+      },
+      "help": {
+        "help_background": "202020",
+        "help_background_alpha": "255",
+        "help_border": "555555",
+        "help_border_alpha": "255",
+        "help_title": "E8E8E8",
+        "help_content": "E8E8E8",
+        "help_radius": "10"
+      },
+      "image_list": {
+        "image_preview_recolour_alpha": "0"
+      },
+      "dialogue": {
+        "dialogue_background": "202020",
+        "dialogue_background_alpha": "255",
+        "dialogue_border": "555555",
+        "dialogue_border_alpha": "255",
+        "dialogue_title": "E8E8E8",
+        "dialogue_content": "E8E8E8",
+        "dialogue_option": "151515",
+        "dialogue_selection": "729186",
+        "dialogue_selection_alpha": "255",
+        "dialogue_radius_main": "10",
+        "dialogue_radius_selected": "6",
+        "dialogue_dim_alpha": "128"
+      },
+      "navigation": {
+        "nav_lr_glyph": "B39B66",
+        "nav_lr_text": "E8E8E8",
+        "nav_lr_glyph_recolour_alpha": "255",
+        "nav_ud_glyph": "B39B66",
+        "nav_ud_text": "E8E8E8",
+        "nav_ud_glyph_recolour_alpha": "255",
+        "nav_a_glyph": "B39B66",
+        "nav_a_text": "E8E8E8",
+        "nav_a_glyph_recolour_alpha": "255",
+        "nav_b_glyph": "B39B66",
+        "nav_b_text": "E8E8E8",
+        "nav_b_glyph_recolour_alpha": "255",
+        "nav_c_glyph": "B39B66",
+        "nav_c_text": "E8E8E8",
+        "nav_c_glyph_recolour_alpha": "255",
+        "nav_x_glyph": "B39B66",
+        "nav_x_text": "E8E8E8",
+        "nav_x_glyph_recolour_alpha": "255",
+        "nav_y_glyph": "B39B66",
+        "nav_y_text": "E8E8E8",
+        "nav_y_glyph_recolour_alpha": "255",
+        "nav_z_glyph": "B39B66",
+        "nav_z_text": "E8E8E8",
+        "nav_z_glyph_recolour_alpha": "255",
+        "nav_menu_glyph": "B39B66",
+        "nav_menu_text": "E8E8E8",
+        "nav_menu_glyph_recolour_alpha": "255"
+      }
+    },
+    "modules": {
+      "muxlaunch": {
+        "grid": {
+          "column_count": "4",
+          "row_count": "2",
+          "location_x": "16",
+          "location_y": "66",
+          "column_width": "152",
+          "row_height": "174",
+          "cell_width": "132",
+          "cell_height": "160",
+          "cell_border_width": "3",
+          "cell_image_padding_top": "1",
+          "cell_text_padding_bottom": "3",
+          "cell_focus_border": "729186",
+          "cell_focus_background_alpha": "26"
+        },
+        "glyph": {
+          "grid": "88"
+        }
+      },
+      "muxapp": {
+        "grid": {
+          "column_count": "4",
+          "row_count": "2"
+        }
+      },
+      "muxplore": {
+        "grid": {
+          "column_count": "4",
+          "row_count": "2",
+          "current_item_label_width": "600"
+        },
+        "misc": {
+          "content_width": "384",
+          "content_item_count": "7",
+          "content_item_height": "52"
+        },
+        "list": {
+          "list_focus_border_width": "2",
+          "list_focus_indicator": "729186",
+          "list_focus_background_alpha": "26",
+          "list_default_indicator_alpha": "0"
+        }
+      },
+      "muxcollect": {
+        "grid": {
+          "column_count": "0",
+          "row_count": "0"
+        },
+        "misc": {
+          "content_width": "384",
+          "content_item_count": "7",
+          "content_item_height": "52"
+        },
+        "list": {
+          "list_focus_border_width": "2",
+          "list_focus_indicator": "729186",
+          "list_focus_background_alpha": "26",
+          "list_default_indicator_alpha": "0"
+        }
+      },
+      "muxhistory": {
+        "grid": {
+          "column_count": "0",
+          "row_count": "0"
+        },
+        "misc": {
+          "content_width": "384",
+          "content_item_count": "7",
+          "content_item_height": "52"
+        },
+        "list": {
+          "list_focus_border_width": "2",
+          "list_focus_indicator": "729186",
+          "list_focus_background_alpha": "26",
+          "list_default_indicator_alpha": "0"
+        }
+      },
+      "muxconfig": {
+        "grid": {
+          "column_count": "0",
+          "row_count": "0"
+        },
+        "list": {
+          "list_focus_border_width": "2",
+          "list_focus_indicator": "729186",
+          "list_focus_background_alpha": "26",
+          "list_default_indicator_alpha": "0"
+        }
+      },
+      "muxinfo": {
+        "grid": {
+          "column_count": "0",
+          "row_count": "0"
+        },
+        "list": {
+          "list_focus_border_width": "2",
+          "list_focus_indicator": "729186",
+          "list_focus_background_alpha": "26",
+          "list_default_indicator_alpha": "0"
+        }
+      }
+    },
+    "muxlaunch_date_padding_left": 112
+  },
+  "files": [
+    {
+      "path": "640x480/image/bootlogo.bmp",
+      "bytes": 921654,
+      "sha256": "6a5d1f20097c9ca248272152fec0d589d45ce251091a23aed7986ff279e0d22d",
+      "source": "materials/working/bootlogo.bmp",
+      "variants": "boot-only",
+      "origin": "v0.3",
+      "original": "bootlogo.bmp"
+    },
+    {
+      "path": "640x480/image/none_box.png",
+      "bytes": 1445,
+      "sha256": "d7db6d93f3a183b99cae2f38b9229b3b23a354840c3a2732b0744f367c3e5dc6",
+      "source": "theme/RETRO/640x480/image/none_box.png",
+      "variants": "both",
+      "dimensions": [
+        256,
+        128
+      ],
+      "origin": "r-review-009"
+    },
+    {
+      "path": "640x480/scheme/muxapp.ini",
+      "bytes": 689,
+      "sha256": "f9118fcfe14bf23d855887c6ecb7b151de356d2de0b520aac9673d6024167e49",
+      "source": "theme/RETRO/640x480/scheme/muxapp.ini",
+      "variants": "both",
+      "origin": "retro-integration"
+    },
+    {
+      "path": "640x480/scheme/muxcollect.ini",
+      "bytes": 638,
+      "sha256": "70f9730cd7df163eda4b802a1bb87c9824f651d9d1843ac8fbc1b1563054440e",
+      "source": "theme/RETRO/640x480/scheme/muxcollect.ini",
+      "variants": "both",
+      "origin": "retro-integration"
+    },
+    {
+      "path": "640x480/scheme/muxhistory.ini",
+      "bytes": 638,
+      "sha256": "70f9730cd7df163eda4b802a1bb87c9824f651d9d1843ac8fbc1b1563054440e",
+      "source": "theme/RETRO/640x480/scheme/muxhistory.ini",
+      "variants": "both",
+      "origin": "retro-integration"
+    },
+    {
+      "path": "640x480/scheme/muxlaunch.ini",
+      "bytes": 793,
+      "sha256": "d8a277ddf5bd98eb899bd1fe661077d4fc2a617353d652f684b83b9064d1a11a",
+      "source": "theme/RETRO/640x480/scheme/muxlaunch.ini",
+      "variants": "both",
+      "origin": "retro-integration"
+    },
+    {
+      "path": "640x480/scheme/muxplore.ini",
+      "bytes": 1843,
+      "sha256": "de34dbb1f82f0f29203fa95da977eabd73ae65c5ac17acb438667eb13f70bf22",
+      "source": "theme/RETRO/640x480/scheme/muxplore.ini",
+      "variants": "both",
+      "origin": "retro-integration"
+    },
+    {
+      "path": "catalogue/Application/grid/640x480/app.png",
+      "bytes": 2873,
+      "sha256": "0267b35edf3c44eed7267d5f486469b5862368f776aca027d5c5e39a8a29f96b",
+      "source": "materials/working/catalogue_candidates/Application/grid/app.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Application/grid/app.png"
+    },
+    {
+      "path": "catalogue/Application/grid/640x480/archive.png",
+      "bytes": 1687,
+      "sha256": "bffe23a88e9916fc751fb3304e835d035b2b8db10fc4eccd3b149f2381bf48f4",
+      "source": "materials/working/catalogue_candidates/Application/grid/archive.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Application/grid/archive.png"
+    },
+    {
+      "path": "catalogue/Application/grid/640x480/default.png",
+      "bytes": 2873,
+      "sha256": "0267b35edf3c44eed7267d5f486469b5862368f776aca027d5c5e39a8a29f96b",
+      "source": "materials/working/catalogue_candidates/Application/grid/default.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Application/grid/default.png"
+    },
+    {
+      "path": "catalogue/Application/grid/640x480/portmaster.png",
+      "bytes": 4005,
+      "sha256": "999f595c95af800d510a0747f8cfe0b947d04b0e339a387ebd525d73812b90f8",
+      "source": "materials/revisions/r-review-014/portmaster.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "r-review-014"
+    },
+    {
+      "path": "catalogue/Application/grid/640x480/ppsspp.png",
+      "bytes": 3213,
+      "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
+      "source": "materials/working/catalogue_candidates/Application/grid/ppsspp.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Application/grid/ppsspp.png"
+    },
+    {
+      "path": "catalogue/Application/grid/640x480/retroarch.png",
+      "bytes": 2873,
+      "sha256": "0267b35edf3c44eed7267d5f486469b5862368f776aca027d5c5e39a8a29f96b",
+      "source": "materials/working/catalogue_candidates/Application/grid/retroarch.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Application/grid/retroarch.png"
+    },
+    {
+      "path": "catalogue/Application/grid/640x480/task.png",
+      "bytes": 2080,
+      "sha256": "8829434ee56fa41f683404ee6c51d09dabd8487ef3dd2f3e2731ce8eb419b074",
+      "source": "materials/working/catalogue_candidates/Application/grid/task.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Application/grid/task.png"
+    },
+    {
+      "path": "catalogue/Application/grid/640x480/terminal.png",
+      "bytes": 1952,
+      "sha256": "c6bdf7f978e09043db41020cca7835bd323352c11bcc07922e1d5d5287e79f06",
+      "source": "materials/working/catalogue_candidates/Application/grid/terminal.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Application/grid/terminal.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Arcade.png",
+      "bytes": 2851,
+      "sha256": "1469995d12e1f248b9d9db4562f1ca2dad8db7c706ff5c6765a211c51bd52fe9",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Arcade.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Arcade.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Atari 2600.png",
+      "bytes": 2621,
+      "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Atari 2600.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Atari 2600.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Atari 5200.png",
+      "bytes": 2621,
+      "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Atari 5200.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Atari 5200.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Atari 7800.png",
+      "bytes": 2621,
+      "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Atari 7800.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Atari 7800.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Atari Jaguar.png",
+      "bytes": 2584,
+      "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Atari Jaguar.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Atari Jaguar.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Atari Lynx.png",
+      "bytes": 3210,
+      "sha256": "4c4b72272d9a6c9158d8c6872d8cb64b93f5328b85c80dedf8d1f4b939b290bf",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Atari Lynx.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Atari Lynx.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Bandai WonderSwan Color.png",
+      "bytes": 3193,
+      "sha256": "5ff164e86ac4ec6c60d3cfa67635de76815851d6fa1df1e644fbc689d4a5f992",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Bandai WonderSwan-Color.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Bandai WonderSwan-Color.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Bandai WonderSwan-Color.png",
+      "bytes": 3193,
+      "sha256": "5ff164e86ac4ec6c60d3cfa67635de76815851d6fa1df1e644fbc689d4a5f992",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Bandai WonderSwan-Color.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Bandai WonderSwan-Color.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/DOS.png",
+      "bytes": 1963,
+      "sha256": "59c7f910e199cf24c3f827bae149b69258b8de335403a888310c81728e58ac95",
+      "source": "materials/working/catalogue_candidates/Folder/grid/DOS.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/DOS.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Microsoft - MSX.png",
+      "bytes": 2073,
+      "sha256": "d8a8018d4749dae3c8ac1a352add00a61cb6cf51f22abb345d3a572cfb351808",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Microsoft - MSX.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Microsoft - MSX.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Microsoft MSX.png",
+      "bytes": 2073,
+      "sha256": "d8a8018d4749dae3c8ac1a352add00a61cb6cf51f22abb345d3a572cfb351808",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Microsoft - MSX.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Microsoft - MSX.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/NEC PC Engine CD.png",
+      "bytes": 3159,
+      "sha256": "d785df972b94d1920e85a07b525d83aeecb2defa8015bf7a05bd8175e07941d5",
+      "source": "materials/working/catalogue_candidates/Folder/grid/NEC PC Engine CD.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/NEC PC Engine CD.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/NEC PC Engine SuperGrafx.png",
+      "bytes": 2621,
+      "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
+      "source": "materials/working/catalogue_candidates/Folder/grid/NEC PC Engine SuperGrafx.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/NEC PC Engine SuperGrafx.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/NEC PC Engine.png",
+      "bytes": 3666,
+      "sha256": "68b53c17ccc7a89cf674061b4c9e02aa23e6b60f3f38af295ce84583f4e00025",
+      "source": "materials/revisions/r-review-014/pce.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "r-review-014"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/NEC PC98.png",
+      "bytes": 2070,
+      "sha256": "e6bb5953fe81a57f42355c4a531686c81a035ceb4d5135fba05a3d600e4800db",
+      "source": "materials/working/catalogue_candidates/Folder/grid/NEC PC98.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/NEC PC98.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo 64.png",
+      "bytes": 4793,
+      "sha256": "1c3fc90cddb0a1eb038121f1bc52148d8936b4ee51938139acb08157143d44b4",
+      "source": "materials/revisions/r-review-014/n64.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "r-review-014"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo DS.png",
+      "bytes": 2079,
+      "sha256": "778a3ce0342bce2a79e8f8749d6d50207d05b3f377715c91b266ce4db3d5173e",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo DS.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Nintendo DS.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo FDS.png",
+      "bytes": 1723,
+      "sha256": "5d5149a6ca3a77a137a92d74b481f2659ccd9a06821c109387f2dab461f7d063",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo FDS.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Nintendo FDS.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo Famicom Disk System.png",
+      "bytes": 1723,
+      "sha256": "5d5149a6ca3a77a137a92d74b481f2659ccd9a06821c109387f2dab461f7d063",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo FDS.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Nintendo FDS.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo Game Boy Advance.png",
+      "bytes": 3210,
+      "sha256": "4c4b72272d9a6c9158d8c6872d8cb64b93f5328b85c80dedf8d1f4b939b290bf",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo Game Boy Advance.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Nintendo Game Boy Advance.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo Game Boy Color.png",
+      "bytes": 5554,
+      "sha256": "b7324fcdabf64c2bc025a4853fb2e01553b694b22e43b171f66843b7ce406777",
+      "source": "materials/revisions/r-review-014/gbc.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "r-review-014"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo Game Boy.png",
+      "bytes": 2442,
+      "sha256": "827311b26f1f93ce3821e833befc89e8b1e594babe9cd04f59fc1c0f74e898da",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo Game Boy.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Nintendo Game Boy.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo N64.png",
+      "bytes": 4793,
+      "sha256": "1c3fc90cddb0a1eb038121f1bc52148d8936b4ee51938139acb08157143d44b4",
+      "source": "materials/revisions/r-review-014/n64.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "r-review-014"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo NES - Famicom.png",
+      "bytes": 3164,
+      "sha256": "a662ef99e54b2b81e876638c8880898f80891c431ab876c68f819d0c21178aea",
+      "source": "materials/revisions/r-review-014/fc.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "r-review-014"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo NES-Famicom.png",
+      "bytes": 3164,
+      "sha256": "a662ef99e54b2b81e876638c8880898f80891c431ab876c68f819d0c21178aea",
+      "source": "materials/revisions/r-review-014/fc.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "r-review-014"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo SNES - SFC.png",
+      "bytes": 5373,
+      "sha256": "d9ff58faeae8bc322826e6e947a79ca46f80158e7c8702036fa9c9fcb98a062a",
+      "source": "materials/revisions/r-review-014/sfc.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "r-review-014"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo SNES-SFC.png",
+      "bytes": 5373,
+      "sha256": "d9ff58faeae8bc322826e6e947a79ca46f80158e7c8702036fa9c9fcb98a062a",
+      "source": "materials/revisions/r-review-014/sfc.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "r-review-014"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Nintendo Virtual Boy.png",
+      "bytes": 2584,
+      "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo Virtual Boy.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Nintendo Virtual Boy.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/PC DOS.png",
+      "bytes": 1963,
+      "sha256": "59c7f910e199cf24c3f827bae149b69258b8de335403a888310c81728e58ac95",
+      "source": "materials/working/catalogue_candidates/Folder/grid/DOS.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/DOS.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Playstation Portable.png",
+      "bytes": 3213,
+      "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Playstation Portable.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Playstation Portable.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/SNK Neo Geo CD.png",
+      "bytes": 3090,
+      "sha256": "40cd89a85e2c7885cb7ddc980a475396383ffe3b3ba19ce447ad9e8928ff6f0c",
+      "source": "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo CD.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/SNK Neo Geo CD.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/SNK Neo Geo Pocket - Color.png",
+      "bytes": 3193,
+      "sha256": "5ff164e86ac4ec6c60d3cfa67635de76815851d6fa1df1e644fbc689d4a5f992",
+      "source": "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo Pocket - Color.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/SNK Neo Geo Pocket - Color.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/SNK Neo Geo.png",
+      "bytes": 2584,
+      "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
+      "source": "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/SNK Neo Geo.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Sega 32X.png",
+      "bytes": 2621,
+      "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Sega 32X.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Sega 32X.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Sega Dreamcast.png",
+      "bytes": 3159,
+      "sha256": "d785df972b94d1920e85a07b525d83aeecb2defa8015bf7a05bd8175e07941d5",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Sega Dreamcast.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Sega Dreamcast.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Sega Game Gear.png",
+      "bytes": 3213,
+      "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Sega Game Gear.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Sega Game Gear.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Sega Master System.png",
+      "bytes": 2584,
+      "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Sega Master System.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Sega Master System.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Sega Mega CD - Sega CD.png",
+      "bytes": 3168,
+      "sha256": "c620a1ab72cbb7626dd023f56f1b893ebd984f410b6112abf083070cf97f2d78",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Sega Mega CD - Sega CD.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Sega Mega CD - Sega CD.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Sega Mega Drive - Genesis.png",
+      "bytes": 5655,
+      "sha256": "1960fc910a612d3278dbf7e8c6538e1f8098144deaa6fcd07d8ed2638fbc7e92",
+      "source": "materials/revisions/r-review-014/md.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "r-review-014"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Sega Saturn.png",
+      "bytes": 3168,
+      "sha256": "c620a1ab72cbb7626dd023f56f1b893ebd984f410b6112abf083070cf97f2d78",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Sega Saturn.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Sega Saturn.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Sharp X68000.png",
+      "bytes": 2073,
+      "sha256": "d8a8018d4749dae3c8ac1a352add00a61cb6cf51f22abb345d3a572cfb351808",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Sharp X68000.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Sharp X68000.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Sony PlayStation Portable.png",
+      "bytes": 3213,
+      "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Playstation Portable.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Playstation Portable.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/Sony PlayStation.png",
+      "bytes": 3168,
+      "sha256": "c620a1ab72cbb7626dd023f56f1b893ebd984f410b6112abf083070cf97f2d78",
+      "source": "materials/working/catalogue_candidates/Folder/grid/Sony PlayStation.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/Sony PlayStation.png"
+    },
+    {
+      "path": "catalogue/Folder/grid/640x480/default.png",
+      "bytes": 1516,
+      "sha256": "1a37123e081232c636a727dc7eb86e80968e77c9887981b8fceba1962a3e1c5c",
+      "source": "materials/working/catalogue_candidates/Folder/grid/default.png",
+      "variants": "both",
+      "dimensions": [
+        100,
+        100
+      ],
+      "origin": "v0.3",
+      "original": "catalogue_candidates/Folder/grid/default.png"
+    },
+    {
+      "path": "credits.txt",
+      "bytes": 17,
+      "sha256": "ff9b024e5f7fb70551b01cba8c4f7cc2ef8dd442c7c40bc53e048742495eb9b7",
+      "source": "theme/RETRO/credits.txt",
+      "variants": "both",
+      "origin": "retro-integration"
+    },
+    {
+      "path": "glyph/footer/a.svg",
+      "bytes": 299,
+      "sha256": "457df039ee58e10ab71660b320bc1a14356441397eb1acab24de180e6f23451b",
+      "source": "theme/RETRO/glyph/footer/a.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/footer/a.svg"
+    },
+    {
+      "path": "glyph/footer/b.svg",
+      "bytes": 334,
+      "sha256": "d60fe8ccbc008e743ce61b2ba3051cc73f32a9321fc32641a08679dd8a95d1fa",
+      "source": "theme/RETRO/glyph/footer/b.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/footer/b.svg"
+    },
+    {
+      "path": "glyph/footer/c.svg",
+      "bytes": 297,
+      "sha256": "d84f1bd47eb1a804514d5f54c97da3203e278c3fb3effe1b3051c8284e3afdb1",
+      "source": "theme/RETRO/glyph/footer/c.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/footer/c.svg"
+    },
+    {
+      "path": "glyph/footer/lr.svg",
+      "bytes": 318,
+      "sha256": "9a5abb7a6703f90f06805405a59a90428aad25de1c218d6c42f474e7904e8421",
+      "source": "theme/RETRO/glyph/footer/lr.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/footer/lr.svg"
+    },
+    {
+      "path": "glyph/footer/menu.svg",
+      "bytes": 299,
+      "sha256": "192cb641f5bb01d406b368a9c052d3b38473578ce18852a89c2b2e6d2802e7c6",
+      "source": "theme/RETRO/glyph/footer/menu.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/footer/menu.svg"
+    },
+    {
+      "path": "glyph/footer/start.svg",
+      "bytes": 291,
+      "sha256": "1d0abd7d5d3af82debe9dd9af22de50320c81367d8cde1cb68d48757d5498b0f",
+      "source": "theme/RETRO/glyph/footer/start.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/footer/start.svg"
+    },
+    {
+      "path": "glyph/footer/ud.svg",
+      "bytes": 318,
+      "sha256": "da1a42e2e41020f3349966cdcb8b125e83e0cbdf3941d1799d2d25bc9422bd4c",
+      "source": "theme/RETRO/glyph/footer/ud.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/footer/ud.svg"
+    },
+    {
+      "path": "glyph/footer/x.svg",
+      "bytes": 295,
+      "sha256": "52b69f612860aaf7700f1c146826e37475826869443bd795e06e431b8f68c219",
+      "source": "theme/RETRO/glyph/footer/x.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/footer/x.svg"
+    },
+    {
+      "path": "glyph/footer/y.svg",
+      "bytes": 299,
+      "sha256": "d997c96f8836653d7325b3c494526d7f598b5a9b30a15e965414fd966f60614a",
+      "source": "theme/RETRO/glyph/footer/y.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/footer/y.svg"
+    },
+    {
+      "path": "glyph/footer/z.svg",
+      "bytes": 290,
+      "sha256": "2fda556980a8777006fc426a57f916c3157e1e8b2586152a8ff149ce6ea7f7eb",
+      "source": "theme/RETRO/glyph/footer/z.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/footer/z.svg"
+    },
+    {
+      "path": "glyph/header/bluetooth_active.svg",
+      "bytes": 231,
+      "sha256": "2ccc961b310886b9a9078b78252eb2c270387d934b9674fa26cefaa8cfa8f79b",
+      "source": "theme/RETRO/glyph/header/bluetooth_active.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/bluetooth_active.svg"
+    },
+    {
+      "path": "glyph/header/bluetooth_normal.svg",
+      "bytes": 231,
+      "sha256": "2ccc961b310886b9a9078b78252eb2c270387d934b9674fa26cefaa8cfa8f79b",
+      "source": "theme/RETRO/glyph/header/bluetooth_normal.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/bluetooth_active.svg"
+    },
+    {
+      "path": "glyph/header/capacity_0.svg",
+      "bytes": 245,
+      "sha256": "e3ecdf1975abe9e40def9633ad24f76a9447fd426659ba205774f9c8e3fd8388",
+      "source": "theme/RETRO/glyph/header/capacity_0.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_0.svg"
+    },
+    {
+      "path": "glyph/header/capacity_10.svg",
+      "bytes": 310,
+      "sha256": "cb05a7e4d1f4b419415aae662f3624b5786fcbd0927db0e4f5a6ea96551b8bd7",
+      "source": "theme/RETRO/glyph/header/capacity_10.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_10.svg"
+    },
+    {
+      "path": "glyph/header/capacity_100.svg",
+      "bytes": 311,
+      "sha256": "35e7956607b8a6df5a4f6182da73f188f82fee6c5073a579632f702ef31c53f8",
+      "source": "theme/RETRO/glyph/header/capacity_100.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_100.svg"
+    },
+    {
+      "path": "glyph/header/capacity_20.svg",
+      "bytes": 311,
+      "sha256": "53fd7ec5dacafbe4c2b0e2efd60b7b01dcf975d6b8f080736cc47a3f0c55a22b",
+      "source": "theme/RETRO/glyph/header/capacity_20.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_20.svg"
+    },
+    {
+      "path": "glyph/header/capacity_30.svg",
+      "bytes": 311,
+      "sha256": "2ecbcf80eca87d76db986ba5b7c6f9b16f15c5d8608fe1c65b53bdf868faf80d",
+      "source": "theme/RETRO/glyph/header/capacity_30.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_30.svg"
+    },
+    {
+      "path": "glyph/header/capacity_40.svg",
+      "bytes": 311,
+      "sha256": "de83c2c853b48ead1e313e8042c8a4ec44d9920dcb7c8d8458afbcff56ed4ae3",
+      "source": "theme/RETRO/glyph/header/capacity_40.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_40.svg"
+    },
+    {
+      "path": "glyph/header/capacity_50.svg",
+      "bytes": 311,
+      "sha256": "ba7bd7200a59cd6a157382ad70747f78a1d7e4e766cc7133fc75db83d4579861",
+      "source": "theme/RETRO/glyph/header/capacity_50.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_50.svg"
+    },
+    {
+      "path": "glyph/header/capacity_60.svg",
+      "bytes": 311,
+      "sha256": "941962e1352ab3981e8917d8016fece9ae68fba8b3acaf1f4db09484f228964c",
+      "source": "theme/RETRO/glyph/header/capacity_60.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_60.svg"
+    },
+    {
+      "path": "glyph/header/capacity_70.svg",
+      "bytes": 311,
+      "sha256": "be2e1f571fcf3308988faa29b9939f00314e42fd9d16d122c5498f1eae8b02a9",
+      "source": "theme/RETRO/glyph/header/capacity_70.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_70.svg"
+    },
+    {
+      "path": "glyph/header/capacity_80.svg",
+      "bytes": 311,
+      "sha256": "3f26b278c54783a65cff8cd5eab27bdcf8f62ef11ad08229b90b5c187b83c669",
+      "source": "theme/RETRO/glyph/header/capacity_80.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_80.svg"
+    },
+    {
+      "path": "glyph/header/capacity_90.svg",
+      "bytes": 311,
+      "sha256": "35184789f34f458e71ab38f439d839bfbf1718c0af1576d0a1b1c243cb358c45",
+      "source": "theme/RETRO/glyph/header/capacity_90.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_90.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_0.svg",
+      "bytes": 301,
+      "sha256": "c52e903cff03d202123a630cf73b8a4a28d48c57e99e8dcc1d041d26a7c3a195",
+      "source": "theme/RETRO/glyph/header/capacity_charging_0.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_0.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_10.svg",
+      "bytes": 366,
+      "sha256": "b99784bf10431420ff1a78e1c57b5cf8f5b41d70a45786ff312b553c80f55acc",
+      "source": "theme/RETRO/glyph/header/capacity_charging_10.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_10.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_100.svg",
+      "bytes": 434,
+      "sha256": "67b816bd00858e95855c88dc0fcddd61a68300a8023b695570446937c8f7e0eb",
+      "source": "theme/RETRO/glyph/header/capacity_charging_100.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_100.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_20.svg",
+      "bytes": 367,
+      "sha256": "525c74204370498d984b5361a2c35721bff088717694fe41474d192ec9cee06f",
+      "source": "theme/RETRO/glyph/header/capacity_charging_20.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_20.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_30.svg",
+      "bytes": 367,
+      "sha256": "39a4f745147f43c8bd3930bc8267105115f46fe54b94be011cf7c211797ebe92",
+      "source": "theme/RETRO/glyph/header/capacity_charging_30.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_30.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_40.svg",
+      "bytes": 367,
+      "sha256": "b818e0248ae5a65a00cbaf9d5187f2da8ab2042262fab66b95b9a3211eaa91d2",
+      "source": "theme/RETRO/glyph/header/capacity_charging_40.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_40.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_50.svg",
+      "bytes": 367,
+      "sha256": "b818e0248ae5a65a00cbaf9d5187f2da8ab2042262fab66b95b9a3211eaa91d2",
+      "source": "theme/RETRO/glyph/header/capacity_charging_50.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_40.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_60.svg",
+      "bytes": 367,
+      "sha256": "b818e0248ae5a65a00cbaf9d5187f2da8ab2042262fab66b95b9a3211eaa91d2",
+      "source": "theme/RETRO/glyph/header/capacity_charging_60.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_40.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_70.svg",
+      "bytes": 433,
+      "sha256": "ae25c7a72b0f23c7fa831771ce5d0d9fcd8a6fa85cd86f5b2779bdb5e0426398",
+      "source": "theme/RETRO/glyph/header/capacity_charging_70.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_70.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_80.svg",
+      "bytes": 433,
+      "sha256": "57d9dae539b739696e124fa268e072f84c88faed30733a7f69ed75194785211d",
+      "source": "theme/RETRO/glyph/header/capacity_charging_80.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_80.svg"
+    },
+    {
+      "path": "glyph/header/capacity_charging_90.svg",
+      "bytes": 434,
+      "sha256": "867bab1db60f6f6408826f7e91abdd3e3a7e1f06eb9ec27f8e65874e16d9edfb",
+      "source": "theme/RETRO/glyph/header/capacity_charging_90.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/capacity_charging_90.svg"
+    },
+    {
+      "path": "glyph/header/network_active.svg",
+      "bytes": 275,
+      "sha256": "728670fa6ab4cef0ea081d30a24e0ab068f9b1e5a95c81787293560b5b453ce3",
+      "source": "theme/RETRO/glyph/header/network_active.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/network_active.svg"
+    },
+    {
+      "path": "glyph/header/network_normal.svg",
+      "bytes": 258,
+      "sha256": "e22b23a7a85840dceb49366871909f68471d1b306c1ab6f92d3691d1de9b9226",
+      "source": "theme/RETRO/glyph/header/network_normal.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/header/network_normal.svg"
+    },
+    {
+      "path": "glyph/muxconfig/access.svg",
+      "bytes": 277,
+      "sha256": "32af7daac84b1a0605ceb75084ab6f6554cda56ca93c8d6b5155e1d0d0366716",
+      "source": "theme/RETRO/glyph/muxconfig/access.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "design_only/dialogue/info.svg"
+    },
+    {
+      "path": "glyph/muxconfig/backup.svg",
+      "bytes": 316,
+      "sha256": "838c418925538da368c032616aaf19fdeb632e46b00636c0c141127b00dd3a8f",
+      "source": "theme/RETRO/glyph/muxconfig/backup.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/backup.svg"
+    },
+    {
+      "path": "glyph/muxconfig/colour.svg",
+      "bytes": 339,
+      "sha256": "40619e92b94d6259694159c016b02bd4fe994d57562d52f9e1ba2542b88ad3b7",
+      "source": "theme/RETRO/glyph/muxconfig/colour.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/colour.svg"
+    },
+    {
+      "path": "glyph/muxconfig/connect.svg",
+      "bytes": 287,
+      "sha256": "f0a474094236a33539b0862cd3b46a3666cd65933ce4e9dc3c5258c7e13785ee",
+      "source": "theme/RETRO/glyph/muxconfig/connect.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/connect.svg"
+    },
+    {
+      "path": "glyph/muxconfig/core.svg",
+      "bytes": 412,
+      "sha256": "685aed1fa279deec00480a5ba6a01113b2d1cf1396658835f01826913a28463f",
+      "source": "theme/RETRO/glyph/muxconfig/core.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/core.svg"
+    },
+    {
+      "path": "glyph/muxconfig/custom.svg",
+      "bytes": 339,
+      "sha256": "40619e92b94d6259694159c016b02bd4fe994d57562d52f9e1ba2542b88ad3b7",
+      "source": "theme/RETRO/glyph/muxconfig/custom.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/colour.svg"
+    },
+    {
+      "path": "glyph/muxconfig/general.svg",
+      "bytes": 370,
+      "sha256": "04dd5ebcd71594eabd2c0c3107808301240c764336c77deb3a93ccd0b922290e",
+      "source": "theme/RETRO/glyph/muxconfig/general.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/general.svg"
+    },
+    {
+      "path": "glyph/muxconfig/interface.svg",
+      "bytes": 370,
+      "sha256": "04dd5ebcd71594eabd2c0c3107808301240c764336c77deb3a93ccd0b922290e",
+      "source": "theme/RETRO/glyph/muxconfig/interface.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/general.svg"
+    },
+    {
+      "path": "glyph/muxconfig/power.svg",
+      "bytes": 237,
+      "sha256": "19a86bbfb37543324b3ab41a2ca1e7c89da56880b3e5ec9918778f73d99a0349",
+      "source": "theme/RETRO/glyph/muxconfig/power.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/power.svg"
+    },
+    {
+      "path": "glyph/muxconfig/storage.svg",
+      "bytes": 280,
+      "sha256": "28fc82f1dd4ec9ccb3ea5ddeca100a8644bab6b55a0fdffdff1c77db925c2aa0",
+      "source": "theme/RETRO/glyph/muxconfig/storage.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/storage.svg"
+    },
+    {
+      "path": "glyph/muxconfig/theme.svg",
+      "bytes": 339,
+      "sha256": "40619e92b94d6259694159c016b02bd4fe994d57562d52f9e1ba2542b88ad3b7",
+      "source": "theme/RETRO/glyph/muxconfig/theme.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/colour.svg"
+    },
+    {
+      "path": "glyph/muxconnect/bluetooth.svg",
+      "bytes": 319,
+      "sha256": "b0ada689f238138e64407d07d14a4cc0fbd9c9c964de44c4eccd4c117abef415",
+      "source": "theme/RETRO/glyph/muxconnect/bluetooth.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconnect/bluetooth.svg"
+    },
+    {
+      "path": "glyph/muxconnect/link.svg",
+      "bytes": 319,
+      "sha256": "b0ada689f238138e64407d07d14a4cc0fbd9c9c964de44c4eccd4c117abef415",
+      "source": "theme/RETRO/glyph/muxconnect/link.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconnect/bluetooth.svg"
+    },
+    {
+      "path": "glyph/muxconnect/net_proxy.svg",
+      "bytes": 287,
+      "sha256": "f0a474094236a33539b0862cd3b46a3666cd65933ce4e9dc3c5258c7e13785ee",
+      "source": "theme/RETRO/glyph/muxconnect/net_proxy.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/connect.svg"
+    },
+    {
+      "path": "glyph/muxconnect/netadv.svg",
+      "bytes": 370,
+      "sha256": "04dd5ebcd71594eabd2c0c3107808301240c764336c77deb3a93ccd0b922290e",
+      "source": "theme/RETRO/glyph/muxconnect/netadv.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/general.svg"
+    },
+    {
+      "path": "glyph/muxconnect/network.svg",
+      "bytes": 287,
+      "sha256": "f0a474094236a33539b0862cd3b46a3666cd65933ce4e9dc3c5258c7e13785ee",
+      "source": "theme/RETRO/glyph/muxconnect/network.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/connect.svg"
+    },
+    {
+      "path": "glyph/muxconnect/service.svg",
+      "bytes": 412,
+      "sha256": "685aed1fa279deec00480a5ba6a01113b2d1cf1396658835f01826913a28463f",
+      "source": "theme/RETRO/glyph/muxconnect/service.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/core.svg"
+    },
+    {
+      "path": "glyph/muxconnect/webcode.svg",
+      "bytes": 282,
+      "sha256": "3eed8a50fa14094a60a2e6a7a8d6aabc12f4d055eb8afcfb486d6600487a3b99",
+      "source": "theme/RETRO/glyph/muxconnect/webcode.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconnect/webcode.svg"
+    },
+    {
+      "path": "glyph/muxinfo/activity.svg",
+      "bytes": 240,
+      "sha256": "a6dd4a90595f40fdf9c6ed5558cad8c9335c4582a20de9783ea1648687fc1e94",
+      "source": "theme/RETRO/glyph/muxinfo/activity.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/activity.svg"
+    },
+    {
+      "path": "glyph/muxinfo/chrony.svg",
+      "bytes": 251,
+      "sha256": "a44a677b51b2d24ecd6a89545f8c7b714ad2449b4ecbf9eaf481680ca69c54d9",
+      "source": "theme/RETRO/glyph/muxinfo/chrony.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/chrony.svg"
+    },
+    {
+      "path": "glyph/muxinfo/credit.svg",
+      "bytes": 262,
+      "sha256": "3fd3da04409faa775bbdc72937efa2828d27fb4ebd1f6bf8be3e1965f05fd879",
+      "source": "theme/RETRO/glyph/muxinfo/credit.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/credit.svg"
+    },
+    {
+      "path": "glyph/muxinfo/detail.svg",
+      "bytes": 277,
+      "sha256": "32af7daac84b1a0605ceb75084ab6f6554cda56ca93c8d6b5155e1d0d0366716",
+      "source": "theme/RETRO/glyph/muxinfo/detail.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "design_only/dialogue/info.svg"
+    },
+    {
+      "path": "glyph/muxinfo/news.svg",
+      "bytes": 308,
+      "sha256": "284dcc9a423ba321b2241740ca52e0d7f632128cf8af292819373b6048f25ca5",
+      "source": "theme/RETRO/glyph/muxinfo/news.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/news.svg"
+    },
+    {
+      "path": "glyph/muxinfo/reload.svg",
+      "bytes": 240,
+      "sha256": "66ae7fd3f310be5bd93bfd88469c6238751a6ec789037c45ba334d7ae9e3b5f4",
+      "source": "theme/RETRO/glyph/muxinfo/reload.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/reload.svg"
+    },
+    {
+      "path": "glyph/muxinfo/screenshot.svg",
+      "bytes": 317,
+      "sha256": "c1ad78611a2846441061aa85a089dfef3d5616d4b483d98b86f4fa98f2a3347e",
+      "source": "theme/RETRO/glyph/muxinfo/screenshot.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/screenshot.svg"
+    },
+    {
+      "path": "glyph/muxinfo/space.svg",
+      "bytes": 280,
+      "sha256": "28fc82f1dd4ec9ccb3ea5ddeca100a8644bab6b55a0fdffdff1c77db925c2aa0",
+      "source": "theme/RETRO/glyph/muxinfo/space.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/storage.svg"
+    },
+    {
+      "path": "glyph/muxinfo/tester.svg",
+      "bytes": 336,
+      "sha256": "bbd4de8ca65054e9e699b18e1cdf601c93d2b25fbae71a21c2dde83c43a361ee",
+      "source": "theme/RETRO/glyph/muxinfo/tester.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/tester.svg"
+    },
+    {
+      "path": "glyph/muxinfo/third.svg",
+      "bytes": 319,
+      "sha256": "b0ada689f238138e64407d07d14a4cc0fbd9c9c964de44c4eccd4c117abef415",
+      "source": "theme/RETRO/glyph/muxinfo/third.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconnect/bluetooth.svg"
+    },
+    {
+      "path": "glyph/muxlaunch/apps.svg",
+      "bytes": 462,
+      "sha256": "75729616c46bf381e792f052246570f5993ce885413dad3c6b179567a3e935e7",
+      "source": "theme/RETRO/glyph/muxlaunch/apps.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/apps.svg"
+    },
+    {
+      "path": "glyph/muxlaunch/collection.svg",
+      "bytes": 324,
+      "sha256": "3330079ca70ab10ae0523584cc59746cd76bc8f0fa07109339a7294c6d7ce52f",
+      "source": "theme/RETRO/glyph/muxlaunch/collection.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/collection.svg"
+    },
+    {
+      "path": "glyph/muxlaunch/config.svg",
+      "bytes": 435,
+      "sha256": "899caf55b3bf3c56f8893d585ef100e072da52cf01b2375928956db780965095",
+      "source": "theme/RETRO/glyph/muxlaunch/config.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/config.svg"
+    },
+    {
+      "path": "glyph/muxlaunch/explore.svg",
+      "bytes": 401,
+      "sha256": "ca5da972d2176bab966cd16b2ee0e9a1b2a3ab96ced4edbffcaa6038b92bcd67",
+      "source": "theme/RETRO/glyph/muxlaunch/explore.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/explore.svg"
+    },
+    {
+      "path": "glyph/muxlaunch/history.svg",
+      "bytes": 316,
+      "sha256": "b63a81162ab16251e003af6ed507f4a766d49744b703bca49654fe1935822188",
+      "source": "theme/RETRO/glyph/muxlaunch/history.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/history.svg"
+    },
+    {
+      "path": "glyph/muxlaunch/info.svg",
+      "bytes": 344,
+      "sha256": "d2118d893d8a8985c5cc6f1e980c59fc442fa5c0e64d12464431dca5e749bcc7",
+      "source": "theme/RETRO/glyph/muxlaunch/info.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/info.svg"
+    },
+    {
+      "path": "glyph/muxlaunch/reboot.svg",
+      "bytes": 306,
+      "sha256": "57eac91eab5aa1d0e9944ba35b7164b64fb8297710e1310606517b5707f99dff",
+      "source": "theme/RETRO/glyph/muxlaunch/reboot.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/reboot.svg"
+    },
+    {
+      "path": "glyph/muxlaunch/shutdown.svg",
+      "bytes": 303,
+      "sha256": "ef57ffd7ead02b0ac2b7bdedefba06dec5e47c7d72214395ae6a04d4d30105d7",
+      "source": "theme/RETRO/glyph/muxlaunch/shutdown.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/shutdown.svg"
+    },
+    {
+      "path": "glyph/muxoption/colfilter.svg",
+      "bytes": 339,
+      "sha256": "40619e92b94d6259694159c016b02bd4fe994d57562d52f9e1ba2542b88ad3b7",
+      "source": "theme/RETRO/glyph/muxoption/colfilter.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/colour.svg"
+    },
+    {
+      "path": "glyph/muxoption/control.svg",
+      "bytes": 336,
+      "sha256": "bbd4de8ca65054e9e699b18e1cdf601c93d2b25fbae71a21c2dde83c43a361ee",
+      "source": "theme/RETRO/glyph/muxoption/control.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/tester.svg"
+    },
+    {
+      "path": "glyph/muxoption/core.svg",
+      "bytes": 412,
+      "sha256": "685aed1fa279deec00480a5ba6a01113b2d1cf1396658835f01826913a28463f",
+      "source": "theme/RETRO/glyph/muxoption/core.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/core.svg"
+    },
+    {
+      "path": "glyph/muxoption/folder.svg",
+      "bytes": 228,
+      "sha256": "1c50ed76766fd170d97946c99c9f564ebb4dd2e2c09e0f6bb2f1565c1c71125c",
+      "source": "theme/RETRO/glyph/muxoption/folder.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxoption/folder.svg"
+    },
+    {
+      "path": "glyph/muxoption/governor.svg",
+      "bytes": 370,
+      "sha256": "04dd5ebcd71594eabd2c0c3107808301240c764336c77deb3a93ccd0b922290e",
+      "source": "theme/RETRO/glyph/muxoption/governor.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/general.svg"
+    },
+    {
+      "path": "glyph/muxoption/launch.svg",
+      "bytes": 240,
+      "sha256": "a6dd4a90595f40fdf9c6ed5558cad8c9335c4582a20de9783ea1648687fc1e94",
+      "source": "theme/RETRO/glyph/muxoption/launch.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/activity.svg"
+    },
+    {
+      "path": "glyph/muxoption/name.svg",
+      "bytes": 277,
+      "sha256": "32af7daac84b1a0605ceb75084ab6f6554cda56ca93c8d6b5155e1d0d0366716",
+      "source": "theme/RETRO/glyph/muxoption/name.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "design_only/dialogue/info.svg"
+    },
+    {
+      "path": "glyph/muxoption/overlay.svg",
+      "bytes": 317,
+      "sha256": "c1ad78611a2846441061aa85a089dfef3d5616d4b483d98b86f4fa98f2a3347e",
+      "source": "theme/RETRO/glyph/muxoption/overlay.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/screenshot.svg"
+    },
+    {
+      "path": "glyph/muxoption/remconfig.svg",
+      "bytes": 240,
+      "sha256": "66ae7fd3f310be5bd93bfd88469c6238751a6ec789037c45ba334d7ae9e3b5f4",
+      "source": "theme/RETRO/glyph/muxoption/remconfig.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/reload.svg"
+    },
+    {
+      "path": "glyph/muxoption/retroarch.svg",
+      "bytes": 336,
+      "sha256": "bbd4de8ca65054e9e699b18e1cdf601c93d2b25fbae71a21c2dde83c43a361ee",
+      "source": "theme/RETRO/glyph/muxoption/retroarch.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/tester.svg"
+    },
+    {
+      "path": "glyph/muxoption/search.svg",
+      "bytes": 277,
+      "sha256": "32af7daac84b1a0605ceb75084ab6f6554cda56ca93c8d6b5155e1d0d0366716",
+      "source": "theme/RETRO/glyph/muxoption/search.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "design_only/dialogue/info.svg"
+    },
+    {
+      "path": "glyph/muxoption/shader.svg",
+      "bytes": 339,
+      "sha256": "40619e92b94d6259694159c016b02bd4fe994d57562d52f9e1ba2542b88ad3b7",
+      "source": "theme/RETRO/glyph/muxoption/shader.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/colour.svg"
+    },
+    {
+      "path": "glyph/muxoption/storage.svg",
+      "bytes": 280,
+      "sha256": "28fc82f1dd4ec9ccb3ea5ddeca100a8644bab6b55a0fdffdff1c77db925c2aa0",
+      "source": "theme/RETRO/glyph/muxoption/storage.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxconfig/storage.svg"
+    },
+    {
+      "path": "glyph/muxoption/tag.svg",
+      "bytes": 262,
+      "sha256": "3fd3da04409faa775bbdc72937efa2828d27fb4ebd1f6bf8be3e1965f05fd879",
+      "source": "theme/RETRO/glyph/muxoption/tag.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/credit.svg"
+    },
+    {
+      "path": "glyph/muxoption/time.svg",
+      "bytes": 251,
+      "sha256": "a44a677b51b2d24ecd6a89545f8c7b714ad2449b4ecbf9eaf481680ca69c54d9",
+      "source": "theme/RETRO/glyph/muxoption/time.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxinfo/chrony.svg"
+    },
+    {
+      "path": "image/grid/muxlaunch/apps.svg",
+      "bytes": 462,
+      "sha256": "75729616c46bf381e792f052246570f5993ce885413dad3c6b179567a3e935e7",
+      "source": "theme/RETRO/image/grid/muxlaunch/apps.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/apps.svg"
+    },
+    {
+      "path": "image/grid/muxlaunch/collection.svg",
+      "bytes": 324,
+      "sha256": "3330079ca70ab10ae0523584cc59746cd76bc8f0fa07109339a7294c6d7ce52f",
+      "source": "theme/RETRO/image/grid/muxlaunch/collection.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/collection.svg"
+    },
+    {
+      "path": "image/grid/muxlaunch/config.svg",
+      "bytes": 435,
+      "sha256": "899caf55b3bf3c56f8893d585ef100e072da52cf01b2375928956db780965095",
+      "source": "theme/RETRO/image/grid/muxlaunch/config.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/config.svg"
+    },
+    {
+      "path": "image/grid/muxlaunch/explore.svg",
+      "bytes": 401,
+      "sha256": "ca5da972d2176bab966cd16b2ee0e9a1b2a3ab96ced4edbffcaa6038b92bcd67",
+      "source": "theme/RETRO/image/grid/muxlaunch/explore.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/explore.svg"
+    },
+    {
+      "path": "image/grid/muxlaunch/history.svg",
+      "bytes": 316,
+      "sha256": "b63a81162ab16251e003af6ed507f4a766d49744b703bca49654fe1935822188",
+      "source": "theme/RETRO/image/grid/muxlaunch/history.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/history.svg"
+    },
+    {
+      "path": "image/grid/muxlaunch/info.svg",
+      "bytes": 344,
+      "sha256": "d2118d893d8a8985c5cc6f1e980c59fc442fa5c0e64d12464431dca5e749bcc7",
+      "source": "theme/RETRO/image/grid/muxlaunch/info.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/info.svg"
+    },
+    {
+      "path": "image/grid/muxlaunch/reboot.svg",
+      "bytes": 306,
+      "sha256": "57eac91eab5aa1d0e9944ba35b7164b64fb8297710e1310606517b5707f99dff",
+      "source": "theme/RETRO/image/grid/muxlaunch/reboot.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/reboot.svg"
+    },
+    {
+      "path": "image/grid/muxlaunch/shutdown.svg",
+      "bytes": 303,
+      "sha256": "ef57ffd7ead02b0ac2b7bdedefba06dec5e47c7d72214395ae6a04d4d30105d7",
+      "source": "theme/RETRO/image/grid/muxlaunch/shutdown.svg",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "glyph/muxlaunch/shutdown.svg"
+    },
+    {
+      "path": "image/reboot.png",
+      "bytes": 7719,
+      "sha256": "a036865111c630d38ac6f1b7aa17dfd5cc9f971961c22befd28bf867ad1bffd1",
+      "source": "theme/RETRO/image/reboot.png",
+      "variants": "both",
+      "dimensions": [
+        640,
+        480
+      ],
+      "origin": "v0.3",
+      "original": "reboot.png"
+    },
+    {
+      "path": "image/screensaver.mp4",
+      "bytes": 9416,
+      "sha256": "3d33bae733a3ef41e95f5974777a2ce406222d40d81f4de4b4d667e4fe449605",
+      "source": "theme/RETRO/image/screensaver.mp4",
+      "variants": "both",
+      "origin": "v0.3",
+      "original": "screensaver.mp4"
+    },
+    {
+      "path": "image/screensaver.png",
+      "bytes": 2162,
+      "sha256": "4a2fbeba607e1c3e1e855eff479aaca6f4145d4e4a7729b628d48b032215f7f5",
+      "source": "theme/RETRO/image/screensaver.png",
+      "variants": "both",
+      "dimensions": [
+        640,
+        480
+      ],
+      "origin": "v0.3",
+      "original": "screensaver.png"
+    },
+    {
+      "path": "image/shutdown.png",
+      "bytes": 7085,
+      "sha256": "e8f4c3f2cdfa3762046d81998e16dcaaf62ed7350627a68171b9accfcbfdfd70",
+      "source": "theme/RETRO/image/shutdown.png",
+      "variants": "both",
+      "dimensions": [
+        640,
+        480
+      ],
+      "origin": "v0.3",
+      "original": "shutdown.png"
+    },
+    {
+      "path": "image/wall/muxlaunch.png",
+      "bytes": 2068,
+      "sha256": "1e92b1b852467a47393ecb5e3547a1bd437262fdbe6386f7d17841a014b30ba7",
+      "source": "theme/RETRO/image/wall/muxlaunch.png",
+      "variants": "both",
+      "dimensions": [
+        640,
+        480
+      ],
+      "origin": "r-review-003-v0.3-derivative"
+    },
+    {
+      "path": "name.txt",
+      "bytes": 6,
+      "sha256": "d41eb8d98d40330892e022827718476e59635c8afe051c9c9fabb9835fdba2a0",
+      "source": "theme/RETRO/name.txt",
+      "variants": "both",
+      "origin": "retro-integration"
+    },
+    {
+      "path": "scheme/global.ini",
+      "bytes": 2356,
+      "sha256": "0620fc69151e23e4e65fb45ac02bf7b4219f8cd464133e6fb246aa1180a0dd83",
+      "source": "theme/RETRO/scheme/global.ini",
+      "variants": "both",
+      "origin": "retro-integration"
+    },
+    {
+      "path": "scheme/muxconfig.ini",
+      "bytes": 603,
+      "sha256": "d4576e68808d445e73c0cb9cb31cacb9399d8c18ba5fa86a692fbfe6a51381a8",
+      "source": "theme/RETRO/scheme/muxconfig.ini",
+      "variants": "both",
+      "origin": "retro-integration"
+    },
+    {
+      "path": "scheme/muxinfo.ini",
+      "bytes": 603,
+      "sha256": "d4576e68808d445e73c0cb9cb31cacb9399d8c18ba5fa86a692fbfe6a51381a8",
+      "source": "theme/RETRO/scheme/muxinfo.ini",
+      "variants": "both",
+      "origin": "retro-integration"
+    },
+    {
+      "path": "version.txt",
+      "bytes": 7,
+      "sha256": "6ee31a9964202a8acb23050331725acda6809b22cbb98518a0cf7bbd21ee9955",
+      "source": "theme/RETRO/version.txt",
+      "variants": "both",
+      "origin": "retro-integration"
+    }
+  ]
+}

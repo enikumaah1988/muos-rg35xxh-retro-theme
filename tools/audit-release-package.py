@@ -1,0 +1,285 @@
+"""固定したRETRO候補の収録内容・出所・再現性を照合する。"""
+import argparse
+from collections import Counter, defaultdict
+from hashlib import sha256
+import importlib.util
+import json
+from pathlib import Path, PurePosixPath
+import re
+import stat
+import struct
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+from xml.etree import ElementTree
+from zipfile import ZipFile
+
+ROOT = Path(__file__).resolve().parents[1]
+VARIANTS = ("RETRO.muxthm", "RETRO-with-boot.muxthm")
+BOOT = "640x480/image/bootlogo.bmp"
+SOURCE_ARCHIVE = "materials/source/RETRO_materials_v0.3.zip"
+MANIFEST = ROOT / "docs/release-package-manifest.json"
+SECRET_SIGNATURE = re.compile(
+    rb"-----BEGIN [A-Z ]*PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{50,}"
+    rb"|AKIA[A-Z0-9]{16}|AIza[A-Za-z0-9_-]{35}|ya29\.[A-Za-z0-9_-]{20,}|xox[baprs]-[0-9A-Za-z-]+"
+    rb"|(?im:^[ \t]*(?:access_token|refresh_token|client_secret|password|api_key)\s*[:=]\s*\S+)"
+)
+
+
+def digest(data):
+    return sha256(data).hexdigest()
+
+
+def run(*args):
+    return subprocess.check_output(args, cwd=ROOT)
+
+
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
+def inspect_png(data):
+    require(data[:8] == b"\x89PNG\r\n\x1a\n" and data[12:16] == b"IHDR", "PNG形式が不正です")
+    return list(struct.unpack_from(">II", data, 16))
+
+
+def inspect_bmp(data):
+    require(data[:2] == b"BM" and len(data) >= 54, "BMPヘッダーが不正です")
+    size, _, _, offset = struct.unpack_from("<IHHI", data, 2)
+    dib, width, height, planes, depth, compression = struct.unpack_from("<IiiHHI", data, 14)
+    stride = ((width * depth + 31) // 32) * 4
+    require((size, dib, width, height, planes, depth, compression) ==
+            (len(data), 40, 640, 480, 1, 24, 0), "起動BMPの寸法・形式が不正です")
+    require(offset == 54 and offset + stride * height == len(data), "BMP画素領域が不正です")
+    return {"width": width, "height": height, "bits_per_pixel": depth,
+            "compression": "BI_RGB", "pixel_offset": offset}
+
+
+def inspect_svg(data):
+    require(not re.search(rb"<!DOCTYPE|<!ENTITY", data, re.I), "SVGの外部エンティティは禁止です")
+    root = ElementTree.fromstring(data)
+    allowed = {"svg", "g", "rect", "path", "circle", "ellipse", "polygon", "polyline", "line"}
+    for node in root.iter():
+        require(node.tag.split("}")[-1] in allowed, "SVGに図形以外の要素があります")
+        require(not any(re.search(r"^(?:on|href$)|url\(", key.split("}")[-1] + value, re.I)
+                        or key.split("}")[-1] == "href" for key, value in node.attrib.items()),
+                "SVGに外部参照またはイベントがあります")
+
+
+def ffprobe_video(path):
+    result = json.loads(run("ffprobe", "-v", "error", "-show_streams", "-show_format", "-of", "json", str(path)))
+    streams = result["streams"]
+    require(len(streams) == 1 and streams[0]["codec_type"] == "video", "動画以外のストリームがあります")
+    stream = streams[0]
+    props = {key: stream[key] for key in ("codec_name", "width", "height", "pix_fmt", "r_frame_rate", "nb_frames")}
+    props["duration_seconds"] = float(result["format"]["duration"])
+    props["audio_streams"] = 0
+    require(props == {"codec_name": "h264", "width": 640, "height": 480, "pix_fmt": "yuv420p",
+                      "r_frame_rate": "30/1", "nb_frames": "96", "duration_seconds": 3.2,
+                      "audio_streams": 0}, "動画仕様が一致しません")
+    return props
+
+
+def read_packages(output, expected):
+    package_data = []
+    reports = {}
+    for name in VARIANTS:
+        path = output / name
+        with ZipFile(path) as archive:
+            require(archive.testzip() is None, f"ZIPのCRCが一致しません {name}")
+            names = archive.namelist()
+            require(names == sorted(names) and len(names) == len({p.casefold() for p in names}),
+                    f"ZIPの順序または重複が不正です {name}")
+            for entry in archive.infolist():
+                p = PurePosixPath(entry.filename)
+                mode = entry.external_attr >> 16
+                require(not entry.is_dir() and not p.is_absolute() and
+                        not {"..", "."}.intersection(p.parts) and "\\" not in entry.filename and
+                        ":" not in entry.filename and not stat.S_ISLNK(mode) and not mode & 0o111,
+                        f"安全な通常ファイルではありません {entry.filename}")
+                require(not entry.flag_bits & 1, f"暗号化エントリーがあります {entry.filename}")
+            data = {key: archive.read(key) for key in names}
+        require(set(data) == set(expected[name]), f"収録パスが一致しません {name}")
+        require(all(blob == expected[name][key] for key, blob in data.items()),
+                f"収録内容が入力と一致しません {name}")
+        reports[name] = {"sha256": digest(path.read_bytes()), "bytes": path.stat().st_size, "entries": len(data)}
+        package_data.append(data)
+    normal, with_boot = package_data
+    require(set(with_boot) - set(normal) == {BOOT} and all(with_boot[k] == v for k, v in normal.items()),
+            "両パッケージの差分が起動BMPだけではありません")
+    require((len(normal), len(with_boot)) == (164, 165), "収録件数が基準と異なります")
+    return normal, with_boot[BOOT], reports
+
+
+def effective_settings(normal):
+    from configparser import ConfigParser
+
+    def layers(*names):
+        config = ConfigParser(interpolation=None)
+        for name in names:
+            config.read_string(normal[name].decode("utf8"))
+        return config
+
+    global_ini = "scheme/global.ini"
+    resolution = "640x480/scheme/"
+    configs = {name: layers(global_ini, resolution+name+".ini" if resolution+name+".ini" in normal
+                             else f"scheme/{name}.ini")
+               for name in ("muxlaunch","muxapp","muxplore","muxcollect","muxhistory","muxconfig","muxinfo")}
+    main, explore = configs["muxlaunch"], configs["muxplore"]
+    expected = {
+        "muxlaunch": {"grid": {"column_count": "4", "row_count": "2", "location_x": "16", "location_y": "66",
+                              "column_width": "152", "row_height": "174", "cell_width": "132", "cell_height": "160",
+                              "cell_border_width": "3", "cell_image_padding_top": "1", "cell_text_padding_bottom": "3",
+                              "cell_focus_border": "729186", "cell_focus_background_alpha": "26"}, "glyph": {"grid": "88"}},
+        "muxapp": {"grid": {"column_count": "4", "row_count": "2"}},
+        "muxplore": {"grid": {"column_count": "4", "row_count": "2", "current_item_label_width": "600"}},
+        "muxcollect": {"grid": {"column_count": "0", "row_count": "0"}},
+        "muxhistory": {"grid": {"column_count": "0", "row_count": "0"}},
+        "muxconfig": {"grid": {"column_count": "0", "row_count": "0"}},
+        "muxinfo": {"grid": {"column_count": "0", "row_count": "0"}},
+    }
+    for module in ("muxplore", "muxcollect", "muxhistory"):
+        expected[module]["misc"] = {"content_width": "384", "content_item_count": "7", "content_item_height": "52"}
+    for module in ("muxplore", "muxcollect", "muxhistory", "muxconfig", "muxinfo"):
+        expected[module]["list"] = {"list_focus_border_width": "2", "list_focus_indicator": "729186",
+                                    "list_focus_background_alpha": "26", "list_default_indicator_alpha": "0"}
+    for module, sections in expected.items():
+        for section, items in sections.items():
+            for key, value in items.items():
+                require(configs[module].get(section, key) == value, f"有効値が不一致です {module}.{section}.{key}")
+    common = {
+        "background": {"background":"151515"}, "header": {"header_height":"44"},
+        "footer": {"footer_height":"44"}, "battery": {"battery_normal":"729186","battery_low":"9C6969","battery_active":"B39B66"},
+        "network": {"network_normal":"666666","network_active":"76839C"},
+        "bluetooth": {"bluetooth_normal":"666666","bluetooth_active":"76839C"},
+        "help": {"help_background":"202020","help_background_alpha":"255","help_border":"555555","help_border_alpha":"255",
+                 "help_title":"E8E8E8","help_content":"E8E8E8","help_radius":"10"},
+        "image_list": {"image_preview_recolour_alpha":"0"},
+        "dialogue": {"dialogue_background":"202020","dialogue_background_alpha":"255","dialogue_border":"555555",
+                     "dialogue_border_alpha":"255","dialogue_title":"E8E8E8","dialogue_content":"E8E8E8",
+                     "dialogue_option":"151515","dialogue_selection":"729186","dialogue_selection_alpha":"255",
+                     "dialogue_radius_main":"10","dialogue_radius_selected":"6","dialogue_dim_alpha":"128"},
+        "navigation": {f"nav_{key}_{suffix}":value for key in "lr ud a b c x y z menu".split()
+                       for suffix,value in (("glyph","B39B66"),("text","E8E8E8"),("glyph_recolour_alpha","255"))},
+    }
+    for module, config in configs.items():
+        for section, values in common.items():
+            for key, value in values.items():
+                require(config.get(section,key) == value, f"共通有効値が不一致です {module}.{section}.{key}")
+    require(main.get("date","padding_left") == "112" and explore.get("glyph","grid",fallback=None) is None and
+            configs["muxapp"].get("glyph","grid",fallback=None) is None, "画面別設定が干渉しています")
+    return {"common":common, "modules":expected, "muxlaunch_date_padding_left":112}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, required=True, help="Git管理外のビルド出力先")
+    parser.add_argument("--record", type=Path, help="初回監査の台帳候補の出力先")
+    args = parser.parse_args()
+    output = args.output.resolve()
+    output.mkdir(parents=True, exist_ok=True)
+
+    provenance_zip = ROOT / SOURCE_ARCHIVE
+    expected_sha = (provenance_zip.parent / "SHA256SUMS").read_text(encoding="utf8").split()[0]
+    require(digest(provenance_zip.read_bytes()) == expected_sha, "v0.3原本ZIPのSHA-256が一致しません")
+    with ZipFile(provenance_zip) as source:
+        require(source.testzip() is None, "v0.3原本ZIPのCRCが一致しません")
+        original = {n.removeprefix("RETRO_materials/"): source.read(n)
+                    for n in source.namelist() if not n.endswith("/")}
+    require(len(original) == 149, "v0.3原本の件数が異なります")
+    working_differences = {}
+    for key, blob in original.items():
+        expanded = (ROOT / "materials/working" / key).read_bytes()
+        if expanded == blob:
+            continue
+        line_endings = expanded.replace(b"\r\n", b"\n") == blob.replace(b"\r\n", b"\n")
+        require((key.endswith((".py", ".ini")) and line_endings) or key == "README.md",
+                f"展開素材に想定外の差分があります {key}")
+        working_differences[key] = "line-endings" if line_endings else "edited-history-readme"
+    origin_by_hash = defaultdict(list)
+    for key, blob in sorted(original.items()):
+        origin_by_hash[digest(blob)].append(key)
+
+    catalogue = json.loads((ROOT/"materials/catalogue-grid.json").read_text(encoding="utf8"))
+    require(len(catalogue)==44 and sum("revision" in item for item in catalogue)==7,"Catalogue原本・改訂数が異なります")
+    inventory = {}
+    theme_root = ROOT / "theme/RETRO"
+    bases = subprocess.check_output(["git","ls-files","-z","--","theme/RETRO"],cwd=ROOT).decode().split("\0")
+    for name in filter(None, bases):
+        rel = Path(name).relative_to("theme/RETRO").as_posix()
+        absolute = ROOT / name
+        require(absolute.is_file() and not absolute.is_symlink(), f"収録入力の種別が異なります {name}")
+        inventory[rel] = (name, absolute.read_bytes())
+    require(len(inventory)==112, "テーマ収録入力が112件ではありません")
+    for row in catalogue:
+        require(digest((ROOT/row["source"]).read_bytes())==row["sha256"], "Catalogue原本ハッシュが不一致です")
+        selected = row.get("revision",row)
+        blob = (ROOT / selected["source"]).read_bytes()
+        require(digest(blob)==selected["sha256"], "Catalogue採用ハッシュが不一致です")
+        for key in row["keys"]:
+            target=f'catalogue/{row["kind"]}/grid/640x480/{key}.png'
+            require(target not in inventory, f"Catalogueキーが重複しています {target}")
+            inventory[target]=(selected["source"],blob)
+    boot_src = "materials/working/bootlogo.bmp"
+    boot_bytes = (ROOT / boot_src).read_bytes()
+    expected={VARIANTS[0]:{k:v[1] for k,v in inventory.items()},
+              VARIANTS[1]:{**{k:v[1] for k,v in inventory.items()},BOOT:boot_bytes}}
+    tool = str(ROOT/"tools/package-theme.py")
+    for name in VARIANTS:
+        params=("--bootlogo",str(ROOT/boot_src)) if name==VARIANTS[1] else ()
+        run(sys.executable,tool,*params,"--output",str(output/name))
+        run(sys.executable,str(ROOT/"tools/check-catalogue-grid.py"),str(output/name))
+    normal, boot, variants=read_packages(output,expected)
+    with TemporaryDirectory(dir=output) as second:
+        for name in VARIANTS:
+            params=("--bootlogo",str(ROOT/boot_src)) if name==VARIANTS[1] else ()
+            path=Path(second)/name
+            run(sys.executable,tool,*params,"--output",str(path))
+            require(path.read_bytes()==(output/name).read_bytes(),f"再ビルドがバイト一致しません {name}")
+
+    files=[]
+    totals=Counter()
+    for key,(source,blob) in sorted({**inventory,BOOT:(boot_src,boot)}.items()):
+        kind=PurePosixPath(key).suffix.lower()
+        byte_hash=digest(blob)
+        roots=origin_by_hash.get(byte_hash,[])
+        require(kind in {".ini",".txt",".svg",".png",".bmp",".mp4"} and
+                not blob.startswith((b"MZ",b"\x7fELF",b"#!")) and not SECRET_SIGNATURE.search(blob),
+                f"収録対象外の形式または秘密情報の疑いがあります {key}")
+        info={"path":key,"bytes":len(blob),"sha256":byte_hash,"source":source,
+              "variants":"boot-only" if key==BOOT else "both"}
+        if kind==".svg":
+            inspect_svg(blob)
+        if kind==".png":
+            info["dimensions"]=inspect_png(blob)
+        if roots:
+            direct=source.removeprefix("materials/working/")
+            info["origin"]="v0.3"
+            info["original"]=direct if direct in roots else roots[0]
+        elif source.startswith("materials/revisions/"):
+            info["origin"]="r-review-014"
+        elif key=="640x480/image/none_box.png":
+            info["origin"]="r-review-009"
+        elif kind in {".ini",".txt"}:
+            require("\x00" not in blob.decode("utf8"),f"テキスト形式が不正です {key}")
+            info["origin"]="retro-integration"
+        elif key=="image/wall/muxlaunch.png":
+            info["origin"]="r-review-003-v0.3-derivative"
+        else:
+            raise ValueError(f"出所不明の収録パスです {key}")
+        totals[info["origin"]]+=1
+        files.append(info)
+
+    result={"packages":variants,"build_input_archive":{"path":SOURCE_ARCHIVE,"sha256":expected_sha,"entries":149,"working_differences":working_differences},
+            "boot_bmp":inspect_bmp(boot),"screensaver_mp4":ffprobe_video(theme_root/"image/screensaver.mp4"),
+            "origin_counts":dict(totals),"effective_settings":effective_settings(normal),"files":files}
+    if args.record:
+        args.record.write_text(json.dumps(result,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+    else:
+        require(json.loads(MANIFEST.read_text(encoding="utf8"))==result, "固定台帳と監査結果が一致しません")
+    print("PASS: package contents, provenance, settings, media formats, and reproducibility")
+
+
+if __name__ == "__main__":
+    main()
