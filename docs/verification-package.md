@@ -23,11 +23,15 @@ python tools/package-theme.py --bootlogo materials/working/bootlogo.bmp --output
 
 | 候補 | 件数 | SHA-256 |
 | --- | ---: | --- |
-| `RETRO.muxthm` | 167 | `207581c0e4569ac09e53773624b1a5008f91a56f4ce92695b93e365e4f26ce93` |
-| `RETRO-with-boot.muxthm` | 168 | `b1573ee0e427565ab73071a9752f2725cfa583aa2289d5df4717c4f0c7521f43` |
+| `RETRO.muxthm` | 167 | `71e49b08b7e3541d3469b28f4d458132f236217f0e3fb0ea0917cc69d1280540` |
+| `RETRO-with-boot.muxthm` | 168 | `41a05d2451ee6ca1242dc484f20129a4b43197d2a6cdc93997a3121a3f585590` |
 
 両版にテーマ入力112件（作者表記を含む `credits.txt` を含む）、RETRO専用Catalogue画像52件、原文2件と通知1件（`LICENSE`、`LICENSE-ASSETS`、`NOTICE.md`）を収録します。起動画面付き版のみ `640x480/image/bootlogo.bmp` を追加します。BMPは640×480、24bit、非圧縮BI_RGB、画素オフセット54。動画はH.264、yuv420p、640×480、30fps、96フレーム、3.2秒、無音です。全パス・バイト数・SHA-256・出所・有効設定は[固定台帳](release-package-manifest.json)を参照してください。
 
-今回の候補は、前回監査済みの167件／168件と収録パスが一致し、展開後の差分は非公式表記と権利の確認事項を追記した `NOTICE.md` 1ファイルです。Bluetoothを含む画像・動画・スキーム・Catalogueは前候補とバイト一致です。各レビュー文書にある当時の試作ハッシュは履歴です。現行候補の検証にはこの台帳のハッシュを使用します。
+現行候補はフッターC案を含みます。前回候補との差分は `muxplore.ini` と `muxhistory.ini` のみです。適用前に[最新のSHA-256台帳](release-package-manifest.json)で照合してください。
 
-通常版の適用でもAndromedaの標準処理が既定の起動BMPを共有領域へコピーする場合があります。専用充電画像がない場合は起動BMPを充電BMPへコピーします。両版で適用前・直後・再起動後のハッシュを採り、現行SD1・SD2でMONOへの切り戻しを確認します。今回の検証は基準HEAD `c98ee814541ab816ef1628d747ab560ec2a7cff2` のパッケージを使用するため、同梱NOTICEの旧方針表記を含むパッケージの収録内容とハッシュを維持します。[実機検証項目](device-validation.md)
+通常版の適用でもAndromedaの標準処理が既定の起動BMPを共有領域へコピーする場合があります。専用充電画像がない場合は起動BMPを充電BMPへコピーします。両版で適用前・直後・再起動後のハッシュを採り、現行SD1・SD2でMONOへの切り戻しを確認します。現行の切り戻し基準は利用者が選択した `MONO` です。[実機検証項目](device-validation.md)
+
+## 旧候補の記録
+
+第1回の実機検証候補 `c98ee814541ab816ef1628d747ab560ec2a7cff2` は、通常版 `207581c0e4569ac09e53773624b1a5008f91a56f4ce92695b93e365e4f26ce93`、起動画面付き版 `b1573ee0e427565ab73071a9752f2725cfa583aa2289d5df4717c4f0c7521f43` です。C案の前の比較値として保持します。

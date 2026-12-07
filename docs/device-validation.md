@@ -1,6 +1,6 @@
 # RETRO v1.0候補の現行SD実機検証チェックリスト
 
-対象はRG35XX H / Andromeda 2606.0 / 本体640×480です。適用に使う検証候補を基準HEAD `c98ee814541ab816ef1628d747ab560ec2a7cff2` の[固定台帳](release-package-manifest.json)に固定します。今回はユーザー承認済みの現行SD1・SD2を使用し、現行MONOを保持して別テーマとしてRETROを追加します。媒体識別・保全・復元の共通手順は[Personal Configのチェックリスト](https://github.com/enikumaah1988/muos-rg35xxh-personal-config/blob/implementation-preparation/docs/device-verification-checklist.md)を参照してください。
+対象はRG35XX H / Andromeda 2606.0 / 本体640×480です。第2回検証は[最新のSHA-256台帳](release-package-manifest.json)に記載されたC案付き通常版を使用します。第1回は `c98ee814541ab816ef1628d747ab560ec2a7cff2` を使用しました。今回はユーザー承認済みの現行SD1・SD2を使用し、現行MONOを保持して別テーマとしてRETROを追加します。媒体識別・保全・復元の共通手順は[Personal Configのチェックリスト](https://github.com/enikumaah1988/muos-rg35xxh-personal-config/blob/implementation-preparation/docs/device-verification-checklist.md)を参照してください。
 
 ## 現時点の事前確認
 
