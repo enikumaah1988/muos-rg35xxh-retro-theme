@@ -1,13 +1,13 @@
 {
   "packages": {
     "RETRO.muxthm": {
-      "sha256": "207581c0e4569ac09e53773624b1a5008f91a56f4ce92695b93e365e4f26ce93",
-      "bytes": 228527,
+      "sha256": "71e49b08b7e3541d3469b28f4d458132f236217f0e3fb0ea0917cc69d1280540",
+      "bytes": 228602,
       "entries": 167
     },
     "RETRO-with-boot.muxthm": {
-      "sha256": "b1573ee0e427565ab73071a9752f2725cfa583aa2289d5df4717c4f0c7521f43",
-      "bytes": 231529,
+      "sha256": "41a05d2451ee6ca1242dc484f20129a4b43197d2a6cdc93997a3121a3f585590",
+      "bytes": 231604,
       "entries": 168
     }
   },
@@ -157,6 +157,12 @@
           "row_count": "2",
           "current_item_label_width": "600"
         },
+        "navigation": {
+          "spacing": "2"
+        },
+        "glyph": {
+          "footer": "28"
+        },
         "misc": {
           "content_width": "384",
           "content_item_count": "7",
@@ -190,6 +196,12 @@
         "grid": {
           "column_count": "0",
           "row_count": "0"
+        },
+        "navigation": {
+          "spacing": "2"
+        },
+        "glyph": {
+          "footer": "28"
         },
         "misc": {
           "content_width": "384",
@@ -283,8 +295,8 @@
     },
     {
       "path": "640x480/scheme/muxhistory.ini",
-      "bytes": 638,
-      "sha256": "70f9730cd7df163eda4b802a1bb87c9824f651d9d1843ac8fbc1b1563054440e",
+      "bytes": 685,
+      "sha256": "19d7f1367baf113ebae009b92b5041b35fa4ad14866344281a1b27ae43a5ccb7",
       "source": "theme/RETRO/640x480/scheme/muxhistory.ini",
       "variants": "both",
       "origin": "retro-integration"
@@ -299,8 +311,8 @@
     },
     {
       "path": "640x480/scheme/muxplore.ini",
-      "bytes": 1843,
-      "sha256": "de34dbb1f82f0f29203fa95da977eabd73ae65c5ac17acb438667eb13f70bf22",
+      "bytes": 1890,
+      "sha256": "8b121fc8304de186997a6c3163efdfb5d00ac6eb3f940564ef5a3ecb11a5dcf2",
       "source": "theme/RETRO/640x480/scheme/muxplore.ini",
       "variants": "both",
       "origin": "retro-integration"

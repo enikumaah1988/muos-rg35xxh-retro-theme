@@ -140,6 +140,9 @@ def effective_settings(normal):
         "muxconfig": {"grid": {"column_count": "0", "row_count": "0"}},
         "muxinfo": {"grid": {"column_count": "0", "row_count": "0"}},
     }
+    for module in ("muxplore", "muxhistory"):
+        expected[module]["navigation"] = {"spacing": "2"}
+        expected[module]["glyph"] = {"footer": "28"}
     for module in ("muxplore", "muxcollect", "muxhistory"):
         expected[module]["misc"] = {"content_width": "384", "content_item_count": "7", "content_item_height": "52"}
     for module in ("muxplore", "muxcollect", "muxhistory", "muxconfig", "muxinfo"):
