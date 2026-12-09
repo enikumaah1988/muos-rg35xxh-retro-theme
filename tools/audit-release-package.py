@@ -134,7 +134,7 @@ def effective_settings(normal):
                               "cell_border_width": "3", "cell_image_padding_top": "1", "cell_text_padding_bottom": "3",
                               "cell_focus_border": "729186", "cell_focus_background_alpha": "26"}, "glyph": {"grid": "88"}},
         "muxapp": {"grid": {"column_count": "4", "row_count": "2"}},
-        "muxplore": {"grid": {"column_count": "4", "row_count": "2", "current_item_label_width": "600"}},
+        "muxplore": {"grid": {"column_count": "4", "row_count": "2", "current_item_label_width": "600"}, "list": {"list_default_shadow_alpha": "0"}, "footer": {"footer_background": "151515", "footer_background_alpha": "204"}},
         "muxcollect": {"grid": {"column_count": "0", "row_count": "0"}},
         "muxhistory": {"grid": {"column_count": "0", "row_count": "0"}},
         "muxconfig": {"grid": {"column_count": "0", "row_count": "0"}},

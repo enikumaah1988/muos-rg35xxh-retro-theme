@@ -1,13 +1,13 @@
 {
   "packages": {
     "RETRO.muxthm": {
-      "sha256": "a418248fc7335a713c2e8d16701c0caf51f01d38c802ebf68553bc4c2f364cff",
-      "bytes": 228736,
+      "sha256": "cac066ae1f6c5280800daf0de869d52578d09e09e4c53d0fcfb9c170bf942ee6",
+      "bytes": 228762,
       "entries": 167
     },
     "RETRO-with-boot.muxthm": {
-      "sha256": "d29062f7185b082bc2daf4321f0ba228f833b6266cd03b48ef51ff39f6e120a5",
-      "bytes": 231738,
+      "sha256": "4da81d265870cc72822429966cfe14040e2a4ee5d2be6785a95d9820d299cf45",
+      "bytes": 231764,
       "entries": 168
     }
   },
@@ -161,6 +161,16 @@
           "row_count": "2",
           "current_item_label_width": "600"
         },
+        "list": {
+          "list_focus_border_width": "2",
+          "list_focus_indicator": "729186",
+          "list_focus_background_alpha": "26",
+          "list_default_indicator_alpha": "0"
+        },
+        "footer": {
+          "footer_background": "151515",
+          "footer_background_alpha": "204"
+        },
         "navigation": {
           "spacing": "2"
         },
@@ -171,12 +181,6 @@
           "content_width": "384",
           "content_item_count": "7",
           "content_item_height": "52"
-        },
-        "list": {
-          "list_focus_border_width": "2",
-          "list_focus_indicator": "729186",
-          "list_focus_background_alpha": "26",
-          "list_default_indicator_alpha": "0"
         }
       },
       "muxcollect": {
@@ -315,8 +319,8 @@
     },
     {
       "path": "640x480/scheme/muxplore.ini",
-      "bytes": 1963,
-      "sha256": "c5dc52dc32fcfac6ecc5488f9d34b9c24c9c41b47f0f00261caf506dc89b116a",
+      "bytes": 2065,
+      "sha256": "f47448902e593cf143479dbbe718b29b6d4c0af497d98f5724ab6a7e37cde252",
       "source": "theme/RETRO/640x480/scheme/muxplore.ini",
       "variants": "both",
       "origin": "retro-integration"
