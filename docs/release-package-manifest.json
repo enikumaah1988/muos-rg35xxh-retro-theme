@@ -1,13 +1,13 @@
 {
   "packages": {
     "RETRO.muxthm": {
-      "sha256": "71e49b08b7e3541d3469b28f4d458132f236217f0e3fb0ea0917cc69d1280540",
-      "bytes": 228602,
+      "sha256": "a418248fc7335a713c2e8d16701c0caf51f01d38c802ebf68553bc4c2f364cff",
+      "bytes": 228736,
       "entries": 167
     },
     "RETRO-with-boot.muxthm": {
-      "sha256": "41a05d2451ee6ca1242dc484f20129a4b43197d2a6cdc93997a3121a3f585590",
-      "bytes": 231604,
+      "sha256": "d29062f7185b082bc2daf4321f0ba228f833b6266cd03b48ef51ff39f6e120a5",
+      "bytes": 231738,
       "entries": 168
     }
   },
@@ -16,7 +16,11 @@
     "sha256": "3ace1ec89430350f5362bfafd848b79ad5db6008dfbde12d63f19a8162c5b803",
     "entries": 149,
     "working_differences": {
-      "README.md": "edited-history-readme"
+      "generate_submenus.py": "line-endings",
+      "generate_header.py": "line-endings",
+      "header_scheme.ini": "line-endings",
+      "README.md": "edited-history-readme",
+      "generate.py": "line-endings"
     }
   },
   "boot_bmp": {
@@ -37,9 +41,9 @@
     "audio_streams": 0
   },
   "origin_counts": {
-    "v0.3": 142,
+    "v0.3": 141,
     "r-review-009": 1,
-    "retro-integration": 10,
+    "retro-integration": 11,
     "rc-03-license-and-attribution": 4,
     "r-review-014": 10,
     "r-review-003-v0.3-derivative": 1
@@ -279,8 +283,8 @@
     },
     {
       "path": "640x480/scheme/muxapp.ini",
-      "bytes": 689,
-      "sha256": "f9118fcfe14bf23d855887c6ecb7b151de356d2de0b520aac9673d6024167e49",
+      "bytes": 716,
+      "sha256": "40991c1f274634926f8ca1bbdf1af468e03134e59ca25f194f380f996384e18f",
       "source": "theme/RETRO/640x480/scheme/muxapp.ini",
       "variants": "both",
       "origin": "retro-integration"
@@ -295,8 +299,8 @@
     },
     {
       "path": "640x480/scheme/muxhistory.ini",
-      "bytes": 685,
-      "sha256": "19d7f1367baf113ebae009b92b5041b35fa4ad14866344281a1b27ae43a5ccb7",
+      "bytes": 718,
+      "sha256": "3e1057f7b2964225e93aeaf047cc52a21ae4900a47499155d09007a50d700ece",
       "source": "theme/RETRO/640x480/scheme/muxhistory.ini",
       "variants": "both",
       "origin": "retro-integration"
@@ -311,32 +315,32 @@
     },
     {
       "path": "640x480/scheme/muxplore.ini",
-      "bytes": 1890,
-      "sha256": "8b121fc8304de186997a6c3163efdfb5d00ac6eb3f940564ef5a3ecb11a5dcf2",
+      "bytes": 1963,
+      "sha256": "c5dc52dc32fcfac6ecc5488f9d34b9c24c9c41b47f0f00261caf506dc89b116a",
       "source": "theme/RETRO/640x480/scheme/muxplore.ini",
       "variants": "both",
       "origin": "retro-integration"
     },
     {
       "path": "LICENSE",
-      "bytes": 1066,
-      "sha256": "3993795c150b08ce6f338f553b7552acdc48b66b0c5ec9ec6a1899765a35c092",
+      "bytes": 1084,
+      "sha256": "18af6c2847f5358306163f66979924b18931d5994fbc6c1294d6d65b1f93d278",
       "source": "LICENSE",
       "variants": "both",
       "origin": "rc-03-license-and-attribution"
     },
     {
       "path": "LICENSE-ASSETS",
-      "bytes": 18657,
-      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "bytes": 19053,
+      "sha256": "d07988f4be47912f75a73b44da8a9c0b602bf6c8ced69de858b848f379ecd973",
       "source": "LICENSE-ASSETS",
       "variants": "both",
       "origin": "rc-03-license-and-attribution"
     },
     {
       "path": "NOTICE.md",
-      "bytes": 1926,
-      "sha256": "1ba3cf02412cc36131d7ce2eb394e1449dc0cc07de21103d7ecb6a4361d7423c",
+      "bytes": 1942,
+      "sha256": "021bf9ca38b3cd91deb635d52e188ea518171f5b7c229d60c311b4f69447de0e",
       "source": "NOTICE.md",
       "variants": "both",
       "origin": "rc-03-license-and-attribution"
@@ -1009,8 +1013,8 @@
     },
     {
       "path": "credits.txt",
-      "bytes": 219,
-      "sha256": "d47204176d595be73a7b88def3ca05d5fb9209ba6ef9acf9036d4ffed3697ab5",
+      "bytes": 225,
+      "sha256": "1e24ef07549d6298345ad8ca06bbdf06da179870035f51498f8625c3323f347d",
       "source": "theme/RETRO/credits.txt",
       "variants": "both",
       "origin": "rc-03-license-and-attribution"
@@ -1332,12 +1336,11 @@
     },
     {
       "path": "glyph/header/network_normal.svg",
-      "bytes": 258,
-      "sha256": "e22b23a7a85840dceb49366871909f68471d1b306c1ab6f92d3691d1de9b9226",
+      "bytes": 355,
+      "sha256": "9e7d76026f79f18a29630f97158c4686f19df24023ba5405847a7f24670903bd",
       "source": "theme/RETRO/glyph/header/network_normal.svg",
       "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/network_normal.svg"
+      "origin": "retro-integration"
     },
     {
       "path": "glyph/muxconfig/access.svg",
@@ -1932,8 +1935,8 @@
     },
     {
       "path": "name.txt",
-      "bytes": 6,
-      "sha256": "d41eb8d98d40330892e022827718476e59635c8afe051c9c9fabb9835fdba2a0",
+      "bytes": 7,
+      "sha256": "4119154a3d9851f9b4dd1060d52ab991b3533fb3cc0e80db50896807623bb539",
       "source": "theme/RETRO/name.txt",
       "variants": "both",
       "origin": "retro-integration"
@@ -1964,8 +1967,8 @@
     },
     {
       "path": "version.txt",
-      "bytes": 7,
-      "sha256": "6ee31a9964202a8acb23050331725acda6809b22cbb98518a0cf7bbd21ee9955",
+      "bytes": 8,
+      "sha256": "16541b898439c7ac4fa4bc7fa3d9b2f48074821d55e7781e974c9ef9020503b6",
       "source": "theme/RETRO/version.txt",
       "variants": "both",
       "origin": "retro-integration"

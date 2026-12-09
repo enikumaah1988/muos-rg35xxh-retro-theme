@@ -275,6 +275,8 @@ def main():
             info["original"]=direct if direct in roots else roots[0]
         elif source.startswith("materials/revisions/"):
             info["origin"]="r-review-014"
+        elif key=="glyph/header/network_normal.svg":
+            info["origin"]="retro-integration"
         elif key=="640x480/image/none_box.png":
             info["origin"]="r-review-009"
         elif key in DISTRIBUTION_NOTICES or key=="credits.txt":

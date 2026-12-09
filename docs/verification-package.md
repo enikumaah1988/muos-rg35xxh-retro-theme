@@ -23,8 +23,8 @@ python tools/package-theme.py --bootlogo materials/working/bootlogo.bmp --output
 
 | 候補 | 件数 | SHA-256 |
 | --- | ---: | --- |
-| `RETRO.muxthm` | 167 | `71e49b08b7e3541d3469b28f4d458132f236217f0e3fb0ea0917cc69d1280540` |
-| `RETRO-with-boot.muxthm` | 168 | `41a05d2451ee6ca1242dc484f20129a4b43197d2a6cdc93997a3121a3f585590` |
+| `RETRO.muxthm` | 167 | `a418248fc7335a713c2e8d16701c0caf51f01d38c802ebf68553bc4c2f364cff` |
+| `RETRO-with-boot.muxthm` | 168 | `d29062f7185b082bc2daf4321f0ba228f833b6266cd03b48ef51ff39f6e120a5` |
 
 両版にテーマ入力112件（作者表記を含む `credits.txt` を含む）、RETRO専用Catalogue画像52件、原文2件と通知1件（`LICENSE`、`LICENSE-ASSETS`、`NOTICE.md`）を収録します。起動画面付き版のみ `640x480/image/bootlogo.bmp` を追加します。BMPは640×480、24bit、非圧縮BI_RGB、画素オフセット54。動画はH.264、yuv420p、640×480、30fps、96フレーム、3.2秒、無音です。全パス・バイト数・SHA-256・出所・有効設定は[固定台帳](release-package-manifest.json)を参照してください。
 
