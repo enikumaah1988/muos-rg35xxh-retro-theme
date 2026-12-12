@@ -69,3 +69,11 @@ C案の45正本・65展開パスは、出所・承認配色・原本と展開物
 現時点でC案の新規公開可を確定した正本は0点です。制作時の入出力の管理、作者の独自部分の許諾、製品名・機器外観・第三者素材の表示と再配布を別々に扱います。機能を抽象化した図柄は元画像の参照・作者の許諾範囲を先に確認します。製品を特徴付ける外観には、必要に応じて独自の識別図形を別レビューする候補があります。Bluetooth図形は標準の許諾条件に適合する根拠が引き続き未確認です。素材の代替・除外や新規公開は個別の承認後とします。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.en) · [Bluetooth SIG公式ガイド](https://www.bluetooth.com/wp-content/uploads/2023/08/BTLA_w_Brand_Guide.pdf#page=26)
 
 正式配布とIssue #11の公開候補切替は保留です。現行171件の固定台帳、パッケージ入力、CIは引き続き公開レビューの対象です。[#12の承認](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/issues/12#issuecomment-7655381515) · [#14の承認](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/issues/14#issuecomment-7655381020)
+
+## 45正本の個別確認（Issue #12・#14）
+
+原本と実装PNGの目視・SHA-256を照合し、図柄をA 独自汎用11点、B 機器外観参照33点、D 公式図形の近似1点に区分した。互換識別名称Cは42正本のキーに関係するため、図柄の分類と重ねて記録した。独自図柄のうち6点は図柄部分の制作根拠を独立レビューに回し、38点は参照・名称・利用範囲の確認を継続、1点は代替提案とした。個別判定は新規公開・配布の承認を意味しない。
+
+PPSSPPの四つの多角形の配置は公式アプリアイコンと近似しており、採用素材の生成時の参照元と、該当図形そのものの改変・表示・再配布条件を確認する。上流コードのライセンスは画像利用の根拠と別扱い。根拠が得られない場合は独自の機能識別図形を別レビューに回す。Bluetooth Runic Bは引き続き電子表示とSVG再配布の許諾を別々に確認する。[PPSSPP公式配布ページ](https://play.google.com/store/apps/details?id=org.ppsspp.ppsspp) · [Bluetooth SIG公式ガイド](https://www.bluetooth.com/wp-content/uploads/2023/08/BTLA_w_Brand_Guide.pdf#page=26)
+
+既存公開候補171件、原本ZIP149点、レビュー画像123点を台帳と照合。差分35点は単体の電池・Wi-Fi等の図形と、ヘッダーや機種名を含む合成物を分けて記録した。非公開184件の実機検証は権利判定と分離し、公開パッケージの差し替え・正式配布は保留する。[個別分類の承認](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/issues/12#issuecomment-7655608681)
