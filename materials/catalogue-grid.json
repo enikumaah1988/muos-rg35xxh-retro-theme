@@ -1,0 +1,707 @@
+[
+  {
+    "design": "ARC",
+    "source": "materials/revisions/icon-refresh/png/ARC.png",
+    "sha256": "d2223bf29dd73ccb5af944f9b354fce1cf12dff18e4a2bb4e5950326a1f01185",
+    "accent": "#B39B66",
+    "background": "#2B2820",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Arcade"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "A2600",
+    "source": "materials/revisions/icon-refresh/png/A2600.png",
+    "sha256": "e216f01a7c29531d764451e972c4bc70193938a107c3df3968e6e6e957f1e667",
+    "accent": "#966E58",
+    "background": "#27211E",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Atari 2600"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "A5200",
+    "source": "materials/revisions/icon-refresh/png/A5200.png",
+    "sha256": "0c2e09456cd5529d1d2f4a4b27262a506a645a7a89cfe46a7b14b08cb06bccca",
+    "accent": "#858C98",
+    "background": "#252627",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Atari 5200"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "A7800",
+    "source": "materials/revisions/icon-refresh/png/A7800.png",
+    "sha256": "25fc0ce72701692de6804de3a2cac9491dd9762db298b0cc2233a8933594a0bf",
+    "accent": "#858C98",
+    "background": "#252627",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Atari 7800"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "AJAG",
+    "source": "materials/revisions/icon-refresh/png/AJAG.png",
+    "sha256": "865cdfaafe8187861e21841549cfc6823f7c0963a584e04b4d8bb19488f5081e",
+    "accent": "#BA6565",
+    "background": "#2C2020",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Atari Jaguar"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "ALYNX",
+    "source": "materials/revisions/icon-refresh/png/ALYNX.png",
+    "sha256": "222f479a906b892c15e3f67fb16e1434c8df89b8728619180ca2000e608be103",
+    "accent": "#858C98",
+    "background": "#252627",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Atari Lynx"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "WS",
+    "source": "materials/revisions/icon-refresh/png/WS.png",
+    "sha256": "372191e2df93bcbd57ad09d67167132947d2878554ac5658956692afedc7a20c",
+    "accent": "#7B9DB5",
+    "background": "#23282B",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Bandai WonderSwan Color",
+          "Bandai WonderSwan-Color"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "DEFAULT",
+    "source": "materials/revisions/icon-refresh/png/DEFAULT.png",
+    "sha256": "db8b4d4ab7dd031474ca92597e1914f8187eb17e77e1aebc6802cb03ba4baa30",
+    "accent": "#888888",
+    "background": "#252525",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "default"
+        ]
+      },
+      {
+        "kind": "Application",
+        "keys": [
+          "app",
+          "default"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "DOS",
+    "source": "materials/revisions/icon-refresh/png/DOS.png",
+    "sha256": "2b9a7d1e4f0ebf692a4b2cab16ffa56853948ed0ef6e7d19ccb4240d67b49d09",
+    "accent": "#729186",
+    "background": "#222625",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "PC DOS",
+          "DOS"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "MSX",
+    "source": "materials/revisions/icon-refresh/png/MSX.png",
+    "sha256": "1711dfeb28f05a06e00a29ca71ecfe1d4d9a14ad804b59a73c6abe61d3a0c77d",
+    "accent": "#B3A58C",
+    "background": "#2B2926",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Microsoft MSX",
+          "Microsoft - MSX"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "PCE",
+    "source": "materials/revisions/icon-refresh/png/PCE.png",
+    "sha256": "5c72991c8022c6ee12551a0c4a498b48765d9846c726872e2a430cc278816cf8",
+    "accent": "#BEB4A0",
+    "background": "#2D2B28",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "NEC PC Engine CD",
+          "NEC PC Engine SuperGrafx",
+          "NEC PC Engine"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "PC98",
+    "source": "materials/revisions/icon-refresh/png/PC98.png",
+    "sha256": "d753357fc0e2e9b6d2dd0e154b099725b1026d88b5d0d4e3989edc60f5fd078b",
+    "accent": "#B3A58C",
+    "background": "#2B2926",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "NEC PC98"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "N64",
+    "source": "materials/revisions/icon-refresh/png/N64.png",
+    "sha256": "a4fe867de8e0dcf8a6c690b980647405dca77ac4f6a103984b67b1a5f5f0dd3c",
+    "accent": "#858C98",
+    "background": "#252627",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Nintendo N64",
+          "Nintendo 64"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "NDS",
+    "source": "materials/revisions/icon-refresh/png/NDS.png",
+    "sha256": "06a930992ff5b20fc18a581bec7db03d2391775587eabcc746517de46958defa",
+    "accent": "#A2ADB5",
+    "background": "#292A2B",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Nintendo DS"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "FC",
+    "source": "materials/revisions/icon-refresh/png/FC.png",
+    "sha256": "7d47d4a6825392ff80e7a12fe513be494b09e3c56660f4e9993a36b1b03b08aa",
+    "accent": "#96636D",
+    "background": "#272021",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Nintendo Famicom Disk System",
+          "Nintendo FDS",
+          "Nintendo NES - Famicom",
+          "Nintendo NES-Famicom"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "GBA",
+    "source": "materials/revisions/icon-refresh/png/GBA.png",
+    "sha256": "9d705157de7b8b4d8e8fb3732b565d0a6ab44b81a568d929fc9b88cbf1f33fdc",
+    "accent": "#8D7CA8",
+    "background": "#26232A",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Nintendo Game Boy Advance"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "GB",
+    "source": "materials/revisions/icon-refresh/png/GB.png",
+    "sha256": "6ee1c5da32826b4990a1a2ef6f8dd4d66e14a1244d1e0ece3912a614a12892d6",
+    "accent": "#B1AFA5",
+    "background": "#2B2B29",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Nintendo Game Boy Color",
+          "Nintendo Game Boy"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "SFC",
+    "source": "materials/revisions/icon-refresh/png/SFC.png",
+    "sha256": "fc8faeb372d264e1e6e53f76d3b4db559bb0240c729064a0558c3367266eb85c",
+    "accent": "#A6A8AE",
+    "background": "#292A2A",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Nintendo SNES - SFC",
+          "Nintendo SNES-SFC"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "VB",
+    "source": "materials/revisions/icon-refresh/png/VB.png",
+    "sha256": "c7bbfcc79120072728f34fe45e42076ef258aa44ebcb56f1ec8245a2e16b8419",
+    "accent": "#BA6565",
+    "background": "#2C2020",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Nintendo Virtual Boy"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "PSP",
+    "source": "materials/revisions/icon-refresh/png/PSP.png",
+    "sha256": "2f3c4c0467cdf750a0fd4f03f0ff15de5b6605690c2501bf8b68bf97f234fb01",
+    "accent": "#858C98",
+    "background": "#252627",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Sony PlayStation Portable",
+          "Playstation Portable"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "MD",
+    "source": "materials/revisions/icon-refresh/png/MD.png",
+    "sha256": "5dfd6ce94fe8a1bc93f0f0b8a30482c0b599b9566572d59fbab0c6c22b21417d",
+    "accent": "#858C98",
+    "background": "#252627",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Sega 32X",
+          "Sega Mega CD - Sega CD",
+          "Sega Mega Drive - Genesis",
+          "Sega Pico"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "DC",
+    "source": "materials/revisions/icon-refresh/png/DC.png",
+    "sha256": "ee37a5477f44e70631cb9025f8b730514af346caff95827bdb54a47729dec436",
+    "accent": "#BC895E",
+    "background": "#2C251F",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Sega Dreamcast",
+          "VeMUlator"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "GG",
+    "source": "materials/revisions/icon-refresh/png/GG.png",
+    "sha256": "ab38e39a50b3cbd8f9f7bf146034084207d3daa063056615d959761248d05983",
+    "accent": "#656E80",
+    "background": "#202124",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Sega Game Gear"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "SMS",
+    "source": "materials/revisions/icon-refresh/png/SMS.png",
+    "sha256": "6a959544caa1891685ff044f292621603747aed015353f86ce24d508892fc650",
+    "accent": "#AB6963",
+    "background": "#2A2120",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Sega Master System"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "SS",
+    "source": "materials/revisions/icon-refresh/png/SS.png",
+    "sha256": "15baeac16a7d595c3d610312c19f0511b0a5c62a9e3a6597ebd3c8271f2eb875",
+    "accent": "#B1AFA5",
+    "background": "#2B2B29",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Sega Saturn"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "X68K",
+    "source": "materials/revisions/icon-refresh/png/X68K.png",
+    "sha256": "ac05b31af587095a7b37706b3e0c941b76daece7e7990e75c76a8195c382ea87",
+    "accent": "#858C98",
+    "background": "#252627",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Sharp X68000"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "NEOGEO",
+    "source": "materials/revisions/icon-refresh/png/NEOGEO.png",
+    "sha256": "1fbb0920439c4c6eac93404c2040326512206622f8f7e5f8a1ff06c7c9a0e926",
+    "accent": "#B39B66",
+    "background": "#2B2820",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "SNK Neo Geo CD",
+          "SNK Neo Geo"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "NGP",
+    "source": "materials/revisions/icon-refresh/png/NGP.png",
+    "sha256": "c9f68b22243e73bc2367796925fd45cdfafe9fb19cf862a1ce4da9e5a2ec8a90",
+    "accent": "#659C9C",
+    "background": "#202828",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "SNK Neo Geo Pocket - Color"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "PS",
+    "source": "materials/revisions/icon-refresh/png/PS.png",
+    "sha256": "349a36725729c4925fef4596ff8e9ae06287158ed4cbcfaf1d41f63d0e3eb72b",
+    "accent": "#A6A8AE",
+    "background": "#292A2A",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Sony PlayStation"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "ARCHIVE",
+    "source": "materials/revisions/icon-refresh/png/ARCHIVE.png",
+    "sha256": "7d3aa1c92b73f2b9765fdc1338129759e67137e96fe001bb6b79d19466482d01",
+    "accent": "#9C6969",
+    "background": "#282121",
+    "targets": [
+      {
+        "kind": "Application",
+        "keys": [
+          "archive"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "PORTMASTER",
+    "source": "materials/revisions/icon-refresh/png/PORTMASTER.png",
+    "sha256": "d48a093e1e475c726a9a00e66cc41b1fd27e7f302e74dc51c2159839185bf8be",
+    "accent": "#B39B66",
+    "background": "#2B2820",
+    "targets": [
+      {
+        "kind": "Application",
+        "keys": [
+          "portmaster"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "PPSSPP",
+    "source": "materials/revisions/icon-refresh/png/PPSSPP.png",
+    "sha256": "952071ca5912dcd7105639d5ef9e47b39a50505955cc46273e833465dfe5c522",
+    "accent": "#7B9DB5",
+    "background": "#23282B",
+    "targets": [
+      {
+        "kind": "Application",
+        "keys": [
+          "ppsspp"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "RETROARCH",
+    "source": "materials/revisions/icon-refresh/png/RETROARCH.png",
+    "sha256": "7738dc4ef6cf6f754c155b7bcdacaf02b9d72ddc1ffc47f139554655cbe7f501",
+    "accent": "#A6A8AE",
+    "background": "#292A2A",
+    "targets": [
+      {
+        "kind": "Application",
+        "keys": [
+          "retroarch"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "TOOLKIT",
+    "source": "materials/revisions/icon-refresh/png/TOOLKIT.png",
+    "sha256": "71bd4ea66a3ef3db0acda2de3f89dce682e9b38bbe521a4e0aad85934b04f452",
+    "accent": "#76839C",
+    "background": "#232428",
+    "targets": [
+      {
+        "kind": "Application",
+        "keys": [
+          "task"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "TERMINAL",
+    "source": "materials/revisions/icon-refresh/png/TERMINAL.png",
+    "sha256": "ea15b9463d281ea08ce6f5a3db4f004f856ba0130eb563616052801fdf7236a5",
+    "accent": "#729186",
+    "background": "#222625",
+    "targets": [
+      {
+        "kind": "Application",
+        "keys": [
+          "terminal"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "SCRAPPY",
+    "source": "materials/revisions/icon-refresh/png/SCRAPPY.png",
+    "sha256": "351c73f64eeec263221cb785d391a2a741a9aef440b7cba5b467b303c16c2254",
+    "accent": "#B39B66",
+    "background": "#2B2820",
+    "targets": [
+      {
+        "kind": "Application",
+        "keys": [
+          "logo_scrappy"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "SCUMMVM",
+    "source": "materials/revisions/icon-refresh/png/SCUMMVM.png",
+    "sha256": "21c2e048dbfdae8aad580938193638d880090be9eab3af45ac90306a7a8c91f0",
+    "accent": "#929B6C",
+    "background": "#262821",
+    "targets": [
+      {
+        "kind": "Application",
+        "keys": [
+          "scummvm"
+        ]
+      },
+      {
+        "kind": "Folder",
+        "keys": [
+          "ScummVM"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "C64",
+    "source": "materials/revisions/d22/png/C64.png",
+    "sha256": "c3a485be6010e38e55cae036ac47e1fcdafddd8a2855e9a95cb1dcf4ddb4d97c",
+    "accent": "#B3A58C",
+    "background": "#2B2926",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Commodore C64"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "POKEMON_MINI",
+    "source": "materials/revisions/d22/png/POKEMON_MINI.png",
+    "sha256": "7362350c453ea9cf7ae1e458b6539b0d7975642f8c42e31039d38c86575be95a",
+    "accent": "#729186",
+    "background": "#222625",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Nintendo Pokemon Mini"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "A800",
+    "source": "materials/revisions/d22/png/A800.png",
+    "sha256": "f13cc0385b2e39fade9ba5dc55ac92a5a22f0168b6f7c1e130162a24cac48900",
+    "accent": "#BEB4A0",
+    "background": "#2D2B28",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Atari 800"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "COLECOVISION",
+    "source": "materials/revisions/d22/png/COLECOVISION.png",
+    "sha256": "b3a54a27b69bfd3b6da8b1d3d570576f443309baac7b13379c2c4528e045b7ec",
+    "accent": "#858C98",
+    "background": "#252627",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "ColecoVision"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "AMIGA",
+    "source": "materials/revisions/d22/png/AMIGA.png",
+    "sha256": "c0cd3a89c31c60a57d8a3e00949bb4661a68817c23a56ee389e509a01ea0e20f",
+    "accent": "#B1AFA5",
+    "background": "#2B2B29",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Commodore Amiga"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "VECTREX",
+    "source": "materials/revisions/d22/png/VECTREX.png",
+    "sha256": "e70ba7aae921ab68ea198108682ff6bc0411bb4e0eafee3dc04227cbccfdd789",
+    "accent": "#858C98",
+    "background": "#252627",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "GCE Vectrex"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "GAME_AND_WATCH",
+    "source": "materials/revisions/d22/png/GAME_AND_WATCH.png",
+    "sha256": "b6c912fd90e8bb6405fbeed912a151ad7803c38ea74131bea8169b8ea1825f90",
+    "accent": "#B39B66",
+    "background": "#2B2820",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Handheld Electronic - Game and Watch"
+        ]
+      }
+    ]
+  },
+  {
+    "design": "ZX_SPECTRUM",
+    "source": "materials/revisions/d22/png/ZX_SPECTRUM.png",
+    "sha256": "4643712d5cd5aa8355366ff83979e65b5ef6c4fb54e3227f6178f2d3061b5031",
+    "accent": "#656E80",
+    "background": "#202124",
+    "targets": [
+      {
+        "kind": "Folder",
+        "keys": [
+          "Sinclair ZX Spectrum"
+        ]
+      }
+    ]
+  }
+]

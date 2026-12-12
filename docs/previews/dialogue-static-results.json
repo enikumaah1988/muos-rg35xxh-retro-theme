@@ -1,0 +1,295 @@
+{
+  "packages": [
+    {
+      "file": "RETRO.muxthm",
+      "entries": 164,
+      "changed": [
+        "scheme/global.ini"
+      ],
+      "before": "a59c480de56f46c555be517e5590a764772058fc91716a51b7c380af6682b998",
+      "after": "26c5fb7422e6fbd6616bdf45162411f7f320bfd22c4efb4dfeafbf499d96f67b"
+    },
+    {
+      "file": "RETRO-with-boot.muxthm",
+      "entries": 165,
+      "changed": [
+        "scheme/global.ini"
+      ],
+      "before": "83d698282376b24c85ff4edb49d6735bc8fd64653779dacf0ccca2b8d18b556c",
+      "after": "b587051988103a45d0a9a74bc73aca03b1a4b870e3db5619a99c3efb7b2b04b5"
+    }
+  ],
+  "contrast": {
+    "old_selected": 2.81,
+    "new_selected": 5.31,
+    "new_unselected": 13.3
+  },
+  "layouts": {
+    "reboot": [
+      {
+        "panel_xywh": [
+          128,
+          148,
+          384,
+          183
+        ],
+        "content_width": 350,
+        "description_lines": 0,
+        "options_xyxy": [
+          [
+            145,
+            200,
+            495,
+            239
+          ],
+          [
+            145,
+            239,
+            495,
+            278
+          ]
+        ],
+        "selection": 1
+      },
+      {
+        "panel_xywh": [
+          128,
+          148,
+          384,
+          183
+        ],
+        "content_width": 350,
+        "description_lines": 0,
+        "options_xyxy": [
+          [
+            145,
+            200,
+            495,
+            239
+          ],
+          [
+            145,
+            239,
+            495,
+            278
+          ]
+        ],
+        "selection": 0
+      }
+    ],
+    "shutdown": [
+      {
+        "panel_xywh": [
+          128,
+          148,
+          384,
+          183
+        ],
+        "content_width": 350,
+        "description_lines": 0,
+        "options_xyxy": [
+          [
+            145,
+            200,
+            495,
+            239
+          ],
+          [
+            145,
+            239,
+            495,
+            278
+          ]
+        ],
+        "selection": 1
+      },
+      {
+        "panel_xywh": [
+          128,
+          148,
+          384,
+          183
+        ],
+        "content_width": 350,
+        "description_lines": 0,
+        "options_xyxy": [
+          [
+            145,
+            200,
+            495,
+            239
+          ],
+          [
+            145,
+            239,
+            495,
+            278
+          ]
+        ],
+        "selection": 0
+      }
+    ],
+    "general-confirm": [
+      {
+        "panel_xywh": [
+          128,
+          99,
+          384,
+          281
+        ],
+        "content_width": 350,
+        "description_lines": 3,
+        "options_xyxy": [
+          [
+            145,
+            249,
+            495,
+            288
+          ],
+          [
+            145,
+            288,
+            495,
+            327
+          ]
+        ],
+        "selection": 1
+      },
+      {
+        "panel_xywh": [
+          128,
+          99,
+          384,
+          281
+        ],
+        "content_width": 350,
+        "description_lines": 3,
+        "options_xyxy": [
+          [
+            145,
+            249,
+            495,
+            288
+          ],
+          [
+            145,
+            288,
+            495,
+            327
+          ]
+        ],
+        "selection": 0
+      }
+    ],
+    "profile-choice": [
+      {
+        "panel_xywh": [
+          128,
+          119,
+          384,
+          242
+        ],
+        "content_width": 350,
+        "description_lines": 3,
+        "options_xyxy": [
+          [
+            145,
+            269,
+            244,
+            308
+          ],
+          [
+            244,
+            269,
+            343,
+            308
+          ],
+          [
+            343,
+            269,
+            495,
+            308
+          ]
+        ],
+        "selection": 2
+      },
+      {
+        "panel_xywh": [
+          128,
+          119,
+          384,
+          242
+        ],
+        "content_width": 350,
+        "description_lines": 3,
+        "options_xyxy": [
+          [
+            145,
+            269,
+            244,
+            308
+          ],
+          [
+            244,
+            269,
+            343,
+            308
+          ],
+          [
+            343,
+            269,
+            495,
+            308
+          ]
+        ],
+        "selection": 0
+      },
+      {
+        "panel_xywh": [
+          128,
+          119,
+          384,
+          242
+        ],
+        "content_width": 350,
+        "description_lines": 3,
+        "options_xyxy": [
+          [
+            145,
+            269,
+            244,
+            308
+          ],
+          [
+            244,
+            269,
+            343,
+            308
+          ],
+          [
+            343,
+            269,
+            495,
+            308
+          ]
+        ],
+        "selection": 1
+      }
+    ],
+    "single-action": [
+      {
+        "panel_xywh": [
+          128,
+          156,
+          384,
+          167
+        ],
+        "content_width": 350,
+        "description_lines": 2,
+        "options_xyxy": [],
+        "selection": null
+      }
+    ]
+  }
+}
+

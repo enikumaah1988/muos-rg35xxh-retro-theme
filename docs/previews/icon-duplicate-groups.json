@@ -1,0 +1,51 @@
+{
+  "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba": [
+    "materials/working/catalogue_candidates/Folder/grid/Atari 2600.png",
+    "materials/working/catalogue_candidates/Folder/grid/Atari 5200.png",
+    "materials/working/catalogue_candidates/Folder/grid/Atari 7800.png",
+    "materials/working/catalogue_candidates/Folder/grid/NEC PC Engine SuperGrafx.png",
+    "materials/working/catalogue_candidates/Folder/grid/Sega 32X.png"
+  ],
+  "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094": [
+    "materials/working/catalogue_candidates/Folder/grid/Atari Jaguar.png",
+    "materials/working/catalogue_candidates/Folder/grid/Nintendo Virtual Boy.png",
+    "materials/working/catalogue_candidates/Folder/grid/Sega Master System.png",
+    "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo.png"
+  ],
+  "4c4b72272d9a6c9158d8c6872d8cb64b93f5328b85c80dedf8d1f4b939b290bf": [
+    "materials/working/catalogue_candidates/Folder/grid/Atari Lynx.png",
+    "materials/working/catalogue_candidates/Folder/grid/Nintendo Game Boy Advance.png"
+  ],
+  "5ff164e86ac4ec6c60d3cfa67635de76815851d6fa1df1e644fbc689d4a5f992": [
+    "materials/working/catalogue_candidates/Folder/grid/Bandai WonderSwan-Color.png",
+    "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo Pocket - Color.png"
+  ],
+  "d8a8018d4749dae3c8ac1a352add00a61cb6cf51f22abb345d3a572cfb351808": [
+    "materials/working/catalogue_candidates/Folder/grid/Microsoft - MSX.png",
+    "materials/working/catalogue_candidates/Folder/grid/Sharp X68000.png"
+  ],
+  "d785df972b94d1920e85a07b525d83aeecb2defa8015bf7a05bd8175e07941d5": [
+    "materials/working/catalogue_candidates/Folder/grid/NEC PC Engine CD.png",
+    "materials/working/catalogue_candidates/Folder/grid/Sega Dreamcast.png"
+  ],
+  "5d5149a6ca3a77a137a92d74b481f2659ccd9a06821c109387f2dab461f7d063": [
+    "materials/working/catalogue_candidates/Folder/grid/Nintendo FDS.png",
+    "materials/working/catalogue_candidates/Folder/grid/Nintendo NES-Famicom.png"
+  ],
+  "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c": [
+    "materials/working/catalogue_candidates/Folder/grid/Playstation Portable.png",
+    "materials/working/catalogue_candidates/Folder/grid/Sega Game Gear.png",
+    "materials/working/catalogue_candidates/Application/grid/ppsspp.png"
+  ],
+  "c620a1ab72cbb7626dd023f56f1b893ebd984f410b6112abf083070cf97f2d78": [
+    "materials/working/catalogue_candidates/Folder/grid/Sega Mega CD - Sega CD.png",
+    "materials/working/catalogue_candidates/Folder/grid/Sega Saturn.png",
+    "materials/working/catalogue_candidates/Folder/grid/Sony PlayStation.png"
+  ],
+  "0267b35edf3c44eed7267d5f486469b5862368f776aca027d5c5e39a8a29f96b": [
+    "materials/working/catalogue_candidates/Application/grid/app.png",
+    "materials/working/catalogue_candidates/Application/grid/default.png",
+    "materials/working/catalogue_candidates/Application/grid/retroarch.png"
+  ]
+}
+

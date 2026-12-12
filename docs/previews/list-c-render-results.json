@@ -1,0 +1,807 @@
+{
+  "R04": {
+    "old": {
+      "width": 384,
+      "rows": 7,
+      "pitch": 54,
+      "font": 20,
+      "layers": [
+        "package:scheme/global.ini",
+        "package:640x480/scheme/muxplore.ini",
+        "firmware-override:muxplore.ini"
+      ],
+      "bounds": [
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            46,
+            97
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            100,
+            151
+          ],
+          "focus": true
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            154,
+            205
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            208,
+            259
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            262,
+            313
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            316,
+            367
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            370,
+            421
+          ],
+          "focus": false
+        }
+      ]
+    },
+    "new": {
+      "width": 384,
+      "rows": 7,
+      "pitch": 54,
+      "font": 20,
+      "layers": [
+        "package:scheme/global.ini",
+        "package:640x480/scheme/muxplore.ini",
+        "firmware-override:muxplore.ini"
+      ],
+      "bounds": [
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            46,
+            97
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            100,
+            151
+          ],
+          "focus": true
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            154,
+            205
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            208,
+            259
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            262,
+            313
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            316,
+            367
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            370,
+            421
+          ],
+          "focus": false
+        }
+      ]
+    },
+    "cases": [
+      0,
+      1
+    ]
+  },
+  "R05": {
+    "old": {
+      "width": 384,
+      "rows": 7,
+      "pitch": 54,
+      "font": 20,
+      "layers": [
+        "package:scheme/global.ini",
+        "package:640x480/scheme/muxcollect.ini",
+        "firmware-override:muxcollect.ini"
+      ],
+      "bounds": [
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            46,
+            97
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            100,
+            151
+          ],
+          "focus": true
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            154,
+            205
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            208,
+            259
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            262,
+            313
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            316,
+            367
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            370,
+            421
+          ],
+          "focus": false
+        }
+      ]
+    },
+    "new": {
+      "width": 384,
+      "rows": 7,
+      "pitch": 54,
+      "font": 20,
+      "layers": [
+        "package:scheme/global.ini",
+        "package:640x480/scheme/muxcollect.ini",
+        "firmware-override:muxcollect.ini"
+      ],
+      "bounds": [
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            46,
+            97
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            100,
+            151
+          ],
+          "focus": true
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            154,
+            205
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            208,
+            259
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            262,
+            313
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            316,
+            367
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            370,
+            421
+          ],
+          "focus": false
+        }
+      ]
+    },
+    "cases": [
+      0,
+      1
+    ]
+  },
+  "R06": {
+    "old": {
+      "width": 384,
+      "rows": 7,
+      "pitch": 54,
+      "font": 20,
+      "layers": [
+        "package:scheme/global.ini",
+        "package:640x480/scheme/muxhistory.ini",
+        "firmware-override:muxhistory.ini"
+      ],
+      "bounds": [
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            46,
+            97
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            100,
+            151
+          ],
+          "focus": true
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            154,
+            205
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            208,
+            259
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            262,
+            313
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            316,
+            367
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 373,
+          "box_y": [
+            370,
+            421
+          ],
+          "focus": false
+        }
+      ]
+    },
+    "new": {
+      "width": 384,
+      "rows": 7,
+      "pitch": 54,
+      "font": 20,
+      "layers": [
+        "package:scheme/global.ini",
+        "package:640x480/scheme/muxhistory.ini",
+        "firmware-override:muxhistory.ini"
+      ],
+      "bounds": [
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            46,
+            97
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            100,
+            151
+          ],
+          "focus": true
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            154,
+            205
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            208,
+            259
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            262,
+            313
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            316,
+            367
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 376,
+          "box_y": [
+            370,
+            421
+          ],
+          "focus": false
+        }
+      ]
+    },
+    "cases": [
+      0,
+      1
+    ]
+  },
+  "R08": {
+    "old": {
+      "width": 640,
+      "rows": 11,
+      "pitch": 35,
+      "font": 20,
+      "layers": [
+        "package:scheme/global.ini",
+        "package:scheme/muxconfig.ini"
+      ],
+      "bounds": [
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            46,
+            78
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            81,
+            113
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            116,
+            148
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            151,
+            183
+          ],
+          "focus": true
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            186,
+            218
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            221,
+            253
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            256,
+            288
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            291,
+            323
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            326,
+            358
+          ],
+          "focus": false
+        }
+      ]
+    },
+    "new": {
+      "width": 640,
+      "rows": 11,
+      "pitch": 35,
+      "font": 20,
+      "layers": [
+        "package:scheme/global.ini",
+        "package:scheme/muxconfig.ini"
+      ],
+      "bounds": [
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            46,
+            78
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            81,
+            113
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            116,
+            148
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            151,
+            183
+          ],
+          "focus": true
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            186,
+            218
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            221,
+            253
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            256,
+            288
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            291,
+            323
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            326,
+            358
+          ],
+          "focus": false
+        }
+      ]
+    },
+    "cases": [
+      0,
+      3
+    ]
+  },
+  "R09": {
+    "old": {
+      "width": 640,
+      "rows": 11,
+      "pitch": 35,
+      "font": 20,
+      "layers": [
+        "package:scheme/global.ini",
+        "package:scheme/muxinfo.ini"
+      ],
+      "bounds": [
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            46,
+            78
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            81,
+            113
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            116,
+            148
+          ],
+          "focus": true
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            151,
+            183
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            186,
+            218
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 41,
+          "right": 629,
+          "box_y": [
+            221,
+            253
+          ],
+          "focus": false
+        }
+      ]
+    },
+    "new": {
+      "width": 640,
+      "rows": 11,
+      "pitch": 35,
+      "font": 20,
+      "layers": [
+        "package:scheme/global.ini",
+        "package:scheme/muxinfo.ini"
+      ],
+      "bounds": [
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            46,
+            78
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            81,
+            113
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            116,
+            148
+          ],
+          "focus": true
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            151,
+            183
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            186,
+            218
+          ],
+          "focus": false
+        },
+        {
+          "text_x": 38,
+          "right": 632,
+          "box_y": [
+            221,
+            253
+          ],
+          "focus": false
+        }
+      ]
+    },
+    "cases": [
+      0,
+      2
+    ]
+  }
+}
+

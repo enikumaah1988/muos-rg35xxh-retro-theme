@@ -1,0 +1,29 @@
+[
+  {
+    "package": "RETRO.muxthm",
+    "entries": 163,
+    "changed": [
+      "640x480/scheme/muxplore.ini",
+      "640x480/scheme/muxcollect.ini",
+      "640x480/scheme/muxhistory.ini",
+      "scheme/muxconfig.ini",
+      "scheme/muxinfo.ini"
+    ],
+    "files_unchanged": 158,
+    "sha256": "4678c1292df2c6d1761bb8e6ad9622b6b93e64b7a78b58fff95b276e465f6f11"
+  },
+  {
+    "package": "RETRO-with-boot.muxthm",
+    "entries": 164,
+    "changed": [
+      "640x480/scheme/muxplore.ini",
+      "640x480/scheme/muxcollect.ini",
+      "640x480/scheme/muxhistory.ini",
+      "scheme/muxconfig.ini",
+      "scheme/muxinfo.ini"
+    ],
+    "files_unchanged": 159,
+    "sha256": "96202dd70c4241a0d5e506727767f38dca02b787559921f6798aff03e7bb7e18"
+  }
+]
+

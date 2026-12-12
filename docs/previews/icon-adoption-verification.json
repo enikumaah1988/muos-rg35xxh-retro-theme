@@ -1,0 +1,25 @@
+[
+  {
+    "package": "RETRO.muxthm",
+    "sha256": "f607b58daecd6fd8f0b42e8be462cb4553daf50bdd73e5202f254f1144a83d51",
+    "entries": 163,
+    "changed": [
+      "catalogue/Folder/grid/640x480/NEC PC Engine.png",
+      "catalogue/Folder/grid/640x480/Nintendo SNES - SFC.png",
+      "catalogue/Folder/grid/640x480/Nintendo SNES-SFC.png"
+    ],
+    "files_unchanged": 160
+  },
+  {
+    "package": "RETRO-with-boot.muxthm",
+    "sha256": "b31093d97ae1fb1d719ac3add60a874f837c8fc66613946378d00e5e52688967",
+    "entries": 164,
+    "changed": [
+      "catalogue/Folder/grid/640x480/NEC PC Engine.png",
+      "catalogue/Folder/grid/640x480/Nintendo SNES - SFC.png",
+      "catalogue/Folder/grid/640x480/Nintendo SNES-SFC.png"
+    ],
+    "files_unchanged": 161
+  }
+]
+

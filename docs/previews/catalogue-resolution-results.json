@@ -1,0 +1,73 @@
+{
+  "R03-system-selection.png": {
+    "gb": "catalogue/Folder/grid/640x480/Nintendo Game Boy.png",
+    "gba": "catalogue/Folder/grid/640x480/Nintendo Game Boy Advance.png",
+    "sfc": "catalogue/Folder/grid/640x480/Nintendo SNES - SFC.png",
+    "psx": "catalogue/Folder/grid/640x480/Sony PlayStation.png",
+    "md": "catalogue/Folder/grid/640x480/Sega Mega Drive - Genesis.png",
+    "pce": "catalogue/Folder/grid/640x480/NEC PC Engine.png",
+    "arcade": "catalogue/Folder/grid/640x480/Arcade.png",
+    "Example Unknown": "catalogue/Folder/grid/640x480/default.png"
+  },
+  "R03-system-selection-unfocused.png": {
+    "gb": "catalogue/Folder/grid/640x480/Nintendo Game Boy.png",
+    "gba": "catalogue/Folder/grid/640x480/Nintendo Game Boy Advance.png",
+    "sfc": "catalogue/Folder/grid/640x480/Nintendo SNES - SFC.png",
+    "psx": "catalogue/Folder/grid/640x480/Sony PlayStation.png",
+    "md": "catalogue/Folder/grid/640x480/Sega Mega Drive - Genesis.png",
+    "pce": "catalogue/Folder/grid/640x480/NEC PC Engine.png",
+    "arcade": "catalogue/Folder/grid/640x480/Arcade.png",
+    "Example Unknown": "catalogue/Folder/grid/640x480/default.png"
+  },
+  "R03-system-selection-alternate-focus.png": {
+    "gb": "catalogue/Folder/grid/640x480/Nintendo Game Boy.png",
+    "gba": "catalogue/Folder/grid/640x480/Nintendo Game Boy Advance.png",
+    "sfc": "catalogue/Folder/grid/640x480/Nintendo SNES - SFC.png",
+    "psx": "catalogue/Folder/grid/640x480/Sony PlayStation.png",
+    "md": "catalogue/Folder/grid/640x480/Sega Mega Drive - Genesis.png",
+    "pce": "catalogue/Folder/grid/640x480/NEC PC Engine.png",
+    "arcade": "catalogue/Folder/grid/640x480/Arcade.png",
+    "Example Unknown": "catalogue/Folder/grid/640x480/default.png"
+  },
+  "R07-applications.png": {
+    "archive": "catalogue/Application/grid/640x480/archive.png",
+    "task": "catalogue/Application/grid/640x480/task.png",
+    "terminal": "catalogue/Application/grid/640x480/terminal.png",
+    "portmaster": "catalogue/Application/grid/640x480/portmaster.png",
+    "retroarch": "catalogue/Application/grid/640x480/retroarch.png",
+    "ppsspp": "catalogue/Application/grid/640x480/ppsspp.png",
+    "logo_2048": "catalogue/Application/grid/640x480/default.png",
+    "example_unknown": "catalogue/Application/grid/640x480/default.png"
+  },
+  "R07-applications-unfocused.png": {
+    "archive": "catalogue/Application/grid/640x480/archive.png",
+    "task": "catalogue/Application/grid/640x480/task.png",
+    "terminal": "catalogue/Application/grid/640x480/terminal.png",
+    "portmaster": "catalogue/Application/grid/640x480/portmaster.png",
+    "retroarch": "catalogue/Application/grid/640x480/retroarch.png",
+    "ppsspp": "catalogue/Application/grid/640x480/ppsspp.png",
+    "logo_2048": "catalogue/Application/grid/640x480/default.png",
+    "example_unknown": "catalogue/Application/grid/640x480/default.png"
+  },
+  "R07-applications-alternate-focus.png": {
+    "archive": "catalogue/Application/grid/640x480/archive.png",
+    "task": "catalogue/Application/grid/640x480/task.png",
+    "terminal": "catalogue/Application/grid/640x480/terminal.png",
+    "portmaster": "catalogue/Application/grid/640x480/portmaster.png",
+    "retroarch": "catalogue/Application/grid/640x480/retroarch.png",
+    "ppsspp": "catalogue/Application/grid/640x480/ppsspp.png",
+    "logo_2048": "catalogue/Application/grid/640x480/default.png",
+    "example_unknown": "catalogue/Application/grid/640x480/default.png"
+  },
+  "R07-applications-own-image.png": {
+    "archive": "catalogue/Application/grid/640x480/archive.png",
+    "task": "catalogue/Application/grid/640x480/task.png",
+    "terminal": "catalogue/Application/grid/640x480/terminal.png",
+    "portmaster": "app/grid/portmaster.png",
+    "retroarch": "catalogue/Application/grid/640x480/retroarch.png",
+    "ppsspp": "catalogue/Application/grid/640x480/ppsspp.png",
+    "logo_2048": "catalogue/Application/grid/640x480/default.png",
+    "example_unknown": "catalogue/Application/grid/640x480/default.png"
+  }
+}
+
