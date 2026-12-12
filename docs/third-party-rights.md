@@ -61,3 +61,11 @@ Bluetooth SIGのガイドは、電子表示でRunic Bを単独使用する場合
 - Bluetoothの接続／未接続SVGはともにSHA-256 `2ccc961b310886b9a9078b78252eb2c270387d934b9674fa26cefaa8cfa8f79b`。原本・展開物・収録物の同一輪郭と、公開比較への派生を追跡する。公式ガイドはライセンシーによる機能有効化を示す電子表示を条件に掲げる。RETROの状態表示、SVGの再配布、原本ZIPとレビュー画像について、条件を満たす根拠は未確認。根拠が得られない場合の候補は、Runic Bに似せない中立的な接続状態図形。正式な差し替えと既存公開範囲の判断は別レビューとする。[Bluetooth SIG公式ガイド](https://www.bluetooth.com/wp-content/uploads/2023/08/BTLA_w_Brand_Guide.pdf#page=26)
 - 公開候補52パスと保留のローカル65パスは別系列。保留分はP0台帳の65ハッシュと正本が一致。機種名、機器外形、参照図版、アプリ固有図柄の利用根拠は引き続き確認する。必要になった場合は用途を表す独自図形が候補。互換識別としての名称の扱いは図柄と別に確認する。[Nintendo公式案内](https://www.nintendo.com/au/legal/) · [SEGAの機種資料](https://www.sega.jp/mdmini/manual/pdf/m_jp_mdmini.pdf) · [PlayStationの権利表示](https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/)
 - CC BY 4.0はRETRO作者が許諾できる部分に適用し、商標権を許諾しない。独自制作、上流仕様の参照、第三者の図形・名称は別々に扱う。公式資料への掲載や既存の公開・デザイン承認だけでは利用許諾を確認できない。公開済み素材と配布候補の取り扱いは維持し、正式配布は保留する。[CC BY 4.0 第2条](https://creativecommons.org/licenses/by/4.0/legalcode.en)
+
+## Catalogue一本化の権利判定（Issue #12・#14）
+
+C案の45正本・65展開パスは、出所・承認配色・原本と展開物のSHA-256を非公開台帳で照合済みです。既存公開原本ZIP149件、レビュー画像123点、公開候補171件も従来の棚卸しと再照合しました。C案はPC上で184件の非公開候補を構築し、公開候補のCatalogue以外119件とバイト一致を確認しました。
+
+現時点でC案の新規公開可を確定した正本は0点です。制作時の入出力の管理、作者の独自部分の許諾、製品名・機器外観・第三者素材の表示と再配布を別々に扱います。機能を抽象化した図柄は元画像の参照・作者の許諾範囲を先に確認します。製品を特徴付ける外観には、必要に応じて独自の識別図形を別レビューする候補があります。Bluetooth図形は標準の許諾条件に適合する根拠が引き続き未確認です。素材の代替・除外や新規公開は個別の承認後とします。[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode.en) · [Bluetooth SIG公式ガイド](https://www.bluetooth.com/wp-content/uploads/2023/08/BTLA_w_Brand_Guide.pdf#page=26)
+
+正式配布とIssue #11の公開候補切替は保留です。現行171件の固定台帳、パッケージ入力、CIは引き続き公開レビューの対象です。[#12の承認](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/issues/12#issuecomment-7655381515) · [#14の承認](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/issues/14#issuecomment-7655381020)
