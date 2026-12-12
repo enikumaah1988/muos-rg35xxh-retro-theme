@@ -109,7 +109,7 @@ def read_packages(output, expected):
     normal, with_boot = package_data
     require(set(with_boot) - set(normal) == {BOOT} and all(with_boot[k] == v for k, v in normal.items()),
             "両パッケージの差分が起動BMPだけではありません")
-    require((len(normal), len(with_boot)) == (167, 168), "収録件数が基準と異なります")
+    require((len(normal), len(with_boot)) == (168, 169), "収録件数が基準と異なります")
     return normal, with_boot[BOOT], reports
 
 
@@ -126,12 +126,12 @@ def effective_settings(normal):
     resolution = "640x480/scheme/"
     configs = {name: layers(global_ini, resolution+name+".ini" if resolution+name+".ini" in normal
                              else f"scheme/{name}.ini")
-               for name in ("muxlaunch","muxapp","muxplore","muxcollect","muxhistory","muxconfig","muxinfo")}
+               for name in ("muxlaunch","muxapp","muxplore","muxcollect","muxhistory","muxconfig","muxinfo","muxtweakgen")}
     main, explore = configs["muxlaunch"], configs["muxplore"]
     expected = {
         "muxlaunch": {"grid": {"column_count": "4", "row_count": "2", "location_x": "16", "location_y": "66",
                               "column_width": "152", "row_height": "174", "cell_width": "132", "cell_height": "160",
-                              "cell_border_width": "3", "cell_image_padding_top": "1", "cell_text_padding_bottom": "3",
+                              "cell_border_width": "3", "cell_image_padding_top": "1", "cell_text_padding_bottom": "18",
                               "cell_focus_border": "729186", "cell_focus_background_alpha": "26"}, "glyph": {"grid": "88"}},
         "muxapp": {"grid": {"column_count": "4", "row_count": "2"}},
         "muxplore": {"grid": {"column_count": "4", "row_count": "2", "current_item_label_width": "600"}, "list": {"list_default_shadow_alpha": "0"}, "footer": {"footer_background": "151515", "footer_background_alpha": "204"}},
@@ -140,14 +140,32 @@ def effective_settings(normal):
         "muxconfig": {"grid": {"column_count": "0", "row_count": "0"}},
         "muxinfo": {"grid": {"column_count": "0", "row_count": "0"}},
     }
+    for module in ("muxapp", "muxplore"):
+        expected[module]["grid"].update(expected["muxlaunch"]["grid"])
+        expected[module]["glyph"] = {"grid": "88"}
+    expected["muxplore"]["grid"].update({"current_item_label_background_alpha": "0", "current_item_label_text_alpha": "0"})
+    for module in ("muxlaunch", "muxapp"):
+        expected[module]["list"] = {f"list_{state}_shadow_alpha": "0" for state in ("default", "focus")}
     for module in ("muxplore", "muxhistory"):
         expected[module]["navigation"] = {"spacing": "2"}
-        expected[module]["glyph"] = {"footer": "28"}
+        expected[module].setdefault("glyph", {})["footer"] = "28"
     for module in ("muxplore", "muxcollect", "muxhistory"):
         expected[module]["misc"] = {"content_width": "384", "content_item_count": "7", "content_item_height": "52"}
     for module in ("muxplore", "muxcollect", "muxhistory", "muxconfig", "muxinfo"):
-        expected[module]["list"] = {"list_focus_border_width": "2", "list_focus_indicator": "729186",
-                                    "list_focus_background_alpha": "26", "list_default_indicator_alpha": "0"}
+        expected[module].setdefault("list", {}).update({"list_focus_border_width": "2", "list_focus_indicator": "729186",
+                                    "list_focus_background_alpha": "26", "list_default_indicator_alpha": "0"})
+    for module in ("muxplore", "muxcollect", "muxhistory"):
+        expected[module]["image_list"] = {"image_list_recolour_alpha": "0"}
+        expected[module]["list"].update({"list_focus_background": "252D29", "list_focus_background_alpha": "255"})
+    for module, colour in (("muxplore", "A6A8AE"), ("muxcollect", "B39B66"),
+                           ("muxhistory", "A6A8AE"), ("muxtweakgen", "A6A8AE")):
+        expected.setdefault(module, {}).setdefault("list", {}).update({
+            f"list_{state}_glyph_recolour{suffix}": value
+            for state in ("default", "focus")
+            for suffix, value in (("", colour), ("_alpha", "255"))
+        })
+    expected["muxlaunch"]["glyph"]["footer"] = "28"
+    expected["muxlaunch"]["navigation"] = {"spacing": "2"}
     for module, sections in expected.items():
         for section, items in sections.items():
             for key, value in items.items():
@@ -159,7 +177,7 @@ def effective_settings(normal):
         "bluetooth": {"bluetooth_normal":"666666","bluetooth_active":"76839C"},
         "help": {"help_background":"202020","help_background_alpha":"255","help_border":"555555","help_border_alpha":"255",
                  "help_title":"E8E8E8","help_content":"E8E8E8","help_radius":"10"},
-        "image_list": {"image_preview_recolour_alpha":"0"},
+        "image_list": {"image_preview_recolour_alpha":"0", "image_list_recolour_alpha":"0"},
         "dialogue": {"dialogue_background":"202020","dialogue_background_alpha":"255","dialogue_border":"555555",
                      "dialogue_border_alpha":"255","dialogue_title":"E8E8E8","dialogue_content":"E8E8E8",
                      "dialogue_option":"151515","dialogue_selection":"729186","dialogue_selection_alpha":"255",
@@ -168,11 +186,14 @@ def effective_settings(normal):
                        for suffix,value in (("glyph","B39B66"),("text","E8E8E8"),("glyph_recolour_alpha","255"))},
     }
     for module, config in configs.items():
+        require(config.get("list", "list_default_glyph_recolour") == ("B39B66" if module == "muxcollect" else "A6A8AE"),
+                f"通常行グリフ色が不一致です {module}")
+        require(config.get("glyph", "footer") == "28" and config.get("navigation", "spacing") == "2",
+                f"フッター寸法・余白が不一致です {module}")
         for section, values in common.items():
             for key, value in values.items():
                 require(config.get(section,key) == value, f"共通有効値が不一致です {module}.{section}.{key}")
-    require(main.get("date","padding_left") == "112" and explore.get("glyph","grid",fallback=None) is None and
-            configs["muxapp"].get("glyph","grid",fallback=None) is None, "画面別設定が干渉しています")
+    require(main.get("date","padding_left") == "112", "メイン画面の日付位置が変わっています")
     return {"common":common, "modules":expected, "muxlaunch_date_padding_left":112}
 
 
@@ -215,7 +236,7 @@ def main():
         absolute = ROOT / name
         require(absolute.is_file() and not absolute.is_symlink(), f"収録入力の種別が異なります {name}")
         inventory[rel] = (name, absolute.read_bytes())
-    require(len(inventory)==112, "テーマ収録入力が112件ではありません")
+    require(len(inventory)==113, "テーマ収録入力が113件ではありません")
     for name in DISTRIBUTION_NOTICES:
         notice = ROOT / name
         require(notice.is_file() and not notice.is_symlink(), f"配布通知が見つかりません {name}")
@@ -278,7 +299,9 @@ def main():
         elif key=="glyph/header/network_normal.svg":
             info["origin"]="retro-integration"
         elif key=="640x480/image/none_box.png":
-            info["origin"]="r-review-009"
+            require(byte_hash == "abec8d5c0e0940c1b1cd52bf1967ac55f2eadc6ef65b6a0b4a81f2a2f41e4619",
+                    "D-28の完全透過PNGと一致しません")
+            info["origin"]="retro-integration"
         elif key in DISTRIBUTION_NOTICES or key=="credits.txt":
             info["origin"]="rc-03-license-and-attribution"
         elif kind in {".ini",".txt"}:

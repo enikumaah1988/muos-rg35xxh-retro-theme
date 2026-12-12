@@ -20,6 +20,6 @@
 
 ## 参照先と言語
 
-- 設計は [デザイン仕様](docs/design-and-assets.md) を参照する。アイコン制作・配色変更・素材追加時は、作業ツリーにある `docs/color-guidelines.md` も必ず参照する。
+- 設計は [デザイン仕様](docs/design-and-assets.md) を参照する。アイコン制作・配色変更・素材追加時は、[カラーガイドライン](docs/color-guidelines.md)を必ず参照する。
 - [実機検証・保全・復元](docs/device-validation.md)、[パッケージ生成・検証](docs/verification-package.md)、[第三者権利](docs/third-party-rights.md)、[レビュー台帳](docs/previews/review-log.md) を各用途で使う。Issueは指示・承認・報告、PRは実装差分と独立レビューに使う。
 - Markdown、コードコメント、コミット、Issue、PRは日本語。ファイル名、ディレクトリ名、識別子は英語。

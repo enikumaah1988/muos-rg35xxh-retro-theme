@@ -4,7 +4,7 @@ RG35XX H / Andromeda 2606.0 / 640×480専用のローカル検証用です。収
 
 ## 再構築
 
-Gitの収録バイトを保持したクリーンなチェックアウトのルートから実行します。Windowsで新しく取得する場合は `git clone -c core.autocrlf=false` を指定します。素材の再生成は不要です。ビルドはPython標準ライブラリ、監査は加えて `git` と `ffprobe` を使用します。以下の監査コマンドは2種類をそれぞれ2回ビルドし、バイト一致、固定台帳、入力のSHA-256、収録設定とメディア形式を照合します。ビルド対象の出力先はGit管理外に置きます。
+既存の公開パッケージ入力バイトを再現するため、クリーンなチェックアウトは `git -c core.autocrlf=true clone …` で作成します。このプロファイルで両版を監査しました。改行管理の見直しは別途レビューします。素材の再生成は不要です。ビルドはPython標準ライブラリ、監査は加えて `git` と `ffprobe` を使用します。以下の監査コマンドは2種類をそれぞれ2回ビルドし、バイト一致、固定台帳、入力のSHA-256、収録設定とメディア形式を照合します。ビルド対象の出力先はGit管理外に置きます。
 
 ```text
 python tools/audit-release-package.py --output ../retro-verification
@@ -23,10 +23,10 @@ python tools/package-theme.py --bootlogo materials/working/bootlogo.bmp --output
 
 | 候補 | 件数 | SHA-256 |
 | --- | ---: | --- |
-| `RETRO.muxthm` | 167 | `cac066ae1f6c5280800daf0de869d52578d09e09e4c53d0fcfb9c170bf942ee6` |
-| `RETRO-with-boot.muxthm` | 168 | `4da81d265870cc72822429966cfe14040e2a4ee5d2be6785a95d9820d299cf45` |
+| `RETRO.muxthm` | 168 | `115d210d29a5710b5cbcc0ab86336849c7aeccb32d923cd7c4d7cc3036452c6f` |
+| `RETRO-with-boot.muxthm` | 169 | `10d94bcb171eb13e7355653c15465704aed3aaf47847375b164eae5738db7bce` |
 
-両版にテーマ入力112件（作者表記を含む `credits.txt` を含む）、RETRO専用Catalogue画像52件、原文2件と通知1件（`LICENSE`、`LICENSE-ASSETS`、`NOTICE.md`）を収録します。起動画面付き版のみ `640x480/image/bootlogo.bmp` を追加します。BMPは640×480、24bit、非圧縮BI_RGB、画素オフセット54。動画はH.264、yuv420p、640×480、30fps、96フレーム、3.2秒、無音です。全パス・バイト数・SHA-256・出所・有効設定は[固定台帳](release-package-manifest.json)を参照してください。
+両版にテーマ入力113件（作者表記を含む `credits.txt` を含む）、RETRO専用Catalogue画像52件、原文2件と通知1件（`LICENSE`、`LICENSE-ASSETS`、`NOTICE.md`）を収録します。起動画面付き版のみ `640x480/image/bootlogo.bmp` を追加します。BMPは640×480、24bit、非圧縮BI_RGB、画素オフセット54。動画はH.264、yuv420p、640×480、30fps、96フレーム、3.2秒、無音です。全パス・バイト数・SHA-256・出所・有効設定は[固定台帳](release-package-manifest.json)を参照してください。
 
 現行候補はフッターC案を含みます。前回候補との差分は `muxplore.ini` と `muxhistory.ini` のみです。適用前に[最新のSHA-256台帳](release-package-manifest.json)で照合してください。
 
