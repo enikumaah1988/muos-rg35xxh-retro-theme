@@ -84,7 +84,7 @@ Git設定候補は対象パスだけをLF化し、原本・履歴証跡・バイ
 
 保全済みMONO時およびRETRO時の共有BMP二種（4現物）はすべてSHA-256 `2126c8e23898ca27d0c7ce17454aedd69f6a8aafd5ae515f29394fd9b5b34bff`。比較した共有BMPは同じだが、MONOの別時点の表示・上書き経路はこの結果だけで確定できない。承認済みRETRO起動原本は `6a5d1f20097c9ca248272152fec0d589d45ce251091a23aed7986ff279e0d22d`。既存R15充電プレビューは起動原本と全画素一致し、独立した充電原本は確認できない。
 
-標準処理は解像度別→共通位置で起動と充電のロールを探索し、起動がなければ内蔵既定、充電がなければ更新後の起動BMPをコピーする。通常版は両方なし、起動付き版は起動のみ。通常版の標準適用も既存BMPを維持する保証はない。統合案の条件は、独立承認済みの640×480・24bitの起動と充電素材を `image/bootlogo.bmp`・`image/charge.bmp` として別々に収録し、`/mnt/boot/bootlogo.bmp` と `/mnt/boot/bat/battery_charge.bmp` を個別退避して適用・再適用・復元を照合すること。現行2版を維持し、パッケージ変更・実機操作は未実施。[既存適用経路](first-run-follow-up.md) · [パッケージ仕様](../verification-package.md)
+標準処理は解像度別→共通位置で起動と充電のロールを探索し、起動がなければ内蔵既定、充電がなければ更新後の起動BMPをコピーする。通常版は両方なし、起動付き版は起動のみ。通常版の標準適用も既存BMPを維持する保証はない。統合案の条件は、独立承認済みの640×480・24bitの起動と充電素材を `image/bootlogo.bmp`・`image/charge.bmp` として別々に収録し、`/mnt/boot/bootlogo.bmp` と `/mnt/boot/bat/battery_charge.bmp` を個別退避して適用・再適用・復元を照合すること。現行2版を維持し、パッケージ変更・実機操作は未実施。[既存適用経路](../first-run-follow-up.md) · [パッケージ仕様](../verification-package.md)
 
 ### Issue #7　A-2 充電中の11段階候補
 
