@@ -52,3 +52,12 @@ Bluetooth SIGのガイドは、電子表示でRunic Bを単独使用する場合
 - **LEGAL**。`LICENSE` はMITの原文テンプレートに作者を記入したもの、`LICENSE-ASSETS` はCC BY 4.0の英語原文です。後者は原文末尾にCC0による文面の提供を明記しています。フォント本体、実機や共有Catalogueの原画、依存の実行ファイルは今回の候補に含まれません。[MIT原文](https://spdx.org/licenses/MIT.html) · [CC BY 4.0法的条文](https://creativecommons.org/licenses/by/4.0/legalcode.txt)
 
 公開されているZIP・レビュー画像の現状と候補の収録状態は維持しています。Bluetoothの利用根拠と筐体・名称の未確認事項、現行SDでの実機検証が残るため、正式配布は保留です。
+
+## Issue #12 現行候補の差分調査
+
+基準 `64917d904c60ad7e2deec0406362b3fc67fa2c0c` の単一170件と、#5反映後の171件を照合。追加は `image/wall/default.png`（SHA-256 `3c0332962675164d97316cdb700e0da6574392d773ffed30fd521ded88af69d5`）。既存のR02 メインメニュー専用壁紙から4色マークを抽出した作者素材で、Bluetoothや機種の描写を含まない。既存ファイルのバイト変更は共通・メイン画面の設定2件。各SHA-256、配布時の作者表示・通知は[固定台帳](release-package-manifest.json)を参照。
+
+- パッケージは旧TSVの146件が同一パス・SHA-256。残る25件の差分には承認済みの充電素材、設定、共通壁紙が含まれる。既存v0.3原本ZIPの149件はすべて旧TSVと一致。公開済みレビュー画像123点のうち88点は旧TSVと同一パス・SHA-256。差分35点は存在・ハッシュを確認し、第三者記号や製品外観を含むかの個別判断は保留。
+- Bluetoothの接続／未接続SVGはともにSHA-256 `2ccc961b310886b9a9078b78252eb2c270387d934b9674fa26cefaa8cfa8f79b`。原本・展開物・収録物の同一輪郭と、公開比較への派生を追跡する。公式ガイドはライセンシーによる機能有効化を示す電子表示を条件に掲げる。RETROの状態表示、SVGの再配布、原本ZIPとレビュー画像について、条件を満たす根拠は未確認。根拠が得られない場合の候補は、Runic Bに似せない中立的な接続状態図形。正式な差し替えと既存公開範囲の判断は別レビューとする。[Bluetooth SIG公式ガイド](https://www.bluetooth.com/wp-content/uploads/2023/08/BTLA_w_Brand_Guide.pdf#page=26)
+- 公開候補52パスと保留のローカル65パスは別系列。保留分はP0台帳の65ハッシュと正本が一致。機種名、機器外形、参照図版、アプリ固有図柄の利用根拠は引き続き確認する。必要になった場合は用途を表す独自図形が候補。互換識別としての名称の扱いは図柄と別に確認する。[Nintendo公式案内](https://www.nintendo.com/au/legal/) · [SEGAの機種資料](https://www.sega.jp/mdmini/manual/pdf/m_jp_mdmini.pdf) · [PlayStationの権利表示](https://www.playstation.com/en-us/legal/copyright-and-trademark-notice/)
+- CC BY 4.0はRETRO作者が許諾できる部分に適用し、商標権を許諾しない。独自制作、上流仕様の参照、第三者の図形・名称は別々に扱う。公式資料への掲載や既存の公開・デザイン承認だけでは利用許諾を確認できない。公開済み素材と配布候補の取り扱いは維持し、正式配布は保留する。[CC BY 4.0 第2条](https://creativecommons.org/licenses/by/4.0/legalcode.en)
