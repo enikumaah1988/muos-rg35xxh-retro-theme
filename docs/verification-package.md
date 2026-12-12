@@ -19,6 +19,14 @@ python tools/package-theme.py --bootlogo materials/working/bootlogo.bmp --output
 
 監査環境はPython 3.13.3、zlib 1.3.1、ffprobe 9.1です。Git 2.49.0.windows.1を使用しました。別OS、別Python／zlib、別圧縮器とのバイト互換は未検証です。台帳の更新が必要になった場合は `--record` で別ファイルへ出力し、差分の理由を確認してから反映します。
 
+## CIでの監査
+
+[RETRO package audit](../.github/workflows/package-audit.yml) はPRの作成・更新などで、Draftを含め公開入力をWindowsの1ジョブで監査します。手動実行は、ワークフローが既定ブランチに配置された後にActions画面の **Run workflow** から対象ブランチを選択します。Draft PRの段階ではPRイベントにより起動します。
+
+依存は公式Python 3.13.3のWindows x64埋め込み版（zlib 1.3.1）とGyanのffprobe 9.1 full buildです。取得URL、SHA-256、checkout Actionの固定SHAはワークフローに記載しています。ランナーは `windows-2025` を指定します。イメージ更新を固定できないため、実際のイメージ・OS・Git・Python・zlib・ffprobe・監査対象コミットをログに記録します。
+
+ローカルと同じ監査スクリプトで両版を反復ビルドし、固定台帳、ZIP・収録パスとSHA-256、有効INI、素材、機密情報パターンの検査を行います。不一致はジョブを失敗させ、台帳の更新・成果物の公開・自動リリースは行いません。
+
 ## 構成とSHA-256
 
 | 候補 | 件数 | SHA-256 |
