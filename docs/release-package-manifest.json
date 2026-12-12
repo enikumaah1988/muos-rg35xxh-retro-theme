@@ -1,14 +1,9 @@
 {
   "packages": {
     "RETRO.muxthm": {
-      "sha256": "c234e00e2e76edf5c78028f8525d0455ca8cf1049ce00d9c176fc36fd464d149",
-      "bytes": 227888,
-      "entries": 168
-    },
-    "RETRO-with-boot.muxthm": {
-      "sha256": "95cff3e7354d8354ed6c1b6fc08414540e6329d789d32ed129355a86bfaf27d8",
-      "bytes": 230890,
-      "entries": 169
+      "sha256": "cc6d36fc075ae33acb9ad5cee28a8cdf800b98a254683015f5e1470c0d46cdc1",
+      "bytes": 235754,
+      "entries": 170
     }
   },
   "build_input_archive": {
@@ -26,6 +21,13 @@
     "compression": "BI_RGB",
     "pixel_offset": 54
   },
+  "charge_bmp": {
+    "width": 640,
+    "height": 480,
+    "bits_per_pixel": 24,
+    "compression": "BI_RGB",
+    "pixel_offset": 54
+  },
   "screensaver_mp4": {
     "codec_name": "h264",
     "width": 640,
@@ -37,10 +39,12 @@
     "audio_streams": 0
   },
   "origin_counts": {
-    "v0.3": 141,
+    "v0.3": 130,
+    "issue-06": 1,
     "retro-integration": 13,
     "rc-03-license-and-attribution": 4,
     "r-review-014": 10,
+    "issue-07": 11,
     "r-review-003-v0.3-derivative": 1
   },
   "effective_settings": {
@@ -122,6 +126,16 @@
         "nav_menu_glyph": "B39B66",
         "nav_menu_text": "E8E8E8",
         "nav_menu_glyph_recolour_alpha": "255"
+      },
+      "keyboard": {
+        "osk_background": "151515",
+        "osk_border": "555555",
+        "osk_text": "E8E8E8",
+        "osk_text_focus": "151515",
+        "osk_item_background": "202020",
+        "osk_item_background_focus": "729186",
+        "osk_item_border": "555555",
+        "osk_item_border_focus": "729186"
       }
     },
     "modules": {
@@ -338,16 +352,21 @@
       "bytes": 921654,
       "sha256": "6a5d1f20097c9ca248272152fec0d589d45ce251091a23aed7986ff279e0d22d",
       "source": "materials/working/bootlogo.bmp",
-      "variants": "boot-only",
       "origin": "v0.3",
       "original": "bootlogo.bmp"
+    },
+    {
+      "path": "640x480/image/charge.bmp",
+      "bytes": 921654,
+      "sha256": "71e9c54a3f83bd2e82d67116e8a333c4afc020a1c4097a8f6056e22e43f6e93d",
+      "source": "materials/revisions/issue-06/charge.bmp.gz",
+      "origin": "issue-06"
     },
     {
       "path": "640x480/image/none_box.png",
       "bytes": 207,
       "sha256": "abec8d5c0e0940c1b1cd52bf1967ac55f2eadc6ef65b6a0b4a81f2a2f41e4619",
       "source": "theme/RETRO/640x480/image/none_box.png",
-      "variants": "both",
       "dimensions": [
         256,
         128
@@ -359,7 +378,6 @@
       "bytes": 831,
       "sha256": "8ef788ba79dbb6d2af543fc42f4e868abb4daa5aa1e90422c9daf3a6cb2c7f07",
       "source": "theme/RETRO/640x480/scheme/muxapp.ini",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
@@ -367,7 +385,6 @@
       "bytes": 831,
       "sha256": "8e1384dc0e473ee646e7f3c8d4e537d634cf58cc5df840bfd9ead1a969d08e38",
       "source": "theme/RETRO/640x480/scheme/muxcollect.ini",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
@@ -375,7 +392,6 @@
       "bytes": 879,
       "sha256": "9b4caf609360e8f56cc06681ccb8fe7b043f8741a6c006fe048b2692f5456ab5",
       "source": "theme/RETRO/640x480/scheme/muxhistory.ini",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
@@ -383,7 +399,6 @@
       "bytes": 858,
       "sha256": "f49b3763ed50a942337473c477d4ca57fc183d579c2f690e8458fae40a8481b0",
       "source": "theme/RETRO/640x480/scheme/muxlaunch.ini",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
@@ -391,7 +406,6 @@
       "bytes": 2244,
       "sha256": "2cfcb5c7c092f1b35144a210aab0ee66e949bf4b25cc7740060aa2b2aa00c1b2",
       "source": "theme/RETRO/640x480/scheme/muxplore.ini",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
@@ -399,7 +413,6 @@
       "bytes": 157,
       "sha256": "07450b9c458b9ef8c80246e818ff52950ecbb079348cbc2038c49389755168a4",
       "source": "theme/RETRO/640x480/scheme/muxtweakgen.ini",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
@@ -407,7 +420,6 @@
       "bytes": 1066,
       "sha256": "3993795c150b08ce6f338f553b7552acdc48b66b0c5ec9ec6a1899765a35c092",
       "source": "LICENSE",
-      "variants": "both",
       "origin": "rc-03-license-and-attribution"
     },
     {
@@ -415,7 +427,6 @@
       "bytes": 18657,
       "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
       "source": "LICENSE-ASSETS",
-      "variants": "both",
       "origin": "rc-03-license-and-attribution"
     },
     {
@@ -423,7 +434,6 @@
       "bytes": 1926,
       "sha256": "1ba3cf02412cc36131d7ce2eb394e1449dc0cc07de21103d7ecb6a4361d7423c",
       "source": "NOTICE.md",
-      "variants": "both",
       "origin": "rc-03-license-and-attribution"
     },
     {
@@ -431,7 +441,6 @@
       "bytes": 2873,
       "sha256": "0267b35edf3c44eed7267d5f486469b5862368f776aca027d5c5e39a8a29f96b",
       "source": "materials/working/catalogue_candidates/Application/grid/app.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -444,7 +453,6 @@
       "bytes": 1687,
       "sha256": "bffe23a88e9916fc751fb3304e835d035b2b8db10fc4eccd3b149f2381bf48f4",
       "source": "materials/working/catalogue_candidates/Application/grid/archive.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -457,7 +465,6 @@
       "bytes": 2873,
       "sha256": "0267b35edf3c44eed7267d5f486469b5862368f776aca027d5c5e39a8a29f96b",
       "source": "materials/working/catalogue_candidates/Application/grid/default.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -470,7 +477,6 @@
       "bytes": 4005,
       "sha256": "999f595c95af800d510a0747f8cfe0b947d04b0e339a387ebd525d73812b90f8",
       "source": "materials/revisions/r-review-014/portmaster.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -482,7 +488,6 @@
       "bytes": 3213,
       "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
       "source": "materials/working/catalogue_candidates/Application/grid/ppsspp.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -495,7 +500,6 @@
       "bytes": 2873,
       "sha256": "0267b35edf3c44eed7267d5f486469b5862368f776aca027d5c5e39a8a29f96b",
       "source": "materials/working/catalogue_candidates/Application/grid/retroarch.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -508,7 +512,6 @@
       "bytes": 2080,
       "sha256": "8829434ee56fa41f683404ee6c51d09dabd8487ef3dd2f3e2731ce8eb419b074",
       "source": "materials/working/catalogue_candidates/Application/grid/task.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -521,7 +524,6 @@
       "bytes": 1952,
       "sha256": "c6bdf7f978e09043db41020cca7835bd323352c11bcc07922e1d5d5287e79f06",
       "source": "materials/working/catalogue_candidates/Application/grid/terminal.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -534,7 +536,6 @@
       "bytes": 2851,
       "sha256": "1469995d12e1f248b9d9db4562f1ca2dad8db7c706ff5c6765a211c51bd52fe9",
       "source": "materials/working/catalogue_candidates/Folder/grid/Arcade.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -547,7 +548,6 @@
       "bytes": 2621,
       "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
       "source": "materials/working/catalogue_candidates/Folder/grid/Atari 2600.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -560,7 +560,6 @@
       "bytes": 2621,
       "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
       "source": "materials/working/catalogue_candidates/Folder/grid/Atari 5200.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -573,7 +572,6 @@
       "bytes": 2621,
       "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
       "source": "materials/working/catalogue_candidates/Folder/grid/Atari 7800.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -586,7 +584,6 @@
       "bytes": 2584,
       "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
       "source": "materials/working/catalogue_candidates/Folder/grid/Atari Jaguar.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -599,7 +596,6 @@
       "bytes": 3210,
       "sha256": "4c4b72272d9a6c9158d8c6872d8cb64b93f5328b85c80dedf8d1f4b939b290bf",
       "source": "materials/working/catalogue_candidates/Folder/grid/Atari Lynx.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -612,7 +608,6 @@
       "bytes": 3193,
       "sha256": "5ff164e86ac4ec6c60d3cfa67635de76815851d6fa1df1e644fbc689d4a5f992",
       "source": "materials/working/catalogue_candidates/Folder/grid/Bandai WonderSwan-Color.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -625,7 +620,6 @@
       "bytes": 3193,
       "sha256": "5ff164e86ac4ec6c60d3cfa67635de76815851d6fa1df1e644fbc689d4a5f992",
       "source": "materials/working/catalogue_candidates/Folder/grid/Bandai WonderSwan-Color.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -638,7 +632,6 @@
       "bytes": 1963,
       "sha256": "59c7f910e199cf24c3f827bae149b69258b8de335403a888310c81728e58ac95",
       "source": "materials/working/catalogue_candidates/Folder/grid/DOS.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -651,7 +644,6 @@
       "bytes": 2073,
       "sha256": "d8a8018d4749dae3c8ac1a352add00a61cb6cf51f22abb345d3a572cfb351808",
       "source": "materials/working/catalogue_candidates/Folder/grid/Microsoft - MSX.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -664,7 +656,6 @@
       "bytes": 2073,
       "sha256": "d8a8018d4749dae3c8ac1a352add00a61cb6cf51f22abb345d3a572cfb351808",
       "source": "materials/working/catalogue_candidates/Folder/grid/Microsoft - MSX.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -677,7 +668,6 @@
       "bytes": 3159,
       "sha256": "d785df972b94d1920e85a07b525d83aeecb2defa8015bf7a05bd8175e07941d5",
       "source": "materials/working/catalogue_candidates/Folder/grid/NEC PC Engine CD.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -690,7 +680,6 @@
       "bytes": 2621,
       "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
       "source": "materials/working/catalogue_candidates/Folder/grid/NEC PC Engine SuperGrafx.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -703,7 +692,6 @@
       "bytes": 3666,
       "sha256": "68b53c17ccc7a89cf674061b4c9e02aa23e6b60f3f38af295ce84583f4e00025",
       "source": "materials/revisions/r-review-014/pce.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -715,7 +703,6 @@
       "bytes": 2070,
       "sha256": "e6bb5953fe81a57f42355c4a531686c81a035ceb4d5135fba05a3d600e4800db",
       "source": "materials/working/catalogue_candidates/Folder/grid/NEC PC98.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -728,7 +715,6 @@
       "bytes": 4793,
       "sha256": "1c3fc90cddb0a1eb038121f1bc52148d8936b4ee51938139acb08157143d44b4",
       "source": "materials/revisions/r-review-014/n64.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -740,7 +726,6 @@
       "bytes": 2079,
       "sha256": "778a3ce0342bce2a79e8f8749d6d50207d05b3f377715c91b266ce4db3d5173e",
       "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo DS.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -753,7 +738,6 @@
       "bytes": 1723,
       "sha256": "5d5149a6ca3a77a137a92d74b481f2659ccd9a06821c109387f2dab461f7d063",
       "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo FDS.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -766,7 +750,6 @@
       "bytes": 1723,
       "sha256": "5d5149a6ca3a77a137a92d74b481f2659ccd9a06821c109387f2dab461f7d063",
       "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo FDS.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -779,7 +762,6 @@
       "bytes": 3210,
       "sha256": "4c4b72272d9a6c9158d8c6872d8cb64b93f5328b85c80dedf8d1f4b939b290bf",
       "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo Game Boy Advance.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -792,7 +774,6 @@
       "bytes": 5554,
       "sha256": "b7324fcdabf64c2bc025a4853fb2e01553b694b22e43b171f66843b7ce406777",
       "source": "materials/revisions/r-review-014/gbc.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -804,7 +785,6 @@
       "bytes": 2442,
       "sha256": "827311b26f1f93ce3821e833befc89e8b1e594babe9cd04f59fc1c0f74e898da",
       "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo Game Boy.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -817,7 +797,6 @@
       "bytes": 4793,
       "sha256": "1c3fc90cddb0a1eb038121f1bc52148d8936b4ee51938139acb08157143d44b4",
       "source": "materials/revisions/r-review-014/n64.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -829,7 +808,6 @@
       "bytes": 3164,
       "sha256": "a662ef99e54b2b81e876638c8880898f80891c431ab876c68f819d0c21178aea",
       "source": "materials/revisions/r-review-014/fc.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -841,7 +819,6 @@
       "bytes": 3164,
       "sha256": "a662ef99e54b2b81e876638c8880898f80891c431ab876c68f819d0c21178aea",
       "source": "materials/revisions/r-review-014/fc.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -853,7 +830,6 @@
       "bytes": 5373,
       "sha256": "d9ff58faeae8bc322826e6e947a79ca46f80158e7c8702036fa9c9fcb98a062a",
       "source": "materials/revisions/r-review-014/sfc.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -865,7 +841,6 @@
       "bytes": 5373,
       "sha256": "d9ff58faeae8bc322826e6e947a79ca46f80158e7c8702036fa9c9fcb98a062a",
       "source": "materials/revisions/r-review-014/sfc.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -877,7 +852,6 @@
       "bytes": 2584,
       "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
       "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo Virtual Boy.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -890,7 +864,6 @@
       "bytes": 1963,
       "sha256": "59c7f910e199cf24c3f827bae149b69258b8de335403a888310c81728e58ac95",
       "source": "materials/working/catalogue_candidates/Folder/grid/DOS.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -903,7 +876,6 @@
       "bytes": 3213,
       "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
       "source": "materials/working/catalogue_candidates/Folder/grid/Playstation Portable.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -916,7 +888,6 @@
       "bytes": 3090,
       "sha256": "40cd89a85e2c7885cb7ddc980a475396383ffe3b3ba19ce447ad9e8928ff6f0c",
       "source": "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo CD.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -929,7 +900,6 @@
       "bytes": 3193,
       "sha256": "5ff164e86ac4ec6c60d3cfa67635de76815851d6fa1df1e644fbc689d4a5f992",
       "source": "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo Pocket - Color.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -942,7 +912,6 @@
       "bytes": 2584,
       "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
       "source": "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -955,7 +924,6 @@
       "bytes": 2621,
       "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
       "source": "materials/working/catalogue_candidates/Folder/grid/Sega 32X.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -968,7 +936,6 @@
       "bytes": 3159,
       "sha256": "d785df972b94d1920e85a07b525d83aeecb2defa8015bf7a05bd8175e07941d5",
       "source": "materials/working/catalogue_candidates/Folder/grid/Sega Dreamcast.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -981,7 +948,6 @@
       "bytes": 3213,
       "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
       "source": "materials/working/catalogue_candidates/Folder/grid/Sega Game Gear.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -994,7 +960,6 @@
       "bytes": 2584,
       "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
       "source": "materials/working/catalogue_candidates/Folder/grid/Sega Master System.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -1007,7 +972,6 @@
       "bytes": 3168,
       "sha256": "c620a1ab72cbb7626dd023f56f1b893ebd984f410b6112abf083070cf97f2d78",
       "source": "materials/working/catalogue_candidates/Folder/grid/Sega Mega CD - Sega CD.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -1020,7 +984,6 @@
       "bytes": 5655,
       "sha256": "1960fc910a612d3278dbf7e8c6538e1f8098144deaa6fcd07d8ed2638fbc7e92",
       "source": "materials/revisions/r-review-014/md.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -1032,7 +995,6 @@
       "bytes": 3168,
       "sha256": "c620a1ab72cbb7626dd023f56f1b893ebd984f410b6112abf083070cf97f2d78",
       "source": "materials/working/catalogue_candidates/Folder/grid/Sega Saturn.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -1045,7 +1007,6 @@
       "bytes": 2073,
       "sha256": "d8a8018d4749dae3c8ac1a352add00a61cb6cf51f22abb345d3a572cfb351808",
       "source": "materials/working/catalogue_candidates/Folder/grid/Sharp X68000.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -1058,7 +1019,6 @@
       "bytes": 3213,
       "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
       "source": "materials/working/catalogue_candidates/Folder/grid/Playstation Portable.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -1071,7 +1031,6 @@
       "bytes": 3168,
       "sha256": "c620a1ab72cbb7626dd023f56f1b893ebd984f410b6112abf083070cf97f2d78",
       "source": "materials/working/catalogue_candidates/Folder/grid/Sony PlayStation.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -1084,7 +1043,6 @@
       "bytes": 1516,
       "sha256": "1a37123e081232c636a727dc7eb86e80968e77c9887981b8fceba1962a3e1c5c",
       "source": "materials/working/catalogue_candidates/Folder/grid/default.png",
-      "variants": "both",
       "dimensions": [
         100,
         100
@@ -1097,7 +1055,6 @@
       "bytes": 219,
       "sha256": "d47204176d595be73a7b88def3ca05d5fb9209ba6ef9acf9036d4ffed3697ab5",
       "source": "theme/RETRO/credits.txt",
-      "variants": "both",
       "origin": "rc-03-license-and-attribution"
     },
     {
@@ -1105,7 +1062,6 @@
       "bytes": 299,
       "sha256": "457df039ee58e10ab71660b320bc1a14356441397eb1acab24de180e6f23451b",
       "source": "theme/RETRO/glyph/footer/a.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/footer/a.svg"
     },
@@ -1114,7 +1070,6 @@
       "bytes": 334,
       "sha256": "d60fe8ccbc008e743ce61b2ba3051cc73f32a9321fc32641a08679dd8a95d1fa",
       "source": "theme/RETRO/glyph/footer/b.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/footer/b.svg"
     },
@@ -1123,7 +1078,6 @@
       "bytes": 297,
       "sha256": "d84f1bd47eb1a804514d5f54c97da3203e278c3fb3effe1b3051c8284e3afdb1",
       "source": "theme/RETRO/glyph/footer/c.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/footer/c.svg"
     },
@@ -1132,7 +1086,6 @@
       "bytes": 318,
       "sha256": "9a5abb7a6703f90f06805405a59a90428aad25de1c218d6c42f474e7904e8421",
       "source": "theme/RETRO/glyph/footer/lr.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/footer/lr.svg"
     },
@@ -1141,7 +1094,6 @@
       "bytes": 299,
       "sha256": "192cb641f5bb01d406b368a9c052d3b38473578ce18852a89c2b2e6d2802e7c6",
       "source": "theme/RETRO/glyph/footer/menu.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/footer/menu.svg"
     },
@@ -1150,7 +1102,6 @@
       "bytes": 291,
       "sha256": "1d0abd7d5d3af82debe9dd9af22de50320c81367d8cde1cb68d48757d5498b0f",
       "source": "theme/RETRO/glyph/footer/start.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/footer/start.svg"
     },
@@ -1159,7 +1110,6 @@
       "bytes": 318,
       "sha256": "da1a42e2e41020f3349966cdcb8b125e83e0cbdf3941d1799d2d25bc9422bd4c",
       "source": "theme/RETRO/glyph/footer/ud.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/footer/ud.svg"
     },
@@ -1168,7 +1118,6 @@
       "bytes": 295,
       "sha256": "52b69f612860aaf7700f1c146826e37475826869443bd795e06e431b8f68c219",
       "source": "theme/RETRO/glyph/footer/x.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/footer/x.svg"
     },
@@ -1177,7 +1126,6 @@
       "bytes": 299,
       "sha256": "d997c96f8836653d7325b3c494526d7f598b5a9b30a15e965414fd966f60614a",
       "source": "theme/RETRO/glyph/footer/y.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/footer/y.svg"
     },
@@ -1186,7 +1134,6 @@
       "bytes": 290,
       "sha256": "2fda556980a8777006fc426a57f916c3157e1e8b2586152a8ff149ce6ea7f7eb",
       "source": "theme/RETRO/glyph/footer/z.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/footer/z.svg"
     },
@@ -1195,7 +1142,6 @@
       "bytes": 231,
       "sha256": "2ccc961b310886b9a9078b78252eb2c270387d934b9674fa26cefaa8cfa8f79b",
       "source": "theme/RETRO/glyph/header/bluetooth_active.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/bluetooth_active.svg"
     },
@@ -1204,7 +1150,6 @@
       "bytes": 231,
       "sha256": "2ccc961b310886b9a9078b78252eb2c270387d934b9674fa26cefaa8cfa8f79b",
       "source": "theme/RETRO/glyph/header/bluetooth_normal.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/bluetooth_active.svg"
     },
@@ -1213,7 +1158,6 @@
       "bytes": 245,
       "sha256": "e3ecdf1975abe9e40def9633ad24f76a9447fd426659ba205774f9c8e3fd8388",
       "source": "theme/RETRO/glyph/header/capacity_0.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_0.svg"
     },
@@ -1222,7 +1166,6 @@
       "bytes": 310,
       "sha256": "cb05a7e4d1f4b419415aae662f3624b5786fcbd0927db0e4f5a6ea96551b8bd7",
       "source": "theme/RETRO/glyph/header/capacity_10.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_10.svg"
     },
@@ -1231,7 +1174,6 @@
       "bytes": 311,
       "sha256": "35e7956607b8a6df5a4f6182da73f188f82fee6c5073a579632f702ef31c53f8",
       "source": "theme/RETRO/glyph/header/capacity_100.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_100.svg"
     },
@@ -1240,7 +1182,6 @@
       "bytes": 311,
       "sha256": "53fd7ec5dacafbe4c2b0e2efd60b7b01dcf975d6b8f080736cc47a3f0c55a22b",
       "source": "theme/RETRO/glyph/header/capacity_20.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_20.svg"
     },
@@ -1249,7 +1190,6 @@
       "bytes": 311,
       "sha256": "2ecbcf80eca87d76db986ba5b7c6f9b16f15c5d8608fe1c65b53bdf868faf80d",
       "source": "theme/RETRO/glyph/header/capacity_30.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_30.svg"
     },
@@ -1258,7 +1198,6 @@
       "bytes": 311,
       "sha256": "de83c2c853b48ead1e313e8042c8a4ec44d9920dcb7c8d8458afbcff56ed4ae3",
       "source": "theme/RETRO/glyph/header/capacity_40.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_40.svg"
     },
@@ -1267,7 +1206,6 @@
       "bytes": 311,
       "sha256": "ba7bd7200a59cd6a157382ad70747f78a1d7e4e766cc7133fc75db83d4579861",
       "source": "theme/RETRO/glyph/header/capacity_50.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_50.svg"
     },
@@ -1276,7 +1214,6 @@
       "bytes": 311,
       "sha256": "941962e1352ab3981e8917d8016fece9ae68fba8b3acaf1f4db09484f228964c",
       "source": "theme/RETRO/glyph/header/capacity_60.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_60.svg"
     },
@@ -1285,7 +1222,6 @@
       "bytes": 311,
       "sha256": "be2e1f571fcf3308988faa29b9939f00314e42fd9d16d122c5498f1eae8b02a9",
       "source": "theme/RETRO/glyph/header/capacity_70.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_70.svg"
     },
@@ -1294,7 +1230,6 @@
       "bytes": 311,
       "sha256": "3f26b278c54783a65cff8cd5eab27bdcf8f62ef11ad08229b90b5c187b83c669",
       "source": "theme/RETRO/glyph/header/capacity_80.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_80.svg"
     },
@@ -1303,115 +1238,91 @@
       "bytes": 311,
       "sha256": "35184789f34f458e71ab38f439d839bfbf1718c0af1576d0a1b1c243cb358c45",
       "source": "theme/RETRO/glyph/header/capacity_90.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/capacity_90.svg"
     },
     {
       "path": "glyph/header/capacity_charging_0.svg",
-      "bytes": 301,
-      "sha256": "c52e903cff03d202123a630cf73b8a4a28d48c57e99e8dcc1d041d26a7c3a195",
+      "bytes": 356,
+      "sha256": "f27fe78869bb396988012165437f3cb88e24dd5b5f9d0642d2dbdeacd64cc8d0",
       "source": "theme/RETRO/glyph/header/capacity_charging_0.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_0.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/capacity_charging_10.svg",
-      "bytes": 366,
-      "sha256": "b99784bf10431420ff1a78e1c57b5cf8f5b41d70a45786ff312b553c80f55acc",
+      "bytes": 454,
+      "sha256": "8f34f5783dfe3d988da1cf8fbfded61d980453416717208a6a078182675303d4",
       "source": "theme/RETRO/glyph/header/capacity_charging_10.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_10.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/capacity_charging_100.svg",
-      "bytes": 434,
-      "sha256": "67b816bd00858e95855c88dc0fcddd61a68300a8023b695570446937c8f7e0eb",
+      "bytes": 539,
+      "sha256": "cbfacf67b092d1be9bb2b864c842069d3149da901d1693085342f86c4eb50855",
       "source": "theme/RETRO/glyph/header/capacity_charging_100.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_100.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/capacity_charging_20.svg",
-      "bytes": 367,
-      "sha256": "525c74204370498d984b5361a2c35721bff088717694fe41474d192ec9cee06f",
+      "bytes": 454,
+      "sha256": "1f5b9b242f4822f6350631b38e59442fb5d090ca6b01ece9e13025fae91b1926",
       "source": "theme/RETRO/glyph/header/capacity_charging_20.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_20.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/capacity_charging_30.svg",
-      "bytes": 367,
-      "sha256": "39a4f745147f43c8bd3930bc8267105115f46fe54b94be011cf7c211797ebe92",
+      "bytes": 454,
+      "sha256": "653fce18ce3fdecbcd8f9570437cb846eb17eee5aca70fa39eff6377e6424be2",
       "source": "theme/RETRO/glyph/header/capacity_charging_30.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_30.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/capacity_charging_40.svg",
-      "bytes": 367,
-      "sha256": "b818e0248ae5a65a00cbaf9d5187f2da8ab2042262fab66b95b9a3211eaa91d2",
+      "bytes": 497,
+      "sha256": "77088a21fd5155cac645e863badec6428e672fca98c25f454ec8acc2bcff892d",
       "source": "theme/RETRO/glyph/header/capacity_charging_40.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_40.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/capacity_charging_50.svg",
-      "bytes": 367,
-      "sha256": "b818e0248ae5a65a00cbaf9d5187f2da8ab2042262fab66b95b9a3211eaa91d2",
+      "bytes": 525,
+      "sha256": "7b39a8b554e6e212eaf924e7c705ebb36ae6a878ed8bf99f4a96641668eb584a",
       "source": "theme/RETRO/glyph/header/capacity_charging_50.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_40.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/capacity_charging_60.svg",
-      "bytes": 367,
-      "sha256": "b818e0248ae5a65a00cbaf9d5187f2da8ab2042262fab66b95b9a3211eaa91d2",
+      "bytes": 553,
+      "sha256": "7e864428e2e6936e52d7a224a88f4f170a5add16c4d69c9205940f50a8e5e698",
       "source": "theme/RETRO/glyph/header/capacity_charging_60.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_40.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/capacity_charging_70.svg",
-      "bytes": 433,
-      "sha256": "ae25c7a72b0f23c7fa831771ce5d0d9fcd8a6fa85cd86f5b2779bdb5e0426398",
+      "bytes": 553,
+      "sha256": "72f93804587673dc1a7c54c6322b1590c60bfc9ee248b090f84ebd7fdbfab77e",
       "source": "theme/RETRO/glyph/header/capacity_charging_70.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_70.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/capacity_charging_80.svg",
-      "bytes": 433,
-      "sha256": "57d9dae539b739696e124fa268e072f84c88faed30733a7f69ed75194785211d",
+      "bytes": 539,
+      "sha256": "5647090fee280d9af53a8d6e31e39272f616dd924f1f495ba69adcf89584ec2a",
       "source": "theme/RETRO/glyph/header/capacity_charging_80.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_80.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/capacity_charging_90.svg",
-      "bytes": 434,
-      "sha256": "867bab1db60f6f6408826f7e91abdd3e3a7e1f06eb9ec27f8e65874e16d9edfb",
+      "bytes": 539,
+      "sha256": "e5188c8cc793e996f9a0802c15cf4508cc9e8ca636218154dc591db6e682e579",
       "source": "theme/RETRO/glyph/header/capacity_charging_90.svg",
-      "variants": "both",
-      "origin": "v0.3",
-      "original": "glyph/header/capacity_charging_90.svg"
+      "origin": "issue-07"
     },
     {
       "path": "glyph/header/network_active.svg",
       "bytes": 275,
       "sha256": "728670fa6ab4cef0ea081d30a24e0ab068f9b1e5a95c81787293560b5b453ce3",
       "source": "theme/RETRO/glyph/header/network_active.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/header/network_active.svg"
     },
@@ -1420,7 +1331,6 @@
       "bytes": 355,
       "sha256": "9e7d76026f79f18a29630f97158c4686f19df24023ba5405847a7f24670903bd",
       "source": "theme/RETRO/glyph/header/network_normal.svg",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
@@ -1428,7 +1338,6 @@
       "bytes": 277,
       "sha256": "32af7daac84b1a0605ceb75084ab6f6554cda56ca93c8d6b5155e1d0d0366716",
       "source": "theme/RETRO/glyph/muxconfig/access.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "design_only/dialogue/info.svg"
     },
@@ -1437,7 +1346,6 @@
       "bytes": 316,
       "sha256": "838c418925538da368c032616aaf19fdeb632e46b00636c0c141127b00dd3a8f",
       "source": "theme/RETRO/glyph/muxconfig/backup.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/backup.svg"
     },
@@ -1446,7 +1354,6 @@
       "bytes": 339,
       "sha256": "40619e92b94d6259694159c016b02bd4fe994d57562d52f9e1ba2542b88ad3b7",
       "source": "theme/RETRO/glyph/muxconfig/colour.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/colour.svg"
     },
@@ -1455,7 +1362,6 @@
       "bytes": 287,
       "sha256": "f0a474094236a33539b0862cd3b46a3666cd65933ce4e9dc3c5258c7e13785ee",
       "source": "theme/RETRO/glyph/muxconfig/connect.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/connect.svg"
     },
@@ -1464,7 +1370,6 @@
       "bytes": 412,
       "sha256": "685aed1fa279deec00480a5ba6a01113b2d1cf1396658835f01826913a28463f",
       "source": "theme/RETRO/glyph/muxconfig/core.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/core.svg"
     },
@@ -1473,7 +1378,6 @@
       "bytes": 339,
       "sha256": "40619e92b94d6259694159c016b02bd4fe994d57562d52f9e1ba2542b88ad3b7",
       "source": "theme/RETRO/glyph/muxconfig/custom.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/colour.svg"
     },
@@ -1482,7 +1386,6 @@
       "bytes": 370,
       "sha256": "04dd5ebcd71594eabd2c0c3107808301240c764336c77deb3a93ccd0b922290e",
       "source": "theme/RETRO/glyph/muxconfig/general.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/general.svg"
     },
@@ -1491,7 +1394,6 @@
       "bytes": 370,
       "sha256": "04dd5ebcd71594eabd2c0c3107808301240c764336c77deb3a93ccd0b922290e",
       "source": "theme/RETRO/glyph/muxconfig/interface.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/general.svg"
     },
@@ -1500,7 +1402,6 @@
       "bytes": 237,
       "sha256": "19a86bbfb37543324b3ab41a2ca1e7c89da56880b3e5ec9918778f73d99a0349",
       "source": "theme/RETRO/glyph/muxconfig/power.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/power.svg"
     },
@@ -1509,7 +1410,6 @@
       "bytes": 280,
       "sha256": "28fc82f1dd4ec9ccb3ea5ddeca100a8644bab6b55a0fdffdff1c77db925c2aa0",
       "source": "theme/RETRO/glyph/muxconfig/storage.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/storage.svg"
     },
@@ -1518,7 +1418,6 @@
       "bytes": 339,
       "sha256": "40619e92b94d6259694159c016b02bd4fe994d57562d52f9e1ba2542b88ad3b7",
       "source": "theme/RETRO/glyph/muxconfig/theme.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/colour.svg"
     },
@@ -1527,7 +1426,6 @@
       "bytes": 319,
       "sha256": "b0ada689f238138e64407d07d14a4cc0fbd9c9c964de44c4eccd4c117abef415",
       "source": "theme/RETRO/glyph/muxconnect/bluetooth.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconnect/bluetooth.svg"
     },
@@ -1536,7 +1434,6 @@
       "bytes": 319,
       "sha256": "b0ada689f238138e64407d07d14a4cc0fbd9c9c964de44c4eccd4c117abef415",
       "source": "theme/RETRO/glyph/muxconnect/link.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconnect/bluetooth.svg"
     },
@@ -1545,7 +1442,6 @@
       "bytes": 287,
       "sha256": "f0a474094236a33539b0862cd3b46a3666cd65933ce4e9dc3c5258c7e13785ee",
       "source": "theme/RETRO/glyph/muxconnect/net_proxy.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/connect.svg"
     },
@@ -1554,7 +1450,6 @@
       "bytes": 370,
       "sha256": "04dd5ebcd71594eabd2c0c3107808301240c764336c77deb3a93ccd0b922290e",
       "source": "theme/RETRO/glyph/muxconnect/netadv.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/general.svg"
     },
@@ -1563,7 +1458,6 @@
       "bytes": 287,
       "sha256": "f0a474094236a33539b0862cd3b46a3666cd65933ce4e9dc3c5258c7e13785ee",
       "source": "theme/RETRO/glyph/muxconnect/network.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/connect.svg"
     },
@@ -1572,7 +1466,6 @@
       "bytes": 412,
       "sha256": "685aed1fa279deec00480a5ba6a01113b2d1cf1396658835f01826913a28463f",
       "source": "theme/RETRO/glyph/muxconnect/service.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/core.svg"
     },
@@ -1581,7 +1474,6 @@
       "bytes": 282,
       "sha256": "3eed8a50fa14094a60a2e6a7a8d6aabc12f4d055eb8afcfb486d6600487a3b99",
       "source": "theme/RETRO/glyph/muxconnect/webcode.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconnect/webcode.svg"
     },
@@ -1590,7 +1482,6 @@
       "bytes": 240,
       "sha256": "a6dd4a90595f40fdf9c6ed5558cad8c9335c4582a20de9783ea1648687fc1e94",
       "source": "theme/RETRO/glyph/muxinfo/activity.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/activity.svg"
     },
@@ -1599,7 +1490,6 @@
       "bytes": 251,
       "sha256": "a44a677b51b2d24ecd6a89545f8c7b714ad2449b4ecbf9eaf481680ca69c54d9",
       "source": "theme/RETRO/glyph/muxinfo/chrony.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/chrony.svg"
     },
@@ -1608,7 +1498,6 @@
       "bytes": 262,
       "sha256": "3fd3da04409faa775bbdc72937efa2828d27fb4ebd1f6bf8be3e1965f05fd879",
       "source": "theme/RETRO/glyph/muxinfo/credit.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/credit.svg"
     },
@@ -1617,7 +1506,6 @@
       "bytes": 277,
       "sha256": "32af7daac84b1a0605ceb75084ab6f6554cda56ca93c8d6b5155e1d0d0366716",
       "source": "theme/RETRO/glyph/muxinfo/detail.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "design_only/dialogue/info.svg"
     },
@@ -1626,7 +1514,6 @@
       "bytes": 308,
       "sha256": "284dcc9a423ba321b2241740ca52e0d7f632128cf8af292819373b6048f25ca5",
       "source": "theme/RETRO/glyph/muxinfo/news.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/news.svg"
     },
@@ -1635,7 +1522,6 @@
       "bytes": 240,
       "sha256": "66ae7fd3f310be5bd93bfd88469c6238751a6ec789037c45ba334d7ae9e3b5f4",
       "source": "theme/RETRO/glyph/muxinfo/reload.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/reload.svg"
     },
@@ -1644,7 +1530,6 @@
       "bytes": 317,
       "sha256": "c1ad78611a2846441061aa85a089dfef3d5616d4b483d98b86f4fa98f2a3347e",
       "source": "theme/RETRO/glyph/muxinfo/screenshot.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/screenshot.svg"
     },
@@ -1653,7 +1538,6 @@
       "bytes": 280,
       "sha256": "28fc82f1dd4ec9ccb3ea5ddeca100a8644bab6b55a0fdffdff1c77db925c2aa0",
       "source": "theme/RETRO/glyph/muxinfo/space.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/storage.svg"
     },
@@ -1662,7 +1546,6 @@
       "bytes": 336,
       "sha256": "bbd4de8ca65054e9e699b18e1cdf601c93d2b25fbae71a21c2dde83c43a361ee",
       "source": "theme/RETRO/glyph/muxinfo/tester.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/tester.svg"
     },
@@ -1671,7 +1554,6 @@
       "bytes": 319,
       "sha256": "b0ada689f238138e64407d07d14a4cc0fbd9c9c964de44c4eccd4c117abef415",
       "source": "theme/RETRO/glyph/muxinfo/third.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconnect/bluetooth.svg"
     },
@@ -1680,7 +1562,6 @@
       "bytes": 462,
       "sha256": "75729616c46bf381e792f052246570f5993ce885413dad3c6b179567a3e935e7",
       "source": "theme/RETRO/glyph/muxlaunch/apps.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/apps.svg"
     },
@@ -1689,7 +1570,6 @@
       "bytes": 324,
       "sha256": "3330079ca70ab10ae0523584cc59746cd76bc8f0fa07109339a7294c6d7ce52f",
       "source": "theme/RETRO/glyph/muxlaunch/collection.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/collection.svg"
     },
@@ -1698,7 +1578,6 @@
       "bytes": 435,
       "sha256": "899caf55b3bf3c56f8893d585ef100e072da52cf01b2375928956db780965095",
       "source": "theme/RETRO/glyph/muxlaunch/config.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/config.svg"
     },
@@ -1707,7 +1586,6 @@
       "bytes": 401,
       "sha256": "ca5da972d2176bab966cd16b2ee0e9a1b2a3ab96ced4edbffcaa6038b92bcd67",
       "source": "theme/RETRO/glyph/muxlaunch/explore.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/explore.svg"
     },
@@ -1716,7 +1594,6 @@
       "bytes": 316,
       "sha256": "b63a81162ab16251e003af6ed507f4a766d49744b703bca49654fe1935822188",
       "source": "theme/RETRO/glyph/muxlaunch/history.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/history.svg"
     },
@@ -1725,7 +1602,6 @@
       "bytes": 344,
       "sha256": "d2118d893d8a8985c5cc6f1e980c59fc442fa5c0e64d12464431dca5e749bcc7",
       "source": "theme/RETRO/glyph/muxlaunch/info.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/info.svg"
     },
@@ -1734,7 +1610,6 @@
       "bytes": 306,
       "sha256": "57eac91eab5aa1d0e9944ba35b7164b64fb8297710e1310606517b5707f99dff",
       "source": "theme/RETRO/glyph/muxlaunch/reboot.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/reboot.svg"
     },
@@ -1743,7 +1618,6 @@
       "bytes": 303,
       "sha256": "ef57ffd7ead02b0ac2b7bdedefba06dec5e47c7d72214395ae6a04d4d30105d7",
       "source": "theme/RETRO/glyph/muxlaunch/shutdown.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/shutdown.svg"
     },
@@ -1752,7 +1626,6 @@
       "bytes": 339,
       "sha256": "40619e92b94d6259694159c016b02bd4fe994d57562d52f9e1ba2542b88ad3b7",
       "source": "theme/RETRO/glyph/muxoption/colfilter.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/colour.svg"
     },
@@ -1761,7 +1634,6 @@
       "bytes": 336,
       "sha256": "bbd4de8ca65054e9e699b18e1cdf601c93d2b25fbae71a21c2dde83c43a361ee",
       "source": "theme/RETRO/glyph/muxoption/control.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/tester.svg"
     },
@@ -1770,7 +1642,6 @@
       "bytes": 412,
       "sha256": "685aed1fa279deec00480a5ba6a01113b2d1cf1396658835f01826913a28463f",
       "source": "theme/RETRO/glyph/muxoption/core.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/core.svg"
     },
@@ -1779,7 +1650,6 @@
       "bytes": 228,
       "sha256": "1c50ed76766fd170d97946c99c9f564ebb4dd2e2c09e0f6bb2f1565c1c71125c",
       "source": "theme/RETRO/glyph/muxoption/folder.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxoption/folder.svg"
     },
@@ -1788,7 +1658,6 @@
       "bytes": 370,
       "sha256": "04dd5ebcd71594eabd2c0c3107808301240c764336c77deb3a93ccd0b922290e",
       "source": "theme/RETRO/glyph/muxoption/governor.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/general.svg"
     },
@@ -1797,7 +1666,6 @@
       "bytes": 240,
       "sha256": "a6dd4a90595f40fdf9c6ed5558cad8c9335c4582a20de9783ea1648687fc1e94",
       "source": "theme/RETRO/glyph/muxoption/launch.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/activity.svg"
     },
@@ -1806,7 +1674,6 @@
       "bytes": 277,
       "sha256": "32af7daac84b1a0605ceb75084ab6f6554cda56ca93c8d6b5155e1d0d0366716",
       "source": "theme/RETRO/glyph/muxoption/name.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "design_only/dialogue/info.svg"
     },
@@ -1815,7 +1682,6 @@
       "bytes": 317,
       "sha256": "c1ad78611a2846441061aa85a089dfef3d5616d4b483d98b86f4fa98f2a3347e",
       "source": "theme/RETRO/glyph/muxoption/overlay.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/screenshot.svg"
     },
@@ -1824,7 +1690,6 @@
       "bytes": 240,
       "sha256": "66ae7fd3f310be5bd93bfd88469c6238751a6ec789037c45ba334d7ae9e3b5f4",
       "source": "theme/RETRO/glyph/muxoption/remconfig.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/reload.svg"
     },
@@ -1833,7 +1698,6 @@
       "bytes": 336,
       "sha256": "bbd4de8ca65054e9e699b18e1cdf601c93d2b25fbae71a21c2dde83c43a361ee",
       "source": "theme/RETRO/glyph/muxoption/retroarch.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/tester.svg"
     },
@@ -1842,7 +1706,6 @@
       "bytes": 277,
       "sha256": "32af7daac84b1a0605ceb75084ab6f6554cda56ca93c8d6b5155e1d0d0366716",
       "source": "theme/RETRO/glyph/muxoption/search.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "design_only/dialogue/info.svg"
     },
@@ -1851,7 +1714,6 @@
       "bytes": 339,
       "sha256": "40619e92b94d6259694159c016b02bd4fe994d57562d52f9e1ba2542b88ad3b7",
       "source": "theme/RETRO/glyph/muxoption/shader.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/colour.svg"
     },
@@ -1860,7 +1722,6 @@
       "bytes": 280,
       "sha256": "28fc82f1dd4ec9ccb3ea5ddeca100a8644bab6b55a0fdffdff1c77db925c2aa0",
       "source": "theme/RETRO/glyph/muxoption/storage.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxconfig/storage.svg"
     },
@@ -1869,7 +1730,6 @@
       "bytes": 262,
       "sha256": "3fd3da04409faa775bbdc72937efa2828d27fb4ebd1f6bf8be3e1965f05fd879",
       "source": "theme/RETRO/glyph/muxoption/tag.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/credit.svg"
     },
@@ -1878,7 +1738,6 @@
       "bytes": 251,
       "sha256": "a44a677b51b2d24ecd6a89545f8c7b714ad2449b4ecbf9eaf481680ca69c54d9",
       "source": "theme/RETRO/glyph/muxoption/time.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxinfo/chrony.svg"
     },
@@ -1887,7 +1746,6 @@
       "bytes": 462,
       "sha256": "75729616c46bf381e792f052246570f5993ce885413dad3c6b179567a3e935e7",
       "source": "theme/RETRO/image/grid/muxlaunch/apps.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/apps.svg"
     },
@@ -1896,7 +1754,6 @@
       "bytes": 324,
       "sha256": "3330079ca70ab10ae0523584cc59746cd76bc8f0fa07109339a7294c6d7ce52f",
       "source": "theme/RETRO/image/grid/muxlaunch/collection.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/collection.svg"
     },
@@ -1905,7 +1762,6 @@
       "bytes": 435,
       "sha256": "899caf55b3bf3c56f8893d585ef100e072da52cf01b2375928956db780965095",
       "source": "theme/RETRO/image/grid/muxlaunch/config.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/config.svg"
     },
@@ -1914,7 +1770,6 @@
       "bytes": 401,
       "sha256": "ca5da972d2176bab966cd16b2ee0e9a1b2a3ab96ced4edbffcaa6038b92bcd67",
       "source": "theme/RETRO/image/grid/muxlaunch/explore.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/explore.svg"
     },
@@ -1923,7 +1778,6 @@
       "bytes": 316,
       "sha256": "b63a81162ab16251e003af6ed507f4a766d49744b703bca49654fe1935822188",
       "source": "theme/RETRO/image/grid/muxlaunch/history.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/history.svg"
     },
@@ -1932,7 +1786,6 @@
       "bytes": 344,
       "sha256": "d2118d893d8a8985c5cc6f1e980c59fc442fa5c0e64d12464431dca5e749bcc7",
       "source": "theme/RETRO/image/grid/muxlaunch/info.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/info.svg"
     },
@@ -1941,7 +1794,6 @@
       "bytes": 306,
       "sha256": "57eac91eab5aa1d0e9944ba35b7164b64fb8297710e1310606517b5707f99dff",
       "source": "theme/RETRO/image/grid/muxlaunch/reboot.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/reboot.svg"
     },
@@ -1950,7 +1802,6 @@
       "bytes": 303,
       "sha256": "ef57ffd7ead02b0ac2b7bdedefba06dec5e47c7d72214395ae6a04d4d30105d7",
       "source": "theme/RETRO/image/grid/muxlaunch/shutdown.svg",
-      "variants": "both",
       "origin": "v0.3",
       "original": "glyph/muxlaunch/shutdown.svg"
     },
@@ -1959,7 +1810,6 @@
       "bytes": 7719,
       "sha256": "a036865111c630d38ac6f1b7aa17dfd5cc9f971961c22befd28bf867ad1bffd1",
       "source": "theme/RETRO/image/reboot.png",
-      "variants": "both",
       "dimensions": [
         640,
         480
@@ -1972,7 +1822,6 @@
       "bytes": 9416,
       "sha256": "3d33bae733a3ef41e95f5974777a2ce406222d40d81f4de4b4d667e4fe449605",
       "source": "theme/RETRO/image/screensaver.mp4",
-      "variants": "both",
       "origin": "v0.3",
       "original": "screensaver.mp4"
     },
@@ -1981,7 +1830,6 @@
       "bytes": 2162,
       "sha256": "4a2fbeba607e1c3e1e855eff479aaca6f4145d4e4a7729b628d48b032215f7f5",
       "source": "theme/RETRO/image/screensaver.png",
-      "variants": "both",
       "dimensions": [
         640,
         480
@@ -1994,7 +1842,6 @@
       "bytes": 7085,
       "sha256": "e8f4c3f2cdfa3762046d81998e16dcaaf62ed7350627a68171b9accfcbfdfd70",
       "source": "theme/RETRO/image/shutdown.png",
-      "variants": "both",
       "dimensions": [
         640,
         480
@@ -2007,7 +1854,6 @@
       "bytes": 2068,
       "sha256": "1e92b1b852467a47393ecb5e3547a1bd437262fdbe6386f7d17841a014b30ba7",
       "source": "theme/RETRO/image/wall/muxlaunch.png",
-      "variants": "both",
       "dimensions": [
         640,
         480
@@ -2019,15 +1865,13 @@
       "bytes": 6,
       "sha256": "d41eb8d98d40330892e022827718476e59635c8afe051c9c9fabb9835fdba2a0",
       "source": "theme/RETRO/name.txt",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
       "path": "scheme/global.ini",
-      "bytes": 2524,
-      "sha256": "7f992e9b003c590ca19d8d4efde65736b24e27f52ff790f2d62c2e388efd56fb",
+      "bytes": 2742,
+      "sha256": "6377da0408d24d9c4a15bd6ba422728a78b589a988a0f599334128adb097034c",
       "source": "theme/RETRO/scheme/global.ini",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
@@ -2035,7 +1879,6 @@
       "bytes": 602,
       "sha256": "eefcc1fe6f42bd7cec721f8070e0b95a24ef81d50d531813354fddcf861813f2",
       "source": "theme/RETRO/scheme/muxconfig.ini",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
@@ -2043,7 +1886,6 @@
       "bytes": 602,
       "sha256": "eefcc1fe6f42bd7cec721f8070e0b95a24ef81d50d531813354fddcf861813f2",
       "source": "theme/RETRO/scheme/muxinfo.ini",
-      "variants": "both",
       "origin": "retro-integration"
     },
     {
@@ -2051,7 +1893,6 @@
       "bytes": 7,
       "sha256": "6ee31a9964202a8acb23050331725acda6809b22cbb98518a0cf7bbd21ee9955",
       "source": "theme/RETRO/version.txt",
-      "variants": "both",
       "origin": "retro-integration"
     }
   ]

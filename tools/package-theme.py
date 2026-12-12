@@ -1,9 +1,9 @@
 """RETROの検証用パッケージを組み立てる。"""
 import argparse
+import gzip
 import hashlib
 import json
 from pathlib import Path
-import struct
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
@@ -49,7 +49,7 @@ def catalogue_grid(root):
     return files
 
 
-def build(theme, bootlogo, output):
+def build(theme, output):
     for relative in REQUIRED:
         if not (theme / relative).is_file():
             raise ValueError(f"必須ファイルが見つかりません {relative}")
@@ -78,13 +78,15 @@ def build(theme, bootlogo, output):
             raise ValueError(f"必須の配布通知が見つかりません {name}")
         files[name] = notice.read_bytes()
     files.update(catalogue_grid(root))
-    if bootlogo:
-        data = bootlogo.read_bytes()
-        if hashlib.sha256(data).hexdigest() != BOOT_SHA256:
-            raise ValueError("RETRO v0.3原本の起動BMPとハッシュが一致しません")
-        if data[:2] != b"BM" or struct.unpack_from("<ii", data, 18) != (640, 480):
-            raise ValueError("起動BMPの寸法が640×480ではありません")
-        files["640x480/image/bootlogo.bmp"] = data
+    boot = (root / "materials/working/bootlogo.bmp").read_bytes()
+    if hashlib.sha256(boot).hexdigest() != BOOT_SHA256:
+        raise ValueError("RETRO v0.3原本の起動BMPとハッシュが一致しません")
+    with gzip.open(root / "materials/revisions/issue-06/charge.bmp.gz", "rb") as source:
+        charge = source.read(921655)
+    if hashlib.sha256(charge).hexdigest() != "71e9c54a3f83bd2e82d67116e8a333c4afc020a1c4097a8f6056e22e43f6e93d":
+        raise ValueError("承認済み充電BMPとハッシュが一致しません")
+    files["640x480/image/bootlogo.bmp"] = boot
+    files["640x480/image/charge.bmp"] = charge
     output.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=output.parent) as temp:
         package = Path(temp) / output.name
@@ -100,11 +102,9 @@ def build(theme, bootlogo, output):
 def main():
     root = Path(__file__).resolve().parents[1]
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--bootlogo", type=Path, help="照合済みのv0.3起動BMP")
     parser.add_argument("--output", type=Path, help="検証パッケージの出力先")
     args = parser.parse_args()
-    default = "RETRO-with-boot.muxthm" if args.bootlogo else "RETRO.muxthm"
-    build(root / "theme" / "RETRO", args.bootlogo, args.output or root / "dist" / default)
+    build(root / "theme" / "RETRO", args.output or root / "dist" / "RETRO.muxthm")
 
 
 if __name__ == "__main__":

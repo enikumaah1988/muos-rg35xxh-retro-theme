@@ -1,5 +1,6 @@
 """固定したRETRO候補の収録内容・出所・再現性を照合する。"""
 import argparse
+import gzip
 from collections import Counter, defaultdict
 from hashlib import sha256
 import importlib.util
@@ -15,9 +16,10 @@ from xml.etree import ElementTree
 from zipfile import ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
-VARIANTS = ("RETRO.muxthm", "RETRO-with-boot.muxthm")
+PACKAGE = "RETRO.muxthm"
 DISTRIBUTION_NOTICES = ("LICENSE", "LICENSE-ASSETS", "NOTICE.md")
 BOOT = "640x480/image/bootlogo.bmp"
+CHARGE = "640x480/image/charge.bmp"
 SOURCE_ARCHIVE = "materials/source/RETRO_materials_v0.3.zip"
 MANIFEST = ROOT / "docs/release-package-manifest.json"
 SECRET_SIGNATURE = re.compile(
@@ -82,35 +84,28 @@ def ffprobe_video(path):
     return props
 
 
-def read_packages(output, expected):
-    package_data = []
-    reports = {}
-    for name in VARIANTS:
-        path = output / name
-        with ZipFile(path) as archive:
-            require(archive.testzip() is None, f"ZIPのCRCが一致しません {name}")
-            names = archive.namelist()
-            require(names == sorted(names) and len(names) == len({p.casefold() for p in names}),
-                    f"ZIPの順序または重複が不正です {name}")
-            for entry in archive.infolist():
-                p = PurePosixPath(entry.filename)
-                mode = entry.external_attr >> 16
-                require(not entry.is_dir() and not p.is_absolute() and
-                        not {"..", "."}.intersection(p.parts) and "\\" not in entry.filename and
-                        ":" not in entry.filename and not stat.S_ISLNK(mode) and not mode & 0o111,
-                        f"安全な通常ファイルではありません {entry.filename}")
-                require(not entry.flag_bits & 1, f"暗号化エントリーがあります {entry.filename}")
-            data = {key: archive.read(key) for key in names}
-        require(set(data) == set(expected[name]), f"収録パスが一致しません {name}")
-        require(all(blob == expected[name][key] for key, blob in data.items()),
-                f"収録内容が入力と一致しません {name}")
-        reports[name] = {"sha256": digest(path.read_bytes()), "bytes": path.stat().st_size, "entries": len(data)}
-        package_data.append(data)
-    normal, with_boot = package_data
-    require(set(with_boot) - set(normal) == {BOOT} and all(with_boot[k] == v for k, v in normal.items()),
-            "両パッケージの差分が起動BMPだけではありません")
-    require((len(normal), len(with_boot)) == (168, 169), "収録件数が基準と異なります")
-    return normal, with_boot[BOOT], reports
+def read_package(path, expected):
+    name = path.name
+    with ZipFile(path) as archive:
+        require(archive.testzip() is None, f"ZIPのCRCが一致しません {name}")
+        names = archive.namelist()
+        require(names == sorted(names) and len(names) == len({p.casefold() for p in names}),
+                f"ZIPの順序または重複が不正です {name}")
+        for entry in archive.infolist():
+            p = PurePosixPath(entry.filename)
+            mode = entry.external_attr >> 16
+            require(not entry.is_dir() and not p.is_absolute() and
+                    not {"..", "."}.intersection(p.parts) and "\\" not in entry.filename and
+                    ":" not in entry.filename and not stat.S_ISLNK(mode) and not mode & 0o111,
+                    f"安全な通常ファイルではありません {entry.filename}")
+            require(not entry.flag_bits & 1, f"暗号化エントリーがあります {entry.filename}")
+        data = {key: archive.read(key) for key in names}
+    require(set(data) == set(expected), f"収録パスが一致しません {name}")
+    require(all(blob == expected[key] for key, blob in data.items()),
+            f"収録内容が入力と一致しません {name}")
+    require(len(data) == 170, "収録件数が170件ではありません")
+    return data, {name: {"sha256": digest(path.read_bytes()), "bytes": path.stat().st_size,
+                         "entries": len(data)}}
 
 
 def effective_settings(normal):
@@ -185,6 +180,12 @@ def effective_settings(normal):
         "navigation": {f"nav_{key}_{suffix}":value for key in "lr ud a b c x y z menu".split()
                        for suffix,value in (("glyph","B39B66"),("text","E8E8E8"),("glyph_recolour_alpha","255"))},
     }
+    common["keyboard"] = {
+        "osk_background": "151515", "osk_border": "555555", "osk_text": "E8E8E8",
+        "osk_text_focus": "151515", "osk_item_background": "202020",
+        "osk_item_background_focus": "729186", "osk_item_border": "555555",
+        "osk_item_border_focus": "729186",
+    }
     for module, config in configs.items():
         require(config.get("list", "list_default_glyph_recolour") == ("B39B66" if module == "muxcollect" else "A6A8AE"),
                 f"通常行グリフ色が不一致です {module}")
@@ -252,15 +253,17 @@ def main():
             require(target not in inventory, f"Catalogueキーが重複しています {target}")
             inventory[target]=(selected["source"],blob)
     boot_src = "materials/working/bootlogo.bmp"
-    boot_bytes = (ROOT / boot_src).read_bytes()
-    expected={VARIANTS[0]:{k:v[1] for k,v in inventory.items()},
-              VARIANTS[1]:{**{k:v[1] for k,v in inventory.items()},BOOT:boot_bytes}}
-    tool = str(ROOT/"tools/package-theme.py")
-    for name in VARIANTS:
-        params=("--bootlogo",str(ROOT/boot_src)) if name==VARIANTS[1] else ()
-        run(sys.executable,tool,*params,"--output",str(output/name))
-        run(sys.executable,str(ROOT/"tools/check-catalogue-grid.py"),str(output/name))
-    normal, boot, variants=read_packages(output,expected)
+    charge_src = "materials/revisions/issue-06/charge.bmp.gz"
+    inventory[BOOT] = (boot_src, (ROOT / boot_src).read_bytes())
+    with gzip.open(ROOT / charge_src, "rb") as source:
+        inventory[CHARGE] = (charge_src, source.read(921655))
+    expected = {key: value[1] for key, value in inventory.items()}
+    tool = str(ROOT / "tools/package-theme.py")
+    package = output / PACKAGE
+    run(sys.executable, tool, "--output", str(package))
+    run(sys.executable, str(ROOT / "tools/check-catalogue-grid.py"), str(package))
+    normal, reports = read_package(package, expected)
+    require(normal[BOOT] != normal[CHARGE], "起動BMPと充電BMPが同一です")
     copyright_notice = b"Copyright (c) 2026 enikumaah"
     for name in ("LICENSE", "NOTICE.md", "credits.txt"):
         require(copyright_notice in normal[name], f"作者表示が一致しません {name}")
@@ -269,23 +272,20 @@ def main():
     require(normal["LICENSE"].startswith(b"MIT License") and
             normal["LICENSE-ASSETS"].startswith(b"Attribution 4.0 International"), "ライセンス原文を確認できません")
     with TemporaryDirectory(dir=output) as second:
-        for name in VARIANTS:
-            params=("--bootlogo",str(ROOT/boot_src)) if name==VARIANTS[1] else ()
-            path=Path(second)/name
-            run(sys.executable,tool,*params,"--output",str(path))
-            require(path.read_bytes()==(output/name).read_bytes(),f"再ビルドがバイト一致しません {name}")
+        path = Path(second) / PACKAGE
+        run(sys.executable, tool, "--output", str(path))
+        require(path.read_bytes() == package.read_bytes(), "パッケージの再ビルドがバイト一致しません")
 
     files=[]
     totals=Counter()
-    for key,(source,blob) in sorted({**inventory,BOOT:(boot_src,boot)}.items()):
+    for key,(source,blob) in sorted(inventory.items()):
         kind=PurePosixPath(key).suffix.lower()
         byte_hash=digest(blob)
         roots=origin_by_hash.get(byte_hash,[])
         require((key in DISTRIBUTION_NOTICES or kind in {".ini",".txt",".svg",".png",".bmp",".mp4"}) and
                 not blob.startswith((b"MZ",b"\x7fELF",b"#!")) and not SECRET_SIGNATURE.search(blob),
                 f"収録対象外の形式または秘密情報の疑いがあります {key}")
-        info={"path":key,"bytes":len(blob),"sha256":byte_hash,"source":source,
-              "variants":"boot-only" if key==BOOT else "both"}
+        info={"path":key,"bytes":len(blob),"sha256":byte_hash,"source":source}
         if kind==".svg":
             inspect_svg(blob)
         if kind==".png":
@@ -294,6 +294,12 @@ def main():
             direct=source.removeprefix("materials/working/")
             info["origin"]="v0.3"
             info["original"]=direct if direct in roots else roots[0]
+        elif key == CHARGE:
+            info["origin"] = "issue-06"
+        elif re.fullmatch(r"glyph/header/capacity_charging_(?:[0-9]0|0|100)\.svg", key):
+            require(blob == (ROOT / "docs/previews/issue-07" / PurePosixPath(key).name).read_bytes().replace(b"\r\n", b"\n"),
+                    f"Issue #7の承認済み候補と一致しません {key}")
+            info["origin"] = "issue-07"
         elif source.startswith("materials/revisions/"):
             info["origin"]="r-review-014"
         elif key=="glyph/header/network_normal.svg":
@@ -314,8 +320,8 @@ def main():
         totals[info["origin"]]+=1
         files.append(info)
 
-    result={"packages":variants,"build_input_archive":{"path":SOURCE_ARCHIVE,"sha256":expected_sha,"entries":149,"working_differences":working_differences},
-            "boot_bmp":inspect_bmp(boot),"screensaver_mp4":ffprobe_video(theme_root/"image/screensaver.mp4"),
+    result={"packages":reports,"build_input_archive":{"path":SOURCE_ARCHIVE,"sha256":expected_sha,"entries":149,"working_differences":working_differences},
+            "boot_bmp":inspect_bmp(normal[BOOT]),"charge_bmp":inspect_bmp(normal[CHARGE]),"screensaver_mp4":ffprobe_video(theme_root/"image/screensaver.mp4"),
             "origin_counts":dict(totals),"effective_settings":effective_settings(normal),
             "distribution_notices":{
                 "author":"enikumaah","copyright":"Copyright (c) 2026 enikumaah",

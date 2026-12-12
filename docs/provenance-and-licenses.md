@@ -12,7 +12,7 @@
 | 公開用プレビュー・GIF・提案画像 | 採用素材、代替記号、架空データ、動画から生成した確認用GIF | 独自部分はCC BY 4.0。実機・第三者の素材は元の条件に従う |
 | 制作・監査の依存 | Pillow、CairoSVG、FFmpeg/libx264、DejaVu Sans、Noto Sans JP、Python、Git、ffprobe | 依存の実行ファイル、ライブラリ、フォントバイナリは同梱外。配布する場合は各条件を個別に確認 |
 
-通知と英語の原文は、リポジトリと候補パッケージに同一ファイルを含めます。パッケージの `credits.txt` に作者、著作権表示、制作支援、適用範囲への案内を収録しました。[ファイル・SHA-256台帳](release-package-manifest.json) · [MIT原文の参照元](https://spdx.org/licenses/MIT.html) · [CC BY 4.0原文の配布元](https://creativecommons.org/licenses/by/4.0/legalcode.txt)
+Issue #6の充電BMPとIssue #7の充電SVGは、承認済みの自作比較候補を収録します。起動原本、既存Catalogue、第三者権利の未確認事項は従来の範囲です。通知と英語の原文は、リポジトリと候補パッケージに同一ファイルを含めます。パッケージの `credits.txt` に作者、著作権表示、制作支援、適用範囲への案内を収録しました。[ファイル・SHA-256台帳](release-package-manifest.json) · [MIT原文の参照元](https://spdx.org/licenses/MIT.html) · [CC BY 4.0原文の配布元](https://creativecommons.org/licenses/by/4.0/legalcode.txt)
 
 第三者素材と上流由来コードの元の条件を優先し、権利未確認部分を一律に許諾しません。AIによる制作支援は著作権の成立や第三者権利を保証しません。既存の公式素材や共有Catalogue、フォントの依存と各作品の出所を区別します。[MustardOS利用条件](https://muos.dev/docs/tou) · [Glyph Gallery](https://muos.dev/themes/glyphs) · [OFL FAQ](https://openfontlicense.org/ofl-faq/) · [DejaVuの条件](https://dejavu-fonts.github.io/License.html) · [FFmpegの配布条件](https://www.ffmpeg.org/legal.html)
 
