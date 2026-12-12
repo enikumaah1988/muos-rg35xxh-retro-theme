@@ -1,0 +1,27 @@
+# 編集する設定・文書・コードは端末やGit設定によらずLF。
+.gitattributes text eol=lf
+.gitignore text eol=lf
+*.ini text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.tsv text eol=lf
+
+# 配布素材と原本は入力バイトを保持する。
+*.png binary
+*.bmp binary
+*.gif binary
+*.mp4 binary
+*.zip binary
+*.muxthm binary
+*.svg -text
+/LICENSE -text
+/LICENSE-ASSETS -text
+/materials/source/** -text
+/materials/working/** -text
+
+# 既存Catalogue台帳と過去の検証記録は当時のバイトを保持する。
+/materials/catalogue-grid.json -text
+/docs/previews/*.json -text
+/docs/previews/icon-concepts.py -text

@@ -21,3 +21,9 @@ save/
 saves/
 *.pem
 *.key
+
+# パッケージ生成物とローカル証跡
+*.muxthm
+/build/
+/verification-output/
+*.sha256.local
