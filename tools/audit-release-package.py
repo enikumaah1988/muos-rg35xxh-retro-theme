@@ -103,7 +103,7 @@ def read_package(path, expected):
     require(set(data) == set(expected), f"収録パスが一致しません {name}")
     require(all(blob == expected[key] for key, blob in data.items()),
             f"収録内容が入力と一致しません {name}")
-    require(len(data) == 171, "収録件数が171件ではありません")
+    require(len(data) == 184, "収録件数が184件ではありません")
     return data, {name: {"sha256": digest(path.read_bytes()), "bytes": path.stat().st_size,
                          "entries": len(data)}}
 
@@ -229,7 +229,7 @@ def main():
         origin_by_hash[digest(blob)].append(key)
 
     catalogue = json.loads((ROOT/"materials/catalogue-grid.json").read_text(encoding="utf8"))
-    require(len(catalogue)==44 and sum("revision" in item for item in catalogue)==7,"Catalogue原本・改訂数が異なります")
+    require(len(catalogue)==len({row["design"] for row in catalogue})==45,"Catalogue正本数が異なります")
     inventory = {}
     theme_root = ROOT / "theme/RETRO"
     bases = subprocess.check_output(["git","ls-files","-z","--","theme/RETRO"],cwd=ROOT).decode().split("\0")
@@ -245,14 +245,14 @@ def main():
         require(name not in inventory, f"配布通知の収録先が重複しています {name}")
         inventory[name] = (name, notice.read_bytes())
     for row in catalogue:
-        require(digest((ROOT/row["source"]).read_bytes())==row["sha256"], "Catalogue原本ハッシュが不一致です")
-        selected = row.get("revision",row)
-        blob = (ROOT / selected["source"]).read_bytes()
-        require(digest(blob)==selected["sha256"], "Catalogue採用ハッシュが不一致です")
-        for key in row["keys"]:
-            target=f'catalogue/{row["kind"]}/grid/640x480/{key}.png'
-            require(target not in inventory, f"Catalogueキーが重複しています {target}")
-            inventory[target]=(selected["source"],blob)
+        blob = (ROOT / row["source"]).read_bytes()
+        require(digest(blob)==row["sha256"], "Catalogue正本ハッシュが不一致です")
+        require(inspect_png(blob)==[100, 100] and blob[24:26]==bytes((8, 6)), "Catalogue PNGが100×100 RGBAではありません")
+        for target in row["targets"]:
+            for key in target["keys"]:
+                path = f'catalogue/{target["kind"]}/grid/640x480/{key}.png'
+                require(path not in inventory, f"Catalogueキーが重複しています {path}")
+                inventory[path]=(row["source"],blob)
     boot_src = "materials/working/bootlogo.bmp"
     charge_src = "materials/revisions/issue-06/charge.bmp.gz"
     inventory[BOOT] = (boot_src, (ROOT / boot_src).read_bytes())
@@ -301,6 +301,8 @@ def main():
             require(blob == (ROOT / "docs/previews/issue-07" / PurePosixPath(key).name).read_bytes().replace(b"\r\n", b"\n"),
                     f"Issue #7の承認済み候補と一致しません {key}")
             info["origin"] = "issue-07"
+        elif key.startswith("catalogue/"):
+            info["origin"]="d-22" if source.startswith("materials/revisions/d22/") else "d-17-d-19-approved-master"
         elif source.startswith("materials/revisions/"):
             info["origin"]="r-review-014"
         elif key=="glyph/header/network_normal.svg":

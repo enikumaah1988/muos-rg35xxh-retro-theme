@@ -23,29 +23,31 @@ def catalogue_grid(root):
     manifest = root / "materials" / "catalogue-grid.json"
     entries = json.loads(manifest.read_text(encoding="utf-8"))
     files = {}
+    if len(entries) != 45 or len({row["design"] for row in entries}) != 45:
+        raise ValueError("Catalogue正本が45点ではありません")
+    seen = set()
+    source_dirs = {root / "materials/revisions" / kind / "png" for kind in ("icon-refresh", "d22")}
     for entry in entries:
-        kind = entry["kind"]
         source = root / entry["source"]
-        if kind not in {"Folder", "Application"} or source.parent != root / "materials" / "working" / "catalogue_candidates" / kind / "grid":
-            raise ValueError("Catalogue素材のパスが不正です")
+        if source.parent not in source_dirs or source.suffix != ".png" or source.is_symlink():
+            raise ValueError("Catalogue正本のパスが不正です")
         data = source.read_bytes()
         if hashlib.sha256(data).hexdigest() != entry["sha256"]:
-            raise ValueError(f"Catalogue素材の照合に失敗しました {source.name}")
-        if revision := entry.get("revision"):
-            override = root / revision["source"]
-            approved_dir = root / "materials" / "revisions" / "r-review-014"
-            if override.parent != approved_dir or override.suffix != ".png" or override.is_symlink():
-                raise ValueError("Catalogue改訂のパスが不正です")
-            data = override.read_bytes()
-            if hashlib.sha256(data).hexdigest() != revision["sha256"]:
-                raise ValueError(f"Catalogue改訂素材の照合に失敗しました {override.name}")
-        for key in entry["keys"]:
-            if not key or any(c in key for c in "/\\:") or key in {".", ".."}:
-                raise ValueError(f"Catalogueのキーが不正です {key}")
-            target = f"catalogue/{kind}/grid/640x480/{key}.png"
-            if target.casefold() in {name.casefold() for name in files}:
-                raise ValueError(f"Catalogueのキーが重複しています {target}")
-            files[target] = data
+            raise ValueError(f"Catalogue正本の照合に失敗しました {source.name}")
+        for target in entry["targets"]:
+            kind = target["kind"]
+            if kind not in {"Folder", "Application"}:
+                raise ValueError(f"Catalogue種別が不正です {kind}")
+            for key in target["keys"]:
+                if not key or any(c in key for c in "/\\:") or key in {".", ".."}:
+                    raise ValueError(f"Catalogueのキーが不正です {key}")
+                path = f"catalogue/{kind}/grid/640x480/{key}.png"
+                if path.casefold() in seen:
+                    raise ValueError(f"Catalogueのキーが重複しています {path}")
+                seen.add(path.casefold())
+                files[path] = data
+    if len(files) != 65:
+        raise ValueError("Catalogue展開が65パスではありません")
     return files
 
 

@@ -54,23 +54,26 @@ def verify(names):
     assert resolve(names | {own_svg,own_dim},"Application","portmaster",app=True) == own_svg
     assert resolve(names | {own,focused},"Application","portmaster",app=True,focused=True) == focused
     assert resolve(names | {own},"Application","portmaster",app=True,focused=True) == own
-    assert sum(p.startswith("catalogue/") for p in names) == 52
+    assert sum(p.startswith("catalogue/") for p in names) == 65
     assert all(PurePosixPath(p).parts[:1] != ("shared",) for p in names)
 
 
-def verify_revisions(archive, manifest):
+def verify_designs(archive, manifest):
     entries = json.loads(manifest.read_text(encoding="utf-8"))
-    revisions = [entry for entry in entries if "revision" in entry]
-    assert len(entries) == 44 and len(revisions) == 7
+    assert len(entries) == len({entry["design"] for entry in entries}) == 45
     names = set(archive.namelist())
-    for entry in revisions:
-        kind = entry["kind"]
-        for key in entry["keys"]:
-            path = resolve(names, kind, key, app=kind == "Application")
-            assert path == f"catalogue/{kind}/grid/640x480/{key}.png", key
-            assert hashlib.sha256(archive.read(path)).hexdigest() == entry["revision"]["sha256"], key
-    for key in ("Nintendo SNES - SFC", "NEC PC Engine"):
-        assert any(key in entry["keys"] for entry in revisions), key
+    paths = set()
+    for entry in entries:
+        for target in entry["targets"]:
+            kind = target["kind"]
+            for key in target["keys"]:
+                path = f"catalogue/{kind}/grid/640x480/{key}.png"
+                assert path not in paths
+                paths.add(path)
+                for focused in (False, True):
+                    assert resolve(names, kind, key, app=kind == "Application", focused=focused) == path
+                assert hashlib.sha256(archive.read(path)).hexdigest() == entry["sha256"], key
+    assert paths == {p for p in names if p.startswith("catalogue/")}
 
 
 if __name__ == "__main__":
@@ -82,6 +85,6 @@ if __name__ == "__main__":
     with ZipFile(args.package) as z:
         assert z.testzip() is None
         verify(set(z.namelist()))
-        verify_revisions(z, args.manifest)
+        verify_designs(z, args.manifest)
     print("PASS: Catalogue lookup and approved revisions")
 

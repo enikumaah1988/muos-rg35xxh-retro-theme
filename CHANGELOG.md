@@ -17,6 +17,8 @@
 
 - #5の4色マークを共通壁紙に反映し、時計の左余白を共通化。単一版171件。
 
+- #14で承認済みCatalogue 45正本・65展開パスを一本化。候補184件。171件のCatalogue以外は同一。
+
 [個別の変更とレビュー結果](docs/previews/review-log.md) · [残課題](docs/release-readiness.md)
 
 ## v0.3（素材履歴）
