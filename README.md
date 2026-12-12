@@ -1,6 +1,6 @@
 # RETRO for RG35XX H
 
-MustardOS 2606.0 Andromeda、RG35XX H本体の640×480専用テーマです。標準テーマ機能を使います。RETROは独立して制作した非公式のコミュニティテーマです。ANBERNICなどのメーカー、Bluetooth SIG、MustardOSその他の関係者による公式提供・推奨・提携を示すものではありません。公開ブランチのv1.0候補は、承認済みのP0設定を統合しています。公開パッケージはPCで静的検証し、現行公開ビルドでの実機検証は未実施です。GitHub上の開発リポジトリはPublicです。
+MustardOS 2606.0 Andromeda、RG35XX H本体の640×480専用テーマです。標準テーマ機能を使います。RETROは独立して制作した非公式のコミュニティテーマです。ANBERNICなどのメーカー、Bluetooth SIG、MustardOSその他の関係者による公式提供・推奨・提携を示すものではありません。テーマ v1.0.0 は候補段階です。`version.txt` はmuOS互換値 `2606.0` を保持します。公開候補はPCとCIで静的検証済みです。現行公開ビルドの実機検証と正式配布の判定は保留しています。
 
 - [現行デザイン仕様](docs/design-and-assets.md) · [カラーガイドライン](docs/color-guidelines.md) · [全15画面の静的プレビュー](docs/previews/README.md)
 - [再構築手順とパッケージSHA-256](docs/verification-package.md) · [全収録ファイルの台帳](docs/release-package-manifest.json)

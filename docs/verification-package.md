@@ -1,6 +1,6 @@
 # RETRO v1.0候補の検証パッケージ
 
-RG35XX H / Andromeda 2606.0 / 640×480専用のローカル検証用です。収録される `version.txt` はOS互換値 `2606.0` です。テーマの変更履歴は[CHANGELOG](../CHANGELOG.md)を参照してください。
+RG35XX H / Andromeda 2606.0 / 640×480専用です。この手順とSHA-256は、公開ブランチを入力とする候補に適用します。収録される `version.txt` はOS互換値 `2606.0` です。テーマの変更履歴は[CHANGELOG](../CHANGELOG.md)を参照してください。
 
 ## 再構築
 
@@ -21,7 +21,7 @@ python tools/package-theme.py --bootlogo materials/working/bootlogo.bmp --output
 
 ## CIでの監査
 
-[RETRO package audit](../.github/workflows/package-audit.yml) はPRの作成・更新などで、Draftを含め公開入力をWindowsの1ジョブで監査します。手動実行は、ワークフローが既定ブランチに配置された後にActions画面の **Run workflow** から対象ブランチを選択します。Draft PRの段階ではPRイベントにより起動します。
+[RETRO package audit](../.github/workflows/package-audit.yml) はPRの作成・更新などで、Draftを含め公開入力をWindowsの1ジョブで監査します。手動実行は、ワークフローが既定ブランチに配置された後にActions画面の **Run workflow** から対象ブランチを選択します。Draft PRの段階ではPRイベントにより起動します。CIはユーザー承認済みで、[初回PR実行](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/actions/runs/48955474505)は合格です。手動起動は未検証です。
 
 依存は公式Python 3.13.3のWindows x64埋め込み版（zlib 1.3.1）とGyanのffprobe 9.1 full buildです。取得URL、SHA-256、checkout Actionの固定SHAはワークフローに記載しています。ランナーは `windows-2025` を指定します。イメージ更新を固定できないため、実際のイメージ・OS・Git・Python・zlib・ffprobe・監査対象コミットをログに記録します。
 
@@ -36,9 +36,11 @@ python tools/package-theme.py --bootlogo materials/working/bootlogo.bmp --output
 
 両版にテーマ入力113件（作者表記を含む `credits.txt` を含む）、RETRO専用Catalogue画像52件、原文2件と通知1件（`LICENSE`、`LICENSE-ASSETS`、`NOTICE.md`）を収録します。起動画面付き版のみ `640x480/image/bootlogo.bmp` を追加します。BMPは640×480、24bit、非圧縮BI_RGB、画素オフセット54。動画はH.264、yuv420p、640×480、30fps、96フレーム、3.2秒、無音です。全パス・バイト数・SHA-256・出所・有効設定は[固定台帳](release-package-manifest.json)を参照してください。
 
+ローカル検証版は通常181件・起動付き182件、Catalogue 65展開パスです。対応する非公開台帳で照合します。配布範囲は[リリース判定](release-readiness.md)に従います。
+
 現行候補は承認済みP0設定とフッターC案を含みます。P0承認版から収録パス・INI有効値・バイナリは同じで、15件のテキスト収録ハッシュが改行の差で変わります。現行公開ビルドでの実機検証は未実施です。
 
-通常版の適用でもAndromedaの標準処理が既定の起動BMPを共有領域へコピーする場合があります。専用充電画像がない場合は起動BMPを充電BMPへコピーします。両版で適用前・直後・再起動後のハッシュを採り、現行SD1・SD2でMONOへの切り戻しを確認します。現行の切り戻し基準は利用者が選択した `MONO` です。[実機検証項目](device-validation.md)
+通常版の適用でもAndromedaの標準処理が既定の起動BMPを共有領域へコピーする場合があります。専用充電画像がない場合は起動BMPを充電BMPへコピーします。実機作業の再開承認後、端末・SD・配置先を識別し、現行テーマ・設定・起動／充電BMPを退避して復元経路を確認します。対象版のZIPと配置ファイルを照合し、適用前後・再起動後・復元後に保護対象のハッシュを記録します。共有ブートへの書き込みは個別承認を要し、予期しない変更があれば復元手順に従います。[実機検証項目](device-validation.md)
 
 ## 旧候補の記録
 
