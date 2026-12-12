@@ -11,6 +11,12 @@ MustardOS 2606.0 Andromeda、RG35XX H本体の640×480専用テーマです。�
 
 配布対象はリリースに添付する `RETRO.muxthm` と照合用 `SHA256SUMS` です。第三者の商標・意匠などの権利は独自素材のライセンス許諾に含まれません。[初回リリースの承認](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1#issuecomment-7658890752)を記録しています。第三者権利はIssue #12で調査を終了し、未確認の範囲を権利台帳に記録しています。認証情報、端末固有の機密設定、個人情報、ROM、BIOS、セーブデータ、実機ログ・バックアップはローカルで管理します。
 
+## インストール方法 / Installation
+
+日本語と英語の手順は、v1.0.0のリリースノートをご覧ください。 [インストール方法](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/releases/tag/v1.0.0#インストール方法--installation)
+
+For instructions in Japanese and English, see the v1.0.0 release notes. [Installation](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/releases/tag/v1.0.0#インストール方法--installation)
+
 ## ライセンスとクレジット
 
 作者は **enikumaah**、制作支援は **ChatGPT / OpenAI Codex** です。作者が権利を有する独自コード・設定は [MIT](LICENSE)、独自画像・動画・文書は [CC BY 4.0](LICENSE-ASSETS) です。第三者素材と上流由来コードには元の条件が優先されます。パッケージに原文・[通知](NOTICE.md)・クレジットを同梱します。
