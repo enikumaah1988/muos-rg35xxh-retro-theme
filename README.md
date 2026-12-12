@@ -1,20 +1,18 @@
-# RETROテーマ
+# RETRO for RG35XX H
 
-RG35XX HのAndromeda 2606.0向けテーマです。現時点はソース照合と静的検証を行う試作段階です。
+MustardOS 2606.0 Andromeda、RG35XX H本体の640×480専用テーマです。標準テーマ機能を使います。RETROは独立して制作した非公式のコミュニティテーマです。ANBERNICなどのメーカー、Bluetooth SIG、MustardOSその他の関係者による公式提供・推奨・提携を示すものではありません。テーマ v1.0.0 は候補段階です。`version.txt` はmuOS互換値 `2606.0` を保持します。公開候補はPCとCIで静的検証済みです。現行公開ビルドの実機検証と正式配布の判定は保留しています。
 
-開発対象は RG35XX H、OSの基準は Andromeda 2606.0 です。
+- [現行デザイン仕様](docs/design-and-assets.md) · [カラーガイドライン](docs/color-guidelines.md) · [全15画面の静的プレビュー](docs/previews/README.md)
+- [再構築手順とパッケージSHA-256](docs/verification-package.md) · [全収録ファイルの台帳](docs/release-package-manifest.json)
+- [素材・コードの出所とライセンス台帳](docs/provenance-and-licenses.md) · [変更履歴](CHANGELOG.md) · [第三者権利のファイル別棚卸し](docs/third-party-rights.md)
+- [現行SDの実機検証項目](docs/device-validation.md) · [リリース準備の対応結果](docs/release-readiness.md)
 
-## 素材と試作
+公開候補は単一の `RETRO.muxthm`（171件・Catalogue 52パス）です。承認済みの起動BMPと独立した充電BMPを収録します。旧ローカル検証版181／182件・Catalogue 65パスは別の保全物です。共有ブート領域への書き込みには個別承認が必要です。
 
-- `materials/source/` は受領時のZIPとSHA-256記録です。原本ZIPは149ファイルを含みます。
-- `materials/working/` は展開した素材と再生成スクリプトです。READMEの見出しをv0.3に修正しました。
-- `theme/RETRO/` はAndromedaの参照先に合わせた実装用ツリーです。
-- `python3 tools/package-theme.py` で `dist/RETRO.muxthm` が生成されます。
+現時点の候補ビルドはローカルでの検証用です。Bluetoothを含む現行素材は検証候補として維持します。第三者の商標・意匠などの権利は独自素材のライセンス許諾に含まれません。正式配布には実機検証と、公開済みの原本ZIP・レビュー画像を含む第三者権利の未確認事項の確認が必要です。認証情報、端末固有の機密設定、個人情報、ROM、BIOS、セーブデータ、実機ログ・バックアップはローカルで管理します。
 
-実機のMONO保全・復元確認が終わるまでインストール・テーマ適用は禁止です。今回のパッケージにはブートロゴと共有Catalogue素材を収録していません。Andromedaはテーマ切替だけでも既定ブートロゴを共有領域へ書く場合があります。
+## ライセンスとクレジット
 
-[デザイン・配置・検証項目](docs/design-and-assets.md)
+作者は **enikumaah**、制作支援は **ChatGPT / OpenAI Codex** です。作者が権利を有する独自コード・設定は [MIT](LICENSE)、独自画像・動画・文書は [CC BY 4.0](LICENSE-ASSETS) です。第三者素材と上流由来コードには元の条件が優先されます。両パッケージに原文・[通知](NOTICE.md)・クレジットを同梱します。
 
-GitHubでは開発資料と確認済みのソースをPublicで管理します。正式リリースは実機検証と品質確認を終えてから行います。認証情報、個人情報、ROM、BIOS、セーブデータ、ログ、実機バックアップ、端末固有の機密設定はローカルで管理します。第三者素材の登録前には、該当する版・素材の出所、再配布条件、クレジットを確認します。
-
-640×480スキームと素材の静的検証は完了しました。実機での表示とスクリーンセーバー動作は未検証です。起動画面は最終仕様に含め、検証待ちの暫定パッケージでは別管理します。
+`theme/RETRO/` が実装、`materials/source/` と `materials/working/` が受領時のv0.3の記録です。現在の素材対応は `materials/catalogue-grid.json` に記載しています。[作業ドラフトPR #1](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/pull/1)

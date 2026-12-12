@@ -1,0 +1,435 @@
+[
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Arcade.png",
+    "sha256": "1469995d12e1f248b9d9db4562f1ca2dad8db7c706ff5c6765a211c51bd52fe9",
+    "keys": [
+      "Arcade"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Atari 2600.png",
+    "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
+    "keys": [
+      "Atari 2600"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Atari 5200.png",
+    "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
+    "keys": [
+      "Atari 5200"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Atari 7800.png",
+    "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
+    "keys": [
+      "Atari 7800"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Atari Jaguar.png",
+    "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
+    "keys": [
+      "Atari Jaguar"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Atari Lynx.png",
+    "sha256": "4c4b72272d9a6c9158d8c6872d8cb64b93f5328b85c80dedf8d1f4b939b290bf",
+    "keys": [
+      "Atari Lynx"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Bandai WonderSwan-Color.png",
+    "sha256": "5ff164e86ac4ec6c60d3cfa67635de76815851d6fa1df1e644fbc689d4a5f992",
+    "keys": [
+      "Bandai WonderSwan Color",
+      "Bandai WonderSwan-Color"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/default.png",
+    "sha256": "1a37123e081232c636a727dc7eb86e80968e77c9887981b8fceba1962a3e1c5c",
+    "keys": [
+      "default"
+    ],
+    "evidence": "Folderの既定画像"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/DOS.png",
+    "sha256": "59c7f910e199cf24c3f827bae149b69258b8de335403a888310c81728e58ac95",
+    "keys": [
+      "PC DOS",
+      "DOS"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Microsoft - MSX.png",
+    "sha256": "d8a8018d4749dae3c8ac1a352add00a61cb6cf51f22abb345d3a572cfb351808",
+    "keys": [
+      "Microsoft MSX",
+      "Microsoft - MSX"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/NEC PC Engine CD.png",
+    "sha256": "d785df972b94d1920e85a07b525d83aeecb2defa8015bf7a05bd8175e07941d5",
+    "keys": [
+      "NEC PC Engine CD"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/NEC PC Engine SuperGrafx.png",
+    "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
+    "keys": [
+      "NEC PC Engine SuperGrafx"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/NEC PC Engine.png",
+    "sha256": "3cc4dd4902e208f4e8a627759cdd8effffbb11a17d56e2422305acfe9243f9c9",
+    "keys": [
+      "NEC PC Engine"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/pce.png",
+      "sha256": "68b53c17ccc7a89cf674061b4c9e02aa23e6b60f3f38af295ce84583f4e00025"
+    }
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/NEC PC98.png",
+    "sha256": "e6bb5953fe81a57f42355c4a531686c81a035ceb4d5135fba05a3d600e4800db",
+    "keys": [
+      "NEC PC98"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo 64.png",
+    "sha256": "9ec8d693c233f5bc1f2848f5102379f30bb2c11c12d88b3d924be0f7baaec672",
+    "keys": [
+      "Nintendo N64",
+      "Nintendo 64"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/n64.png",
+      "sha256": "1c3fc90cddb0a1eb038121f1bc52148d8936b4ee51938139acb08157143d44b4"
+    }
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo DS.png",
+    "sha256": "778a3ce0342bce2a79e8f8749d6d50207d05b3f377715c91b266ce4db3d5173e",
+    "keys": [
+      "Nintendo DS"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo FDS.png",
+    "sha256": "5d5149a6ca3a77a137a92d74b481f2659ccd9a06821c109387f2dab461f7d063",
+    "keys": [
+      "Nintendo Famicom Disk System",
+      "Nintendo FDS"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo Game Boy Advance.png",
+    "sha256": "4c4b72272d9a6c9158d8c6872d8cb64b93f5328b85c80dedf8d1f4b939b290bf",
+    "keys": [
+      "Nintendo Game Boy Advance"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo Game Boy Color.png",
+    "sha256": "dfbb27d34f9f03290b4bafd9b45656e300ae32eef70388abd0a72a6d9f919b30",
+    "keys": [
+      "Nintendo Game Boy Color"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/gbc.png",
+      "sha256": "b7324fcdabf64c2bc025a4853fb2e01553b694b22e43b171f66843b7ce406777"
+    }
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo Game Boy.png",
+    "sha256": "827311b26f1f93ce3821e833befc89e8b1e594babe9cd04f59fc1c0f74e898da",
+    "keys": [
+      "Nintendo Game Boy"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo NES-Famicom.png",
+    "sha256": "5d5149a6ca3a77a137a92d74b481f2659ccd9a06821c109387f2dab461f7d063",
+    "keys": [
+      "Nintendo NES - Famicom",
+      "Nintendo NES-Famicom"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/fc.png",
+      "sha256": "a662ef99e54b2b81e876638c8880898f80891c431ab876c68f819d0c21178aea"
+    }
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo SNES-SFC.png",
+    "sha256": "10176ac5325a87dfee2121ab84b1dde2e16db0ddf3fe61488c236319ea837b7b",
+    "keys": [
+      "Nintendo SNES - SFC",
+      "Nintendo SNES-SFC"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/sfc.png",
+      "sha256": "d9ff58faeae8bc322826e6e947a79ca46f80158e7c8702036fa9c9fcb98a062a"
+    }
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Nintendo Virtual Boy.png",
+    "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
+    "keys": [
+      "Nintendo Virtual Boy"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Playstation Portable.png",
+    "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
+    "keys": [
+      "Sony PlayStation Portable",
+      "Playstation Portable"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Sega 32X.png",
+    "sha256": "344817b862a3f6148e1e4d83736ad4c4b9f8596dac37ac408478e7776b17a7ba",
+    "keys": [
+      "Sega 32X"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Sega Dreamcast.png",
+    "sha256": "d785df972b94d1920e85a07b525d83aeecb2defa8015bf7a05bd8175e07941d5",
+    "keys": [
+      "Sega Dreamcast"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Sega Game Gear.png",
+    "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
+    "keys": [
+      "Sega Game Gear"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Sega Master System.png",
+    "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
+    "keys": [
+      "Sega Master System"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Sega Mega CD - Sega CD.png",
+    "sha256": "c620a1ab72cbb7626dd023f56f1b893ebd984f410b6112abf083070cf97f2d78",
+    "keys": [
+      "Sega Mega CD - Sega CD"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Sega Mega Drive - Genesis.png",
+    "sha256": "4c167daba044287a66d74ef69f0a33f7c7963f27f95b9266fc2469177d3e8af6",
+    "keys": [
+      "Sega Mega Drive - Genesis"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補",
+    "revision": {
+      "source": "materials/revisions/r-review-014/md.png",
+      "sha256": "1960fc910a612d3278dbf7e8c6538e1f8098144deaa6fcd07d8ed2638fbc7e92"
+    }
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Sega Saturn.png",
+    "sha256": "c620a1ab72cbb7626dd023f56f1b893ebd984f410b6112abf083070cf97f2d78",
+    "keys": [
+      "Sega Saturn"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Sharp X68000.png",
+    "sha256": "d8a8018d4749dae3c8ac1a352add00a61cb6cf51f22abb345d3a572cfb351808",
+    "keys": [
+      "Sharp X68000"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo CD.png",
+    "sha256": "40cd89a85e2c7885cb7ddc980a475396383ffe3b3ba19ce447ad9e8928ff6f0c",
+    "keys": [
+      "SNK Neo Geo CD"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo Pocket - Color.png",
+    "sha256": "5ff164e86ac4ec6c60d3cfa67635de76815851d6fa1df1e644fbc689d4a5f992",
+    "keys": [
+      "SNK Neo Geo Pocket - Color"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/SNK Neo Geo.png",
+    "sha256": "99697cd1f2ea4e9941392712261c06c7932e15dbf111a9e73cb8243eccc28094",
+    "keys": [
+      "SNK Neo Geo"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Folder",
+    "source": "materials/working/catalogue_candidates/Folder/grid/Sony PlayStation.png",
+    "sha256": "c620a1ab72cbb7626dd023f56f1b893ebd984f410b6112abf083070cf97f2d78",
+    "keys": [
+      "Sony PlayStation"
+    ],
+    "evidence": "公式core.jsonのCatalogue名＋原本名のフォルダー候補"
+  },
+  {
+    "kind": "Application",
+    "source": "materials/working/catalogue_candidates/Application/grid/app.png",
+    "sha256": "0267b35edf3c44eed7267d5f486469b5862368f776aca027d5c5e39a8a29f96b",
+    "keys": [
+      "app"
+    ],
+    "evidence": "AndromedaのICON未指定時キー"
+  },
+  {
+    "kind": "Application",
+    "source": "materials/working/catalogue_candidates/Application/grid/archive.png",
+    "sha256": "bffe23a88e9916fc751fb3304e835d035b2b8db10fc4eccd3b149f2381bf48f4",
+    "keys": [
+      "archive"
+    ],
+    "evidence": "Archive Manager"
+  },
+  {
+    "kind": "Application",
+    "source": "materials/working/catalogue_candidates/Application/grid/default.png",
+    "sha256": "0267b35edf3c44eed7267d5f486469b5862368f776aca027d5c5e39a8a29f96b",
+    "keys": [
+      "default"
+    ],
+    "evidence": "既定画像"
+  },
+  {
+    "kind": "Application",
+    "source": "materials/working/catalogue_candidates/Application/grid/portmaster.png",
+    "sha256": "2b3a15f8065d701fbf19483b0195e0f950f4014d739f601936ac5688fce05c06",
+    "keys": [
+      "portmaster"
+    ],
+    "evidence": "PortMaster",
+    "revision": {
+      "source": "materials/revisions/r-review-014/portmaster.png",
+      "sha256": "999f595c95af800d510a0747f8cfe0b947d04b0e339a387ebd525d73812b90f8"
+    }
+  },
+  {
+    "kind": "Application",
+    "source": "materials/working/catalogue_candidates/Application/grid/ppsspp.png",
+    "sha256": "41e0891564c63801a147dd3fe763a0e6783b3f3bc9cb5e230b8b3a15f7f7b04c",
+    "keys": [
+      "ppsspp"
+    ],
+    "evidence": "PPSSPP"
+  },
+  {
+    "kind": "Application",
+    "source": "materials/working/catalogue_candidates/Application/grid/retroarch.png",
+    "sha256": "0267b35edf3c44eed7267d5f486469b5862368f776aca027d5c5e39a8a29f96b",
+    "keys": [
+      "retroarch"
+    ],
+    "evidence": "RetroArch"
+  },
+  {
+    "kind": "Application",
+    "source": "materials/working/catalogue_candidates/Application/grid/task.png",
+    "sha256": "8829434ee56fa41f683404ee6c51d09dabd8487ef3dd2f3e2731ce8eb419b074",
+    "keys": [
+      "task"
+    ],
+    "evidence": "Task Toolkit"
+  },
+  {
+    "kind": "Application",
+    "source": "materials/working/catalogue_candidates/Application/grid/terminal.png",
+    "sha256": "c6bdf7f978e09043db41020cca7835bd323352c11bcc07922e1d5d5287e79f06",
+    "keys": [
+      "terminal"
+    ],
+    "evidence": "Mustard Terminal"
+  }
+]
+
