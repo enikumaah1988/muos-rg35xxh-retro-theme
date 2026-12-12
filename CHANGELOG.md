@@ -1,6 +1,6 @@
 # 変更履歴
 
-## 未リリース（テーマ v1.0.0 候補）
+## v1.0.0 — 2026-12-13
 
 テーマ版はmuOS互換値 `version.txt=2606.0` と別に管理する。[リリース判定](docs/release-readiness.md)
 
@@ -17,7 +17,7 @@
 
 - #5の4色マークを共通壁紙に反映し、時計の左余白を共通化。単一版171件。
 
-- #14で承認済みCatalogue 45正本・65展開パスを一本化。候補184件。171件のCatalogue以外は同一。
+- #14で承認済みCatalogue 45正本・65展開パスを一本化。正式配布184件。171件のCatalogue以外は同一。
 
 [個別の変更とレビュー結果](docs/previews/review-log.md) · [残課題](docs/release-readiness.md)
 

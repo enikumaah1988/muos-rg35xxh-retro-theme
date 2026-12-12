@@ -1,6 +1,6 @@
-# RETRO v1.0候補の検証パッケージ
+# RETRO v1.0.0の配布パッケージ
 
-RG35XX H / Andromeda 2606.0 / 640×480専用です。この手順とSHA-256は、公開ブランチを入力とする候補に適用します。収録される `version.txt` はOS互換値 `2606.0` です。テーマの変更履歴は[CHANGELOG](../CHANGELOG.md)を参照してください。
+RG35XX H / Andromeda 2606.0 / 640×480専用です。この手順とSHA-256は、[v1.0.0タグ](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/releases/tag/v1.0.0)を入力とする配布物に適用します。収録される `version.txt` はOS互換値 `2606.0` です。テーマの変更履歴は[CHANGELOG](../CHANGELOG.md)を参照してください。
 
 ## 再構築
 
@@ -28,15 +28,19 @@ python tools/package-theme.py --output ../retro-verification/RETRO.muxthm
 
 ## 構成とSHA-256
 
-| 候補 | 件数 | SHA-256 |
+| 配布物 | 件数 | SHA-256 |
 | --- | ---: | --- |
 | `RETRO.muxthm` | 184 | `c934570ecc2a574a6f11f7b9267e334402129df896c06559b4f82830d74a9008` |
 
 テーマ入力114件、Catalogue画像65件、ライセンス原文2件・通知1件、独立した起動・充電BMP各1件です。収録ロールは `640x480/image/bootlogo.bmp` と `640x480/image/charge.bmp`。両方とも640×480、24bit、非圧縮BI_RGBです。起動はv0.3原本、充電はIssue #6 B案を可逆gzipで保管し、ビルド時にBMPとして展開・ハッシュ照合します。固定台帳の充電ファイルのSHA-256は展開済みの収録BMPに対する値です。
 
-旧ローカル検証版181／182件・Catalogue 65パスは別の非公開台帳で照合します。現行候補のCatalogueは実機差分確認済みです。171件で確認したCatalogue以外の119件はバイト一致し、既存結果を引き継ぎます。[固定台帳](release-package-manifest.json) · [リリース判定](release-readiness.md)
+旧ローカル検証版181／182件・Catalogue 65パスは別の非公開台帳で照合します。184件版は実機差分確認済みで、日常利用版として[適用・照合済み](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/issues/11#issuecomment-7658847529)です。171件で確認したCatalogue以外の119件はバイト一致し、既存結果を引き継ぎます。[固定台帳](release-package-manifest.json) · [リリース判定](release-readiness.md)
 
 再開承認後、適用前に共有先 `/mnt/boot/bootlogo.bmp` と `/mnt/boot/bat/battery_charge.bmp` を個別に退避し、復元経路を確認します。共有ブートの書き込みを個別承認後に限り、適用・再適用・復元後の両BMPを個別照合します。[Issue #11の実機検証](device-validation.md#単一パッケージの総合回帰issue-11)
+
+## 配布ファイルの照合
+
+[v1.0.0のRelease](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/releases/tag/v1.0.0)に `RETRO.muxthm` と `SHA256SUMS` を添付します。同じフォルダーに保存し、Linux等では `sha256sum -c SHA256SUMS`、PowerShellでは `Get-FileHash -Algorithm SHA256 RETRO.muxthm` で上表の値と照合します。
 
 ## 旧候補の記録
 
