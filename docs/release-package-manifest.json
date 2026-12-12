@@ -1,9 +1,9 @@
 {
   "packages": {
     "RETRO.muxthm": {
-      "sha256": "cc6d36fc075ae33acb9ad5cee28a8cdf800b98a254683015f5e1470c0d46cdc1",
-      "bytes": 235754,
-      "entries": 170
+      "sha256": "0fc62faacdcd2c3d4fb713f7c847750e95f1e1af31dfae21f07394ed1a442edc",
+      "bytes": 236132,
+      "entries": 171
     }
   },
   "build_input_archive": {
@@ -45,10 +45,14 @@
     "rc-03-license-and-attribution": 4,
     "r-review-014": 10,
     "issue-07": 11,
+    "issue-05-r02-derivative": 1,
     "r-review-003-v0.3-derivative": 1
   },
   "effective_settings": {
     "common": {
+      "date": {
+        "padding_left": "112"
+      },
       "background": {
         "background": "151515"
       },
@@ -396,8 +400,8 @@
     },
     {
       "path": "640x480/scheme/muxlaunch.ini",
-      "bytes": 858,
-      "sha256": "f49b3763ed50a942337473c477d4ca57fc183d579c2f690e8458fae40a8481b0",
+      "bytes": 831,
+      "sha256": "7384e6aa60996da736337767793f5dbaf07429af228c45dc8fe6d2cc1e2ff7f6",
       "source": "theme/RETRO/640x480/scheme/muxlaunch.ini",
       "origin": "retro-integration"
     },
@@ -1850,6 +1854,17 @@
       "original": "shutdown.png"
     },
     {
+      "path": "image/wall/default.png",
+      "bytes": 1418,
+      "sha256": "3c0332962675164d97316cdb700e0da6574392d773ffed30fd521ded88af69d5",
+      "source": "theme/RETRO/image/wall/default.png",
+      "dimensions": [
+        640,
+        480
+      ],
+      "origin": "issue-05-r02-derivative"
+    },
+    {
       "path": "image/wall/muxlaunch.png",
       "bytes": 2068,
       "sha256": "1e92b1b852467a47393ecb5e3547a1bd437262fdbe6386f7d17841a014b30ba7",
@@ -1869,8 +1884,8 @@
     },
     {
       "path": "scheme/global.ini",
-      "bytes": 2742,
-      "sha256": "6377da0408d24d9c4a15bd6ba422728a78b589a988a0f599334128adb097034c",
+      "bytes": 2743,
+      "sha256": "0f58d9391249e75f9b80a473b6779e16a186b06eb81237e077d8e11e820f8d03",
       "source": "theme/RETRO/scheme/global.ini",
       "origin": "retro-integration"
     },

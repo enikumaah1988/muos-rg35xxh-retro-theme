@@ -103,7 +103,7 @@ def read_package(path, expected):
     require(set(data) == set(expected), f"収録パスが一致しません {name}")
     require(all(blob == expected[key] for key, blob in data.items()),
             f"収録内容が入力と一致しません {name}")
-    require(len(data) == 170, "収録件数が170件ではありません")
+    require(len(data) == 171, "収録件数が171件ではありません")
     return data, {name: {"sha256": digest(path.read_bytes()), "bytes": path.stat().st_size,
                          "entries": len(data)}}
 
@@ -122,7 +122,6 @@ def effective_settings(normal):
     configs = {name: layers(global_ini, resolution+name+".ini" if resolution+name+".ini" in normal
                              else f"scheme/{name}.ini")
                for name in ("muxlaunch","muxapp","muxplore","muxcollect","muxhistory","muxconfig","muxinfo","muxtweakgen")}
-    main, explore = configs["muxlaunch"], configs["muxplore"]
     expected = {
         "muxlaunch": {"grid": {"column_count": "4", "row_count": "2", "location_x": "16", "location_y": "66",
                               "column_width": "152", "row_height": "174", "cell_width": "132", "cell_height": "160",
@@ -166,6 +165,7 @@ def effective_settings(normal):
             for key, value in items.items():
                 require(configs[module].get(section, key) == value, f"有効値が不一致です {module}.{section}.{key}")
     common = {
+        "date": {"padding_left": "112"},
         "background": {"background":"151515"}, "header": {"header_height":"44"},
         "footer": {"footer_height":"44"}, "battery": {"battery_normal":"729186","battery_low":"9C6969","battery_active":"B39B66"},
         "network": {"network_normal":"666666","network_active":"76839C"},
@@ -194,7 +194,8 @@ def effective_settings(normal):
         for section, values in common.items():
             for key, value in values.items():
                 require(config.get(section,key) == value, f"共通有効値が不一致です {module}.{section}.{key}")
-    require(main.get("date","padding_left") == "112", "メイン画面の日付位置が変わっています")
+    launch_override = layers(resolution+"muxlaunch.ini")
+    require(not launch_override.has_option("date", "padding_left"), "メイン画面が共通時計余白を上書きしています")
     return {"common":common, "modules":expected, "muxlaunch_date_padding_left":112}
 
 
@@ -237,7 +238,7 @@ def main():
         absolute = ROOT / name
         require(absolute.is_file() and not absolute.is_symlink(), f"収録入力の種別が異なります {name}")
         inventory[rel] = (name, absolute.read_bytes())
-    require(len(inventory)==113, "テーマ収録入力が113件ではありません")
+    require(len(inventory)==114, "テーマ収録入力が114件ではありません")
     for name in DISTRIBUTION_NOTICES:
         notice = ROOT / name
         require(notice.is_file() and not notice.is_symlink(), f"配布通知が見つかりません {name}")
@@ -313,6 +314,11 @@ def main():
         elif kind in {".ini",".txt"}:
             require("\x00" not in blob.decode("utf8"),f"テキスト形式が不正です {key}")
             info["origin"]="retro-integration"
+        elif key=="image/wall/default.png":
+            require(info["dimensions"] == [640, 480], "共通壁紙の寸法が不正です")
+            require(byte_hash == "3c0332962675164d97316cdb700e0da6574392d773ffed30fd521ded88af69d5",
+                    "承認済みの共通壁紙と一致しません")
+            info["origin"]="issue-05-r02-derivative"
         elif key=="image/wall/muxlaunch.png":
             info["origin"]="r-review-003-v0.3-derivative"
         else:

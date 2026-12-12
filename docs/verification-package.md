@@ -30,9 +30,9 @@ python tools/package-theme.py --output ../retro-verification/RETRO.muxthm
 
 | 候補 | 件数 | SHA-256 |
 | --- | ---: | --- |
-| `RETRO.muxthm` | 170 | `cc6d36fc075ae33acb9ad5cee28a8cdf800b98a254683015f5e1470c0d46cdc1` |
+| `RETRO.muxthm` | 171 | `0fc62faacdcd2c3d4fb713f7c847750e95f1e1af31dfae21f07394ed1a442edc` |
 
-テーマ入力113件、Catalogue画像52件、ライセンス原文2件・通知1件、独立した起動・充電BMP各1件です。収録ロールは `640x480/image/bootlogo.bmp` と `640x480/image/charge.bmp`。両方とも640×480、24bit、非圧縮BI_RGBです。起動はv0.3原本、充電はIssue #6 B案を可逆gzipで保管し、ビルド時にBMPとして展開・ハッシュ照合します。固定台帳の充電ファイルのSHA-256は展開済みの収録BMPに対する値です。
+テーマ入力114件、Catalogue画像52件、ライセンス原文2件・通知1件、独立した起動・充電BMP各1件です。収録ロールは `640x480/image/bootlogo.bmp` と `640x480/image/charge.bmp`。両方とも640×480、24bit、非圧縮BI_RGBです。起動はv0.3原本、充電はIssue #6 B案を可逆gzipで保管し、ビルド時にBMPとして展開・ハッシュ照合します。固定台帳の充電ファイルのSHA-256は展開済みの収録BMPに対する値です。
 
 旧ローカル検証版181／182件・Catalogue 65パスは別の非公開台帳で照合します。現行公開ビルドの実機検証は未実施です。[固定台帳](release-package-manifest.json) · [リリース判定](release-readiness.md)
 
