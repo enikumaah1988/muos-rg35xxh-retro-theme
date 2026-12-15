@@ -57,7 +57,7 @@
 | PortMaster | `#B39B66` | 工具箱 | — |
 | PPSSPP | `#7B9DB5` | 方向ボタンの配置 | — |
 | RetroArch | `#A6A8AE` | 中心コアと4方向ノード | — |
-| [GDriveSync](https://github.com/enikumaah1988/muos-rg35xxh-addons/blob/f524c4264537ad2183c8e1702ee74bbb0669de1c/cloud-sync/mvp/glyph/gdrivesync.png) | `#34D399` | クラウドと双方向矢印（Addons正本のまま、背景透過・タイルなし） | — |
+| [GDriveSync](https://github.com/enikumaah1988/muos-rg35xxh-addons/blob/f524c4264537ad2183c8e1702ee74bbb0669de1c/cloud-sync/mvp/glyph/gdrivesync-color.svg) | `#76839C` | クラウドと双方向矢印（Addons原画を84%に縮小、RETRO用角丸タイル） | — |
 | Scrappy | `#B39B66` | 画像と虫眼鏡 | — |
 | ScummVM | `#929B6C` | 画面とマウスポインター | — |
 | Default | `#888888` | 中立色の3点 | — |

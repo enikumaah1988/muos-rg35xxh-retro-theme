@@ -302,7 +302,7 @@ def main():
                     f"Issue #7の承認済み候補と一致しません {key}")
             info["origin"] = "issue-07"
         elif key == "catalogue/Application/grid/640x480/gdrivesync.png":
-            info["origin"] = "addons-f524c4264537ad2183c8e1702ee74bbb0669de1c"
+            info["origin"] = "issue-19-derived-from-addons-f524c4264537ad2183c8e1702ee74bbb0669de1c"
         elif key.startswith("catalogue/"):
             info["origin"]="d-22" if source.startswith("materials/revisions/d22/") else "d-17-d-19-approved-master"
         elif source.startswith("materials/revisions/"):
