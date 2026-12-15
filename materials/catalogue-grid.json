@@ -551,9 +551,9 @@
   {
     "design": "GDRIVESYNC",
     "source": "materials/revisions/icon-refresh/png/GDRIVESYNC.png",
-    "sha256": "16ef9f5d9918d347199bf3928e54b11d2fe98fb427a1743d5351c1780582cceb",
-    "accent": "#34D399",
-    "background": null,
+    "sha256": "442a4edc735a843f0faa78c52fb4fb0a5bfbaaebbe880f680370b6cfb78079e9",
+    "accent": "#76839C",
+    "background": "#232428",
     "targets": [
       {
         "kind": "Application",

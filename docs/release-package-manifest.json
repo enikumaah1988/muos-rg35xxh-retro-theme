@@ -1,8 +1,8 @@
 {
   "packages": {
     "RETRO.muxthm": {
-      "sha256": "dfb30c65b59a6c883e55ffee62f5ff3d21196190c277857af70f05750f16c659",
-      "bytes": 416121,
+      "sha256": "7b81fefe9a59566c2f5a1b7884b6c0382a70d7836e88bcef82e9175d89a8550a",
+      "bytes": 418312,
       "entries": 185
     }
   },
@@ -44,7 +44,7 @@
     "retro-integration": 13,
     "rc-03-license-and-attribution": 4,
     "d-17-d-19-approved-master": 57,
-    "addons-f524c4264537ad2183c8e1702ee74bbb0669de1c": 1,
+    "issue-19-derived-from-addons-f524c4264537ad2183c8e1702ee74bbb0669de1c": 1,
     "d-22": 8,
     "issue-07": 11,
     "issue-05-r02-derivative": 1,
@@ -477,14 +477,14 @@
     },
     {
       "path": "catalogue/Application/grid/640x480/gdrivesync.png",
-      "bytes": 1438,
-      "sha256": "16ef9f5d9918d347199bf3928e54b11d2fe98fb427a1743d5351c1780582cceb",
+      "bytes": 3629,
+      "sha256": "442a4edc735a843f0faa78c52fb4fb0a5bfbaaebbe880f680370b6cfb78079e9",
       "source": "materials/revisions/icon-refresh/png/GDRIVESYNC.png",
       "dimensions": [
         100,
         100
       ],
-      "origin": "addons-f524c4264537ad2183c8e1702ee74bbb0669de1c"
+      "origin": "issue-19-derived-from-addons-f524c4264537ad2183c8e1702ee74bbb0669de1c"
     },
     {
       "path": "catalogue/Application/grid/640x480/logo_scrappy.png",
