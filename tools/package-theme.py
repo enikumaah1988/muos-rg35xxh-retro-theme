@@ -23,8 +23,8 @@ def catalogue_grid(root):
     manifest = root / "materials" / "catalogue-grid.json"
     entries = json.loads(manifest.read_text(encoding="utf-8"))
     files = {}
-    if len(entries) != 45 or len({row["design"] for row in entries}) != 45:
-        raise ValueError("Catalogue正本が45点ではありません")
+    if len(entries) != 46 or len({row["design"] for row in entries}) != 46:
+        raise ValueError("Catalogue正本が46点ではありません")
     seen = set()
     source_dirs = {root / "materials/revisions" / kind / "png" for kind in ("icon-refresh", "d22")}
     for entry in entries:
@@ -46,8 +46,8 @@ def catalogue_grid(root):
                     raise ValueError(f"Catalogueのキーが重複しています {path}")
                 seen.add(path.casefold())
                 files[path] = data
-    if len(files) != 65:
-        raise ValueError("Catalogue展開が65パスではありません")
+    if len(files) != 66:
+        raise ValueError("Catalogue展開が66パスではありません")
     return files
 
 

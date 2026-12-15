@@ -549,6 +549,21 @@
     ]
   },
   {
+    "design": "GDRIVESYNC",
+    "source": "materials/revisions/icon-refresh/png/GDRIVESYNC.png",
+    "sha256": "16ef9f5d9918d347199bf3928e54b11d2fe98fb427a1743d5351c1780582cceb",
+    "accent": "#34D399",
+    "background": null,
+    "targets": [
+      {
+        "kind": "Application",
+        "keys": [
+          "gdrivesync"
+        ]
+      }
+    ]
+  },
+  {
     "design": "SCRAPPY",
     "source": "materials/revisions/icon-refresh/png/SCRAPPY.png",
     "sha256": "351c73f64eeec263221cb785d391a2a741a9aef440b7cba5b467b303c16c2254",
