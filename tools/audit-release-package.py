@@ -103,7 +103,7 @@ def read_package(path, expected):
     require(set(data) == set(expected), f"収録パスが一致しません {name}")
     require(all(blob == expected[key] for key, blob in data.items()),
             f"収録内容が入力と一致しません {name}")
-    require(len(data) == 184, "収録件数が184件ではありません")
+    require(len(data) == 185, "収録件数が185件ではありません")
     return data, {name: {"sha256": digest(path.read_bytes()), "bytes": path.stat().st_size,
                          "entries": len(data)}}
 
@@ -229,7 +229,7 @@ def main():
         origin_by_hash[digest(blob)].append(key)
 
     catalogue = json.loads((ROOT/"materials/catalogue-grid.json").read_text(encoding="utf8"))
-    require(len(catalogue)==len({row["design"] for row in catalogue})==45,"Catalogue正本数が異なります")
+    require(len(catalogue)==len({row["design"] for row in catalogue})==46,"Catalogue正本数が異なります")
     inventory = {}
     theme_root = ROOT / "theme/RETRO"
     bases = subprocess.check_output(["git","ls-files","-z","--","theme/RETRO"],cwd=ROOT).decode().split("\0")
@@ -301,6 +301,8 @@ def main():
             require(blob == (ROOT / "docs/previews/issue-07" / PurePosixPath(key).name).read_bytes().replace(b"\r\n", b"\n"),
                     f"Issue #7の承認済み候補と一致しません {key}")
             info["origin"] = "issue-07"
+        elif key == "catalogue/Application/grid/640x480/gdrivesync.png":
+            info["origin"] = "addons-f524c4264537ad2183c8e1702ee74bbb0669de1c"
         elif key.startswith("catalogue/"):
             info["origin"]="d-22" if source.startswith("materials/revisions/d22/") else "d-17-d-19-approved-master"
         elif source.startswith("materials/revisions/"):

@@ -1,6 +1,6 @@
 # RETRO カラーガイドライン
 
-対象はRG35XX H／muOS Andromeda 2606.0／640×480。ここを公開候補の画面配色・素材の色管理の正本とする。Catalogueの45正本・65展開パスを公開候補の基準とする。受領原本と編集用マスクは別途保全する。
+対象はRG35XX H／muOS Andromeda 2606.0／640×480。ここを公開候補の画面配色・素材の色管理の正本とする。Catalogueの46正本・66展開パスを公開候補の基準とする。受領原本と編集用マスクは別途保全する。
 
 ## 画面配色
 
@@ -57,6 +57,7 @@
 | PortMaster | `#B39B66` | 工具箱 | — |
 | PPSSPP | `#7B9DB5` | 方向ボタンの配置 | — |
 | RetroArch | `#A6A8AE` | 中心コアと4方向ノード | — |
+| [GDriveSync](https://github.com/enikumaah1988/muos-rg35xxh-addons/blob/f524c4264537ad2183c8e1702ee74bbb0669de1c/cloud-sync/mvp/glyph/gdrivesync.png) | `#34D399` | クラウドと双方向矢印（Addons正本のまま、背景透過・タイルなし） | — |
 | Scrappy | `#B39B66` | 画像と虫眼鏡 | — |
 | ScummVM | `#929B6C` | 画面とマウスポインター | — |
 | Default | `#888888` | 中立色の3点 | — |
@@ -81,7 +82,7 @@
 
 Folderの `ScummVM` はアプリ用ScummVM、`VeMUlator` は親機種Dreamcast、`Sega Pico` はMega Driveの正本を共有する。`NEC PC-FX` は独立した機種として扱い、専用図柄の制作を保留する間は汎用表示を維持する。
 
-[素材台帳](../materials/catalogue-grid.json)は45正本・65展開パス。
+[素材台帳](../materials/catalogue-grid.json)は46正本・66展開パス。
 
 ## D-19 左右端の補修
 

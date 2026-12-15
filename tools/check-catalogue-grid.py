@@ -54,13 +54,13 @@ def verify(names):
     assert resolve(names | {own_svg,own_dim},"Application","portmaster",app=True) == own_svg
     assert resolve(names | {own,focused},"Application","portmaster",app=True,focused=True) == focused
     assert resolve(names | {own},"Application","portmaster",app=True,focused=True) == own
-    assert sum(p.startswith("catalogue/") for p in names) == 65
+    assert sum(p.startswith("catalogue/") for p in names) == 66
     assert all(PurePosixPath(p).parts[:1] != ("shared",) for p in names)
 
 
 def verify_designs(archive, manifest):
     entries = json.loads(manifest.read_text(encoding="utf-8"))
-    assert len(entries) == len({entry["design"] for entry in entries}) == 45
+    assert len(entries) == len({entry["design"] for entry in entries}) == 46
     names = set(archive.namelist())
     paths = set()
     for entry in entries:
