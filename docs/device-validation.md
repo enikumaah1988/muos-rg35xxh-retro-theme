@@ -1,5 +1,7 @@
 # RETRO v1.0候補の現行SD実機検証チェックリスト
 
+**電源操作の承認ゲート（現行ルール）**： [ルートAGENTS.md](../AGENTS.md) に従い、再起動・終了・電源OFF充電・SD取り外しに必要な電源操作、OS/フロントエンド再起動は操作ごとの利用者承認まで実施しない。R01/R11/R13/R14等の該当手順は保留し、電源を維持した画面確認・読み取り照合を優先する。以下の過去の試験記録は変更せず、将来の無断実行許可とは扱わない。電源メニューの決定入力も禁止する。
+
 ## 単一パッケージの総合回帰（Issue #11）
 
 現行候補は184件です。[Catalogue差分回帰](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/issues/14#issuecomment-7655791163)と[復元結果](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/issues/11#issuecomment-7655790198)を再利用します。171件と一致するCatalogue以外の119件は[既存検証](https://github.com/enikumaah1988/muos-rg35xxh-retro-theme/issues/11#issuecomment-7655197553)を引き継ぎます。再開時は対象のSHA-256を照合します。下記の旧2版と確認手順は履歴・残件の参照用です。
